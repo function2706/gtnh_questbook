@@ -17,7 +17,7 @@ JA_CHARS = re.compile(r"[ぁ-んァ-ヶ一-龠]")
 # 研究ページを独自のキーで持つ mod (フォルダ名の [modid] → キーの形)
 EXTRA = {
     "thaumichorizons": re.compile(r"^[A-Za-z]+\d+$"),
-    "taintedmagic": re.compile(r"^tm\.text\."),
+    "taintedmagic": re.compile(r"^tm\.(text|name|tag)\."),
     "thaumicbases": re.compile(r"^tb\.rec\."),
     "emt": re.compile(r"^emt\.(rsname|tag|text)\."),
     "thaumicboots": re.compile(r"^[A-Z][A-Za-z]+\.\d+$"),
