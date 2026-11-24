@@ -108,6 +108,20 @@ qb_common.js / qb_common.css … 両ページ共通の処理と見た目
 
 ---
 
+## 3.5 Thaumonomicon（GTNH_Thaumonomicon_ja.html）
+
+Thaumcraft の研究書（GTNH の研究や各アドオンを含む）を日本語で読むページです。クエストブックの上部の「Thaumonomicon」からも開けます。
+
+- 研究ごとに、題名・副題・全ページの本文を表示します。日本語／対訳／English の切り替え、検索、訳の状態での絞り込みはクエストブックと同じです（設定も共通）。
+- 本文は公式訳 → 公式が未訳なら AI 訳（「AI訳」バッジ）→ それも無ければ英語、の順で表示します。本文中の図は「［図］」と表示します。
+- **前提・後続・歪み**：研究同士のつながりと歪みは言語ファイルに無いため、ゲームから書き出したデータ（下記）を置くと表示されます。置くと次のようになります。
+  - 左の一覧が、mod ごとではなく Thaumonomicon のタブごとになり、タブ内はゲームでの位置（左の列から）順に並びます。
+  - 各研究に「前提」「隠れた前提」「後続」「同時に解放」「歪み（永続／粘着）」「必要な相」「解放のきっかけ」が付き、研究名から飛べます。見出しには「歪み N」のバッジが付き、「歪みのある研究」で絞り込めます。
+- **データの書き出し方**（ゲーム内で 1 回）：NEI の Options → Tools → Data Dumps で「tc4research」（TC4Tweaks の項目）を実行し、`.minecraft\dumps\tc4research.csv` を `thaumonomicon\src\` にコピーして、同期ツールの「3. HTMLを生成」を押します。ゲームの言語を日本語にしてから書き出してください。
+- ゲーム内のマップのような図での表示はありません（書き出したデータには位置もあるので、将来は作れます）。
+
+---
+
 ## 4. 同期ツール（sync_gui.pyw）
 
 公式訳やクエスト定義が更新されたときに、最新の内容でページを作り直すためのツールです。`sync_gui.pyw` をダブルクリックすると起動します（コンソール画面は出ません）。
@@ -204,11 +218,13 @@ lang ファイルでは `%n`＝改行、`%%`＝「%」、`\\`＝「\」です。
 1. `python split.py` … 未訳の研究キーを `work/in/<mod>__NN.lang` に分割し、用語集 `<mod>__NN.glossary.tsv` を作る（既に訳したキーで英語が変わっていないものは除く。番号は続きから）
 2. 各チャンクを `GUIDE.md`（翻訳の手引き）に沿って訳し、`work/out/<mod>__NN_p01.lang` に保存（Claude に依頼）
 3. `python check.py <チャンク名の一部>` … 欠落・書式（`<BR>` `<IMG>` `%s` など）の崩れを検査
-4. `python build.py` … `dist/` にゲーム用ファイルを生成
+4. `python build.py` … `dist/` にゲーム用ファイルを生成し、続けて閲覧ページ（`../GTNH_Thaumonomicon_ja.html` と `../thaumdata.js`）も生成
 
 | パス | 内容 |
 |---|---|
 | `common.py` | 対象キーの判定（`research_name/text/page` ほか、mod 独自の形は `EXTRA`）など共通処理 |
+| `research.py` | キーを研究ごと（題名・副題・ページ）にまとめる。ページの ID が題名と違う mod は接頭辞・枝番・略記で寄せる |
+| `build_html.py` / `thaum_template.html` | 閲覧ページの生成とその元。`src/tc4research.csv`（または `../src/dumps/tc4research.csv`）があれば前提・歪みを付ける |
 | `src/<mod>.en.lang` / `.ja.lang` | 研究ページを持つ mod の英語原文と公式訳 |
 | `src/names/` | 用語集だけに使う mod（Blood Magic・Witchery・Botania など）のアイテム名 |
 | `work/fix_terms.py` | 訳語を公式名にそろえた置き換えの記録（`--apply` で適用） |

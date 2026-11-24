@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTNH Thaumonomicon 日本語訳</title>
+<link rel="stylesheet" href="qb_common.css">
+<style>
+.page{margin:10px 0 0;padding-top:10px;border-top:1px dotted var(--line)}
+.page:first-child{border-top:0;padding-top:0}
+.pno{font-size:11px;color:var(--muted);margin-right:6px}
+.img{display:inline-block;font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:4px;padding:0 6px;margin:2px 0}
+.rule{display:block;border-top:1px solid var(--line);margin:8px 0}
+.badge.warp{border-color:var(--c5);color:var(--c5)}
+.deps{margin-top:12px;display:grid;gap:6px;font-size:14px}
+.deps .lbl{display:inline-block;min-width:6.5em;color:var(--muted);font-size:12px}
+.deps a{margin-right:10px;text-decoration:none}
+.deps a:hover{text-decoration:underline}
+.deps .miss{color:var(--muted);margin-right:10px}
+summary .sub2{display:block;font-weight:normal;color:var(--muted);font-size:12px}
+.nodump{background:var(--note-bg);border-left:3px solid var(--note-line);border-radius:0 6px 6px 0;padding:6px 10px;font-size:13px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>GTNH Thaumonomicon<small>日本語訳ビューア</small></h1>
+  <input id="search" type="search" placeholder="研究を検索（日本語・英語どちらでも）">
+  <div class="tools">
+    <div class="seg" id="mode">
+      <button data-m="ja" class="on">日本語</button><button data-m="both">対訳</button><button data-m="en">English</button>
+    </div>
+    <select id="filt" class="btn"><option value="">すべて表示</option><option value="1">公式訳のみ</option><option value="2">AI訳を含む</option><option value="0">未訳を含む</option><option value="w">歪みのある研究</option></select>
+    <button class="btn" id="expand">すべて開く</button>
+    <a class="btn" href="GTNH_QuestBook_ja.html" style="text-decoration:none">クエストブックへ</a>
+    <button class="btn" id="theme" title="テーマ切替">◐</button>
+  </div>
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main>
+    <select id="chapsel"></select>
+    <div id="view"></div>
+    <footer>
+      翻訳データ: <a href="https://github.com/GTNewHorizons/GTNH-Translations" target="_blank" rel="noopener">GTNewHorizons/GTNH-Translations</a> (GPL-3.0) の各 mod の ja_JP / en_US lang。
+      公式訳は <a href="https://paratranz.cn/" target="_blank" rel="noopener">ParaTranz</a> 上のコミュニティによるもの。公式訳が未訳の箇所は AI (Claude) による翻訳で補完し「AI訳」と表示。
+      前提・歪み・タブは TC4Tweaks の NEI データダンプ (tc4research) から。生成日: <span id="built"></span>
+    </footer>
+  </main>
+</div>
+<script>window.QDATA = { quests: {}, chapters: [] };  // qb_common.js の書式変換・設定だけを使う</script>
+<script src="thaumdata.js"></script>
+<script src="qb_common.js"></script>
+<script>
+const T = window.TDATA, E = T.entries, HAS_DUMP = T.tabs.length > 0;
+const st = { mode: 'ja', filt: '', g: '', q: '', view: 'list', labels: true, show: {} };
+loadSharedPrefs(st);
+const save = () => saveSharedPrefs(st);
+document.getElementById('built').textContent = T.built;
+
+// ---- 索引 ----
+const byKey = {}, next = {};
+E.forEach((r, i) => { r.i = i; byKey[(r.key || r.k).toLowerCase()] = r; });
+E.forEach(r => (r.par || []).concat(r.ph || []).forEach(p => (next[p.toLowerCase()] = next[p.toLowerCase()] || []).push(r)));
+// まとまり: ダンプがあれば Thaumonomicon のタブ、無ければ mod
+const GROUPS = HAS_DUMP
+  ? T.tabs.map(t => ({ id: t.id, n: t.n, items: E.filter(r => r.c === t.id) }))
+  : T.mods.map(m => ({ id: m, n: [m, m], items: E.filter(r => r.m === m) }));
+if (HAS_DUMP) {  // ダンプに無い (タブ不明の) 研究
+  const rest = E.filter(r => !r.c);
+  if (rest.length) GROUPS.push({ id: '_none', n: ['タブ不明', 'Unknown tab'], items: rest });
+  GROUPS.forEach(g => g.items.sort((a, b) => a.xy && b.xy ? a.xy[0] - b.xy[0] || a.xy[1] - b.xy[1] : 0));
+}
+const groupOf = {}; GROUPS.forEach(g => g.items.forEach(r => (groupOf[r.i] = g.id)));
+if (!GROUPS.find(g => g.id === st.g)) st.g = GROUPS[0].id;
+
+// ---- 文の変換 (lang の Thaumcraft 書式 → fmt に渡せる形) ----
+const MARK_IMG = '\u0001', MARK_LINE = '\u0002';
+function tc(s, hl) {
+  s = (s || '').replace(/<IMG>[\s\S]*?<\/IMG>/gi, MARK_IMG).replace(/<LINE>/gi, MARK_LINE).replace(/<BR>/gi, '\n').replace(/\\n/g, '\n').replace(/%%/g, '%');
+  return fmt(s, hl).replace(/\u0001/g, '<span class="img">［図］</span>').replace(/\u0002/g, '<span class="rule"></span>');
+}
+const txt = (pair, en) => pair ? (en ? pair[1] : pair[0]) : '';
+const title = r => st.mode === 'en' ? txt(r.n, 1) : txt(r.n, 0) || r.k;
+const plain = s => (s || '').replace(/<IMG>[\s\S]*?<\/IMG>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/§./g, '').replace(/\s+/g, ' ').trim();
+const pass = r => st.filt === '' || (st.filt === 'w' ? !!r.w : String(r.t) === st.filt);
+
+// ---- ナビ ----
+const nav = document.getElementById('nav'), sel = document.getElementById('chapsel'), view = document.getElementById('view');
+const gName = g => strip(st.mode === 'en' ? g.n[1] : g.n[0]);
+function renderNav() {
+  nav.innerHTML = GROUPS.map(g => {
+    const n = g.items.length, a = g.items.filter(r => r.t === 2).length, u = g.items.filter(r => r.t === 0).length;
+    const po = n ? (n - a - u) / n * 100 : 0, pa = n ? a / n * 100 : 0;
+    return `<a href="#g=${encodeURIComponent(g.id)}" class="${g.id === st.g && !st.q ? 'on' : ''}">${esc(gName(g))}
+      <div class="sub"><span>${n} 研究</span><span>${a ? `公式 ${Math.round(po)}% + AI ${Math.round(pa)}%` : `訳 ${Math.round(po)}%`}</span></div><div class="bar"><i style="width:${po}%"></i><i class="ai" style="width:${pa}%"></i></div></a>`;
+  }).join('');
+  sel.innerHTML = GROUPS.map(g => `<option value="${esc(g.id)}"${g.id === st.g ? ' selected' : ''}>${esc(gName(g))}（${g.items.length}件）</option>`).join('');
+}
+sel.onchange = () => { location.hash = 'g=' + encodeURIComponent(sel.value); };
+
+// ---- 研究カード ----
+function link(key) {
+  const r = byKey[key.toLowerCase()];
+  return r ? `<a href="#r=${encodeURIComponent(r.key || r.k)}">${esc(strip(title(r)))}</a>` : `<span class="miss">${esc(key)}</span>`;
+}
+function depsHtml(r) {
+  const rows = [];
+  if (r.par && r.par.length) rows.push(['前提', r.par.map(link).join('')]);
+  if (r.ph && r.ph.length) rows.push(['隠れた前提', r.ph.map(link).join('')]);
+  const nx = next[(r.key || r.k).toLowerCase()];
+  if (nx && nx.length) rows.push(['後続', nx.map(x => link(x.key || x.k)).join('')]);
+  if (r.sib && r.sib.length) rows.push(['同時に解放', r.sib.map(link).join('')]);
+  if (r.w) rows.push(['歪み', `永続 ${r.w[0]} ／ 粘着 ${r.w[1]}（研究の完了時に受ける）`]);
+  if (r.asp) rows.push(['必要な相', esc(r.asp)]);
+  if (r.trig) rows.push(['解放のきっかけ', esc(r.trig.join(' ／ '))]);
+  if (r.xm) rows.push(['ページ追加', esc(r.xm.join('、'))]);
+  if (HAS_DUMP && !r.key) rows.push(['', '<span class="miss">ダンプに無い研究（前提・タブ不明）</span>']);
+  return rows.length ? `<div class="deps">${rows.map(([a, b]) => `<div><span class="lbl">${a}</span>${b}</div>`).join('')}</div>` : '';
+}
+function pagesHtml(r, hl) {
+  if (!r.p.length) return '<div class="meta">（本文なし）</div>';
+  return r.p.map((p, i) => {
+    const body = st.mode === 'both'
+      ? `<div class="cols"><div><div class="colh">日本語</div>${tc(p[0], hl)}</div><div><div class="colh">English</div>${tc(p[1], hl)}</div></div>`
+      : tc(st.mode === 'en' ? p[1] : p[0], hl);
+    return `<div class="page">${r.p.length > 1 ? `<span class="pno">${i + 1}/${r.p.length}</span>` : ''}${body}</div>`;
+  }).join('');
+}
+function card(r, idx, hl, openIt, snip) {
+  const sub = r.s ? txt(r.s, st.mode === 'en') : '';
+  const en2 = st.mode === 'both' && r.n && strip(r.n[1]) !== strip(r.n[0]) ? ` ／ ${tc(r.n[1], hl)}` : '';
+  const badge = (r.t === 0 ? '<span class="badge untr">未訳あり</span>' : r.t === 2 ? '<span class="badge ai" title="公式訳が無い部分をAIで翻訳">AI訳</span>' : '')
+    + (r.w ? `<span class="badge warp" title="研究の完了時に受ける歪み">歪み ${r.w[0] + r.w[1]}</span>` : '');
+  return `<details class="q" id="r-${r.i}"${openIt ? ' open' : ''}><summary>${idx != null ? `<span class="num">${idx}</span>` : ''}<span class="nm">${tc(title(r), hl)}${en2}${sub ? `<span class="sub2">${tc(sub, hl)}</span>` : ''}${snip || ''}</span>${badge}</summary>
+    <div class="body">${pagesHtml(r, hl)}${depsHtml(r)}<div class="qid">${esc(r.key || r.k)}${r.m ? ` ・ ${esc(r.m)}` : ''}</div></div></details>`;
+}
+
+function renderGroup(focus) {
+  const g = GROUPS.find(x => x.id === st.g) || GROUPS[0];
+  const items = g.items.filter(pass);
+  const n = g.items.length, a = g.items.filter(r => r.t === 2).length, u = g.items.filter(r => r.t === 0).length, w = g.items.filter(r => r.w).length;
+  view.innerHTML = (HAS_DUMP ? '' : '<div class="nodump">前提・後続・歪みを表示するには、ゲーム内 NEI のデータダンプ「tc4research」を取って <code>thaumonomicon\\src\\tc4research.csv</code> に置き、生成し直してください（README 参照）。今は mod ごとに並べています。</div>')
+    + `<div class="chhead"><h2>${esc(gName(g))}</h2>${st.mode !== 'en' && g.n[1] !== g.n[0] ? `<div class="en">${esc(strip(g.n[1]))}</div>` : ''}</div>
+    <div class="meta">${n} 研究 ／ 公式訳のみ ${n - a - u} ／ AI訳を含む ${a} ／ 未訳を含む ${u}${HAS_DUMP ? ` ／ 歪みあり ${w}` : ''}${st.filt !== '' ? ` ／ 絞り込み: ${items.length} 件` : ''}</div>
+    ${items.map((r, i) => card(r, i + 1, null, r.i === focus)).join('') || '<div class="empty">該当なし</div>'}`;
+  if (focus != null) requestAnimationFrame(() => { const el = document.getElementById('r-' + focus); if (el) el.scrollIntoView({ block: 'start' }); });
+  else window.scrollTo(0, 0);
+}
+
+const reEsc = w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function renderSearch() {
+  const words = st.q.trim().split(/\s+/).filter(Boolean);
+  const res = words.map(w => new RegExp(reEsc(w), 'i'));
+  const hl = new RegExp(words.map(reEsc).join('|'), 'gi');
+  const hits = E.filter(r => pass(r) && (() => {
+    const all = [r.n, r.s, ...r.p].filter(Boolean).map(p => plain(p[0]) + ' ' + plain(p[1])).join(' ') + ' ' + r.k;
+    return res.every(re => re.test(all));
+  })());
+  view.innerHTML = `<div class="chhead"><h2>検索: ${esc(st.q)}</h2></div><div class="meta">${hits.length} 件</div>`
+    + (hits.slice(0, 300).map(r => {
+      const g = GROUPS.find(x => x.id === groupOf[r.i]);
+      return card(r, null, hl, false, g ? `<span class="snip">${esc(gName(g))}</span>` : '');
+    }).join('') || '<div class="empty">該当なし</div>') + (hits.length > 300 ? '<div class="meta">（先頭 300 件を表示）</div>' : '');
+  window.scrollTo(0, 0);
+}
+
+function render(focus) { renderNav(); if (st.q) renderSearch(); else renderGroup(focus); }
+
+// ---- 操作 ----
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith('g=')) { st.g = h.slice(2); st.q = ''; document.getElementById('search').value = ''; render(); }
+  else if (h.startsWith('r=')) {
+    const r = byKey[h.slice(2).toLowerCase()];
+    if (r) { st.g = groupOf[r.i]; st.q = ''; document.getElementById('search').value = ''; render(r.i); }
+  } else render();
+}
+window.addEventListener('hashchange', route);
+let timer;
+document.getElementById('search').addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => { st.q = e.target.value; render(); }, 200); });
+document.getElementById('mode').addEventListener('click', e => {
+  const m = e.target.dataset.m; if (!m) return;
+  st.mode = m; save();
+  document.querySelectorAll('#mode button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+  render();
+});
+document.getElementById('filt').onchange = e => { st.filt = e.target.value; render(); };
+document.getElementById('expand').onclick = () => {
+  const ds = [...document.querySelectorAll('details.q')], open = !ds.every(d => d.open);
+  ds.forEach(d => (d.open = open));
+};
+document.getElementById('theme').onclick = () => {
+  const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? 'light' : 'dark'; save();
+};
+document.querySelectorAll('#mode button').forEach(b => b.classList.toggle('on', b.dataset.m === st.mode));
+route();
+</script>
+</body>
+</html>
