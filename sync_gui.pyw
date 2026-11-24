@@ -34,6 +34,9 @@ QUEST_DIR = "config/betterquesting/DefaultQuests"
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 GAME_LANG = HERE / "dist" / "config" / "txloader" / "forceload" / "betterquesting" / "lang" / "ja_JP.lang"
 GAME_LANG_REL = Path("config", "txloader", "forceload", "betterquesting", "lang", "ja_JP.lang")
+THAUM = HERE / "thaumonomicon"  # Thaumonomicon の AI 訳 (forceload/<mod>/lang/ja_JP.lang を mod ごとに出力)
+THAUM_FORCE = THAUM / "dist" / "config" / "txloader" / "forceload"
+THAUM_MARK = "# GTNH Thaumonomicon AI 訳"  # 自分で置いたファイルの目印 (古くなったら消すため)
 SETTINGS = HERE / "sync_gui_settings.json"  # 反映先フォルダの記憶 (git 管理外)
 
 
@@ -184,15 +187,44 @@ class App:
         data = GAME_LANG.read_bytes()
         if dst.exists() and dst.read_bytes() == data:
             self.log(f"変更なし: {dst}")
-            return
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        if dst.exists():
-            bak = dst.with_suffix(".lang.bak")
-            shutil.copy2(dst, bak)
-            self.log(f"既存ファイルを退避: {bak}")
-        dst.write_bytes(data)
-        self.log(f"コピーしました: {dst}")
+        else:
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            if dst.exists():
+                bak = dst.with_suffix(".lang.bak")
+                shutil.copy2(dst, bak)
+                self.log(f"既存ファイルを退避: {bak}")
+            dst.write_bytes(data)
+            self.log(f"コピーしました: {dst}")
+        self.copy_thaum(game_dir)
         self.log("ゲームの言語を日本語にして起動すると反映されます (起動中の場合は再起動してください)。")
+
+    def copy_thaum(self, game_dir):
+        """Thaumonomicon の AI 訳を forceload/<mod>/lang/ja_JP.lang に置く。
+        公式訳と同じフォルダ名にすると、公式の load 側より後に読まれて未訳分だけ上書きされる。"""
+        force = game_dir / "config" / "txloader" / "forceload"
+        want = {}
+        if THAUM_FORCE.is_dir():
+            for f in THAUM_FORCE.glob("*/lang/ja_JP.lang"):
+                want[f.parent.parent.name] = f.read_bytes()
+        n_new = n_same = n_del = 0
+        for mod, data in want.items():
+            dst = force / mod / "lang" / "ja_JP.lang"
+            if dst.exists() and dst.read_bytes() == data:
+                n_same += 1
+                continue
+            if dst.exists() and not dst.read_text(encoding="utf-8", errors="replace").startswith(THAUM_MARK):
+                self.log(f"自分で置いたものではないので上書きしません: {dst}")
+                continue
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(data)
+            n_new += 1
+        # 公式が訳し終えるなどして要らなくなった AI 訳は消す (目印のあるものだけ)
+        if force.is_dir():
+            for f in force.glob("*/lang/ja_JP.lang"):
+                if f.parent.parent.name not in want and f.read_text(encoding="utf-8", errors="replace").startswith(THAUM_MARK):
+                    f.unlink()
+                    n_del += 1
+        self.log(f"Thaumonomicon: 更新 {n_new} / 変更なし {n_same} / 削除 {n_del} (mod 単位)")
 
     # ---- 処理本体 ----
     def run_all(self):
@@ -220,6 +252,8 @@ class App:
                 shutil.copy2(dst, dst.with_suffix(".lang.bak"))
             dst.write_bytes(data)
             self.log(f"{name}: 更新しました ({len(data):,} bytes)")
+        self.log("== Thaumonomicon の公式訳を取得 ==")
+        self.run([str(self.python()), str(THAUM / "fetch.py")], cwd=THAUM)
 
     def update_modpack(self):
         self.log("== クエスト定義を更新 ==")
@@ -236,13 +270,19 @@ class App:
                                creationflags=NO_WINDOW).stdout.decode().strip()
         self.log("変更なし" if before == after else f"更新しました ({before[:8]} → {after[:8]})")
 
-    def build(self):
-        self.log("== HTMLを生成 ==")
+    @staticmethod
+    def python():
         py = Path(sys.executable)
         if py.name.lower() == "pythonw.exe":  # 出力を受け取るため python.exe で実行
             py = py.with_name("python.exe")
-        self.run([str(py), "-I", str(HERE / "build_questbook_html.py"),
+        return py
+
+    def build(self):
+        self.log("== HTMLを生成 ==")
+        self.run([str(self.python()), "-I", str(HERE / "build_questbook_html.py"),
                   str(SRC / "ja_JP.lang"), str(SRC / "en_US.lang")])
+        self.log("== Thaumonomicon のゲーム用ファイルを生成 ==")
+        self.run([str(self.python()), str(THAUM / "build.py")], cwd=THAUM)
         self.log("完了。未訳や原文更新があれば、翻訳は Claude に依頼してください。")
 
 
