@@ -3,7 +3,12 @@
 使い方: python fetch.py"""
 import json, re, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from common import SRC, KEY
+from common import SRC, KEY, NAMES
+
+# 研究ページは無いが、本文によく出るアイテム名の公式訳を用語集に使う mod (フォルダ名の [modid])
+NAME_MODS = {"alchemicalwizardry", "witchery", "botania", "etfuturum", "gregtech", "twilightforest",
+             "bloodarsenal", "thaumcraftneiplugin", "extrautils", "appliedenergistics2", "ic2", "enderio",
+             "harvestcraft", "minecraft", "magicbees", "forestry", "tinker", "miscutils", "bartworks"}
 
 RAW = "https://raw.githubusercontent.com/GTNewHorizons/GTNH-Translations/master/"
 TREE = "https://api.github.com/repos/GTNewHorizons/GTNH-Translations/git/trees/master?recursive=1"
@@ -31,6 +36,11 @@ def main():
         name, enp, jap = a
         en = get(enp)
         if not any(KEY.search(l.split("=", 1)[0]) for l in en.splitlines() if "=" in l):
+            mid = re.search(r"\[(.+)\]$", name)
+            if mid and mid[1] in NAME_MODS:
+                NAMES.mkdir(parents=True, exist_ok=True)
+                (NAMES / f"{name}.en.lang").write_text(en, encoding="utf-8")
+                (NAMES / f"{name}.ja.lang").write_text(get(jap), encoding="utf-8")
             return None
         (SRC / f"{name}.en.lang").write_text(en, encoding="utf-8")
         (SRC / f"{name}.ja.lang").write_text(get(jap), encoding="utf-8")

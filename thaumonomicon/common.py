@@ -5,6 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SRC = HERE / "src"          # 公式の英語 (<mod>.en.lang) と日本語 (<mod>.ja.lang)
+NAMES = SRC / "names"       # 用語集だけに使う mod (研究ページなし)
 WIN = HERE / "work" / "in"  # AI 訳の元にした英語
 WOUT = HERE / "work" / "out"  # AI 訳
 DIST = HERE / "dist"        # ゲーム用 (config/txloader/forceload/<mod>/lang/ja_JP.lang)

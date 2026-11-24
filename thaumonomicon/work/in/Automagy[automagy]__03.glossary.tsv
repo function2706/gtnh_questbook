@@ -1,45 +1,58 @@
-Order Crystal Cluster	秩序の結晶株
 Water Crystal Cluster	水の結晶株
+Order Crystal Cluster	秩序の結晶株
 Thaumostatic Harness	魔動制御装備
 Essentia Aggregator	エッセンシアアグリゲーター
-Hungry Hand Mirror	はらぺこ手鏡
 Essentia Reservoir	エッセンシア貯蔵槽
+Hungry Hand Mirror	はらぺこ手鏡
 Golem Linking Bell	ゴーレムリンクの鐘
-Golemic Inhibitor	ゴーレム抑制剤
 Silverwood Planks	シルバーウッドの木材
-Remote Comparator	リモートコンパレーター
 Magic Hand Mirror	魔法の手鏡
+Remote Comparator	リモートコンパレーター
+Golemic Inhibitor	ゴーレム抑制剤
 Inventarium Core	インベンタリウムコア
 Runic Whitelist	ルーンのホワイトリスト
+Crystal Cluster	結晶株
 Crystalline Eye	結晶化した目
-Thaumium Block	魔導金属ブロック
-Research Notes	研究メモ
-Essentia Tubes	エッセンシア管
 Standard Magic	標準的魔術機関車
 Essentia Locus	エッセンシアローカス
-Golem Fetter	ゴーレム拘束ブロック
-Magic Mirror	魔法の鏡
-Hungry Chest	はらぺこチェスト
+Research Notes	研究メモ
+Thaumium Block	魔導金属ブロック
+Essentia Tubes	エッセンシア管
+Reinforcement	補強子
 Runic Matrix	ルーンのマトリクス
 Amber Bricks	琥珀レンガ
-Finical Maw	気難しいマウ
+Magic Mirror	魔法の鏡
+Golem Fetter	ゴーレム拘束ブロック
+Hungry Chest	はらぺこチェスト
 Empty Space	空間
-Hungry Maw	飢えているマウ
+Finical Maw	気難しいマウ
 Vis Reader	Visリーダー
 Redcrystal	レッドクリスタル
 Warded Jar	保護瓶
+Hungry Maw	飢えているマウ
 Tally Box	タリーボックス
+Reservoir	貯水槽
+Potentia	ポテンシア
 The Core	ザ・コア
 Research	研究について
+Output:	出力:
+Crystal	クリスタル
 Signal	信号
-Aspect	相
-Hungry	飢餓
 Normal	通常
-Glass	ガラス
-Block	ブロック
-Track	レール
-Heart	ハート
+Aspect	相
+Planks	木材
+Spider	クモ
+Hungry	飢餓
+Spirit	霊魂
+Quartz	クォーツ
+Device	装置
 Amber	琥珀
-Empty	空
+Glass	ガラス
+Heart	ハート
+Track	レール
+Still	蒸留機
 Golem	ゴーレム
+Empty	空
+Block	ブロック
 Name	タイトル
+Will	意思

@@ -20,6 +20,7 @@
 ## 用語
 - `work/in/<チャンク>.glossary.tsv` は、公式訳の付いたアイテム名・研究名（英語<TAB>日本語）。その語がそのアイテムを指すときは必ずこの訳を使う（多少ノイズもあるので、文意に合わないものは無視）。
 - 用語集に無い Thaumcraft の基本語：Aspect＝相、Essentia＝エッセンシア、Vis＝Vis、Wand＝杖、Wand Focus＝杖星（「Wand Focus: Fire」＝「炎の杖星」）、Node＝節（オーラ節）、Taint＝汚染、Warp＝歪み、Thaumaturge＝魔導師、Infusion＝注入、Arcane Worktable＝神秘の作業台、Golem＝ゴーレム、Research Table＝研究テーブル。
+- 用語集に無い他 mod のアイテム（Blood Magic・Witchery・Botania など）は、`src/names/<mod>.ja.lang` と `src/<mod>.ja.lang` を grep して公式名を使う。自分で訳語を作るのは公式名が見つからないときだけ。
 - mod 名・人名・学名など固有名はそのまま英語でよい。
 
 ## 検査

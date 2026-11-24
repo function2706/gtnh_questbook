@@ -1,10 +1,10 @@
 Runed Obsidian (Zombie)	ルーンの刻まれた黒曜石 (ゾンビ)
-Golem Upgrade: Entropy	無秩序のアップグレード
 Runed Obsidian (Ghast)	ルーンの刻まれた黒曜石 (ガスト)
 Runed Obsidian (Slime)	ルーンの刻まれた黒曜石 (スライム)
 Runed Obsidian (Skull)	ルーンの刻まれた黒曜石 (頭蓋骨)
-Golem Upgrade: Order	秩序のアップグレード
+Golem Upgrade: Entropy	無秩序のアップグレード
 Runed Obsidian (Bat)	ルーンの刻まれた黒曜石 (コウモリ)
+Golem Upgrade: Order	秩序のアップグレード
 Golem's Workbench	ゴーレムの作業台
 Dimensional Lure	次元的な誘惑
 Advanced Golems	高度なゴーレム
@@ -16,14 +16,25 @@ Ember Heart	燃え盛る心臓
 Nethermind	ネザーマインド
 Workbench	作業台
 Research	研究について
+Output:	出力:
 Special	特殊
 Signal	信号
 Normal	通常
+Target	的
+Zombie	ゾンビ
+Device	装置
+Nitor	ニトロ
+Heart	ハート
+Light	工業用照明
+Still	蒸留機
+Craft	クラフト
+Blood	血液
+Speed	俊足
+Golem	ゴーレム
+Empty	空
 Block	ブロック
 Stone	石
-Heart	ハート
-Nitor	ニトロ
-Empty	空
-Golem	ゴーレム
-Drop	滴
+Rune	ルーン
 Name	タイトル
+Drop	滴
+Will	意思

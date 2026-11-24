@@ -5,35 +5,55 @@ Ethereal Shard	エーテルの欠片
 Warded Syringe	保護の注射器
 Seroconverter	セロコンバーター
 Blood Syringe	血液入りの注射器
-Curative Vat	施術用水槽
 Node Monitor	ノードモニター
+Night Vision	暗視
 Blast Phials	破裂する薬瓶
-Vis Storage	Vis貯蔵
+Curative Vat	施術用水槽
 Thaumometer	ソーモメーター
-Vis Dynamo	Visダイナモ
+very strong	すごく強いようだ
+Vis Storage	Vis貯蔵
 Warded Jar	保護瓶
-Injection	注射器
-Discovery	研究成果
+Vis Dynamo	Visダイナモ
+Centrifuge	遠心分離機
 Aura Node	オーラ節
 Alchemite	アルケマイト
-Infusion	注入
+Capacity:	容量:
+Discovery	研究成果
+Injection	注射器
 Injector	射出器
 Crucible	るつぼ
+Produces	燃料で稼働中
+Infusion	注入
 Research	研究について
+Output:	出力:
 Storage	容量
-Special	特殊
-Alchemy	錬金
+The Vat	醸造桶
 Syringe	注射器
+Alchemy	錬金
+Special	特殊
 Signal	信号
-Aspect	相
+Button	ボタン
+Potion	ポーション
 Frugal	節約
 Broken	破損
-Potion	ポーション
-Track	レール
+Zombie	ゾンビ
+Aspect	相
+Manual	説明書
+common	普通のようだ
+Device	装置
 Heart	ハート
-Empty	空
+Light	工業用照明
+Track	レール
+Still	蒸留機
+Blood	血液
+Speed	俊足
 Shard	結晶片
-Drop	滴
+Empty	空
+Seeds	種
+Soil	土壌
 Meat	肉
-Name	タイトル
 Fill	充填
+Name	タイトル
+Drop	滴
+Drum	ドラム
+Will	意思

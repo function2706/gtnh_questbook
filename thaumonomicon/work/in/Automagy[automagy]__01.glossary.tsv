@@ -5,36 +5,53 @@ Mercurial Redcrystal	マーキュリアルレッドクリスタル
 Amplified Redcrystal	増幅レッドクリスタル
 Aqueous Admixture	水性混合物
 Dense Redcrystal	高密度レッドクリスタル
-Arcane Worktable	神秘の作業台
 Slivers of Magic	魔法の小片
-Enchanted Paper	魅惑的な紙
+Arcane Worktable	神秘の作業台
 Essentia Mirror	エッセンシアの鏡
-Standard Magic	標準的魔術機関車
+Enchanted Paper	魅惑的な紙
 Dim Redcrystal	薄暗いレッドクリスタル
+Standard Magic	標準的魔術機関車
+Magic Mirror	魔法の鏡
+Enchantments	エンチャント
 Thirsty Tank	渇きのタンク
 Greedy Chest	貪欲なチェスト
-Magic Mirror	魔法の鏡
 Hungry Chest	はらぺこチェスト
-Enchantments	エンチャント
 Empty Space	空間
 Redcrystal	レッドクリスタル
-Discovery	研究成果
 Hourglass	砂時計
+Materials	素材
+Worktable	加工作業台
+Discovery	研究成果
 Research	研究について
+Output:	出力:
+Crystal	クリスタル
 Special	特殊
 Signal	信号
-Aspect	相
-Hungry	飢餓
-Normal	通常
+Powder	粉
+Letter	手紙
 Bucket	バケツ
+Normal	通常
+Target	的
+Travel	トラベル
 Timer:	タイマー:
 Gather	収集
+Aspect	相
+Hungry	飢餓
+common	普通のようだ
+Device	装置
+Chain	鎖
 Glass	ガラス
+Stock	だし汁
+Still	蒸留機
+Build	設置
 Table	テーブル
+Empty	空
 Block	ブロック
 Stone	石
-Empty	空
-Name	タイトル
-Fill	充填
+Torch	石の松明
 Tank	タンク
+Fill	充填
+Name	タイトル
+Jump	跳躍
+Will	意思
 Book	本

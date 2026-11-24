@@ -9,28 +9,39 @@ Avarice Pearl	貪欲なパール
 Miser's Pearl	坑夫のパール
 Thirsty Tank	渇きのタンク
 Greedy Chest	貪欲なチェスト
-Eager Chest	熱心なチェスト
 Empty Space	空間
-Silk Touch	シルクタッチ
+Eager Chest	熱心なチェスト
 Vis Reader	Visリーダー
 Redcrystal	レッドクリスタル
-Tally Box	タリーボックス
+Silk Touch	シルクタッチ
 Aura Node	オーラ節
-Infusion	注入
+Capacity:	容量:
+Materials	素材
+Tally Box	タリーボックス
 Crucible	るつぼ
-Research	研究について
 Unstable	不安定
+Infusion	注入
+Research	研究について
 Machine	機械
+Output:	出力:
 Signal	信号
-Aspect	相
 Normal	通常
-Block	ブロック
-Track	レール
-Nitor	ニトロ
+Target	的
+Aspect	相
+common	普通のようだ
+Device	装置
 Amber	琥珀
+Nitor	ニトロ
+Light	工業用照明
+Track	レール
+Still	蒸留機
+Speed	俊足
+Altar	祭壇
 Empty	空
-Milk	ミルク
-Name	タイトル
-Fill	充填
-Tank	タンク
+Block	ブロック
 Ring	指輪
+Tank	タンク
+Fill	充填
+Name	タイトル
+Will	意思
+Milk	ミルク

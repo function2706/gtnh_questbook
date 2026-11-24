@@ -1,8 +1,8 @@
 Runed Obsidian (Celerity)	ルーンの刻まれた黒曜石 (加速)
 Runed Obsidian (Crystal)	ルーンの刻まれた黒曜石 (結晶)
 Runed Obsidian (Light)	ルーンの刻まれた黒曜石 (光)
-Order Crystal Cluster	秩序の結晶株
 Runed Obsidian (Soul)	ルーンの刻まれた黒曜石 (魂)
+Order Crystal Cluster	秩序の結晶株
 Golem Animation Core	ゴーレムコア
 Enchanting Bookshelf	魅惑的な本棚
 Scrivener's Oculus	代書人のオクルス
@@ -12,32 +12,47 @@ Inventarium Core	インベンタリウムコア
 Requisition Tome	要求の書見台
 Advanced Golems	高度なゴーレム
 Crystalline Eye	結晶化した目
+Crystal Cluster	結晶株
 Enchanted Paper	魅惑的な紙
 Standard Magic	標準的魔術機関車
-Melding Mirror	併合の鏡
 Runed Obsidian	ルーンの刻まれた黒曜石
+Melding Mirror	併合の鏡
 Unseen Scribe	見えざる筆記者
-Memory Block	記憶のブロック
-Magic Mirror	魔法の鏡
 Amber Bricks	琥珀レンガ
+Magic Mirror	魔法の鏡
+Memory Block	記憶のブロック
 Amber Block	琥珀ブロック
 Nethermind	ネザーマインド
 Vis Relay	Vis中継器
 Workbench	作業台
+Materials	素材
+Unstable	不安定
 The Core	ザ・コア
 Research	研究について
-Unstable	不安定
-Storage	容量
-Special	特殊
 Display	ディスプレイ
+Pattern	木型
+Output:	出力:
+Storage	容量
+Crystal	クリスタル
+Special	特殊
 Signal	信号
+Button	ボタン
 Normal	通常
-Table	テーブル
-Block	ブロック
-Heart	ハート
+Quartz	クォーツ
+Device	装置
 Amber	琥珀
-Empty	空
+Heart	ハート
+Light	工業用照明
+Still	蒸留機
+Craft	クラフト
+Speed	俊足
 Golem	ゴーレム
-Drop	滴
-Name	タイトル
+Table	テーブル
+Empty	空
+Block	ブロック
+Rock	石
+Rune	ルーン
 Fill	充填
+Name	タイトル
+Drop	滴
+Will	意思
