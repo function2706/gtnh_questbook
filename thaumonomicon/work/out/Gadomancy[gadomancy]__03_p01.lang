@@ -1,0 +1,7 @@
+tc.research_name.GADOMANCY.REVEALER=魔導の視覚
+tc.research_text.GADOMANCY.REVEALER=見えるものを見る
+gadomancy.research_page.REVEALER.1=洞察の眼鏡を徹底的に調べた結果、どんな兜にも同じ性質を与えられるエンチャントを考案した。<BR> このエンチャントを施した兜は、着用者がオーラ節や瓶の中のエッセンシアの量を見られるようにする。ただし、眼鏡が持つVisの割引効果は得られない。
+tc.research_name.GADOMANCY.ARMORDISGUISE=防具の偽装
+tc.research_text.GADOMANCY.ARMORDISGUISE=さあ、ゲームを始めよう！
+gadomancy.research_page.ARMORDISGUISE.1=防具の見た目を変える方法を見つけた。元の防具の効果はそのまま残り、着用したときの見た目だけが偽装に使った防具のものになる。<BR> 注入の中央の台座に元の防具を置き、偽装に使う防具を外周の台座に置く。<BR>ただし、偽装に使ったアイテムはもう一方の防具に溶け込み、残るのはその見た目だけだ。
+gadomancy.research_page.ARMORDISGUISE.4=考え直してみると、新しい見た目にしたい防具の代わりに透明化のポーションを使えば、ポーションが防具に溶け込み、着用時に完全に透明になるかもしれない。<LINE>偽装した防具を浄化の液体に投げ込むと、反応が起きて偽装の効果が消える。偽装に使った防具はもう一方の防具から引き剥がされ、偽装されていた防具のそばに不思議と再び現れる。

@@ -1,0 +1,66 @@
+import sys
+out=sys.argv[1]
+L=["tc.research_category.RBRINGS=Random Boubles"]
+els=[("AER","風"),("TERRA","大地"),("IGNIS","炎"),("AQUA","水"),("ORDO","秩序"),("PERDITIO","無秩序")]
+P="randomboubles_research_"
+for k,j in els:
+    L+=[f"{P}name.RBAPPRENTICERINGOF{k}={j}の指輪",
+        f"{P}text.RBAPPRENTICERINGOF{k}={j}の魔法が形を成した輪。",
+        f"{P}page.RBAPPRENTICERINGOF{k}.1=世界を旅するうちに、{j}の魔法と強い親和性を持つらしい指輪を見つけた。<BR>異なる親和性を持つ指輪がほかにもあるに違いない。<BR><BR>それらをすべて研究したらどうなるのだろうか……",
+        f"{P}name.RBMAGICIANSRINGOF{k}=魔術師の{j}の指輪",
+        f"{P}text.RBMAGICIANSRINGOF{k}=固まった{j}のかけら。",
+        f"{P}page.RBMAGICIANSRINGOF{k}.1=指輪にさらに{j}の魔法を込めることで、指輪をいっそう強くする方法を見つけた。<BR><BR>指輪をさらに強力にする方法はほかにもあるに違いない……",
+        f"{P}name.RBARCHMAGESRINGOF{k}=大魔導師の{j}の指輪",
+        f"{P}text.RBARCHMAGESRINGOF{k}=結晶化した{j}の輪。",
+        f"{P}page.RBARCHMAGESRINGOF{k}.1=魔法の付与に関する飛躍的な進展により、指輪をさらに強化する方法を見つけた。<BR><BR>創造そのものの力を曲げる方法でも見つけない限り、これが限界だろう……",
+        f"{P}name.RBMASTERSRINGOF{k}=魔導の達人の{j}の指輪",
+        f"{P}text.RBMASTERSRINGOF{k}=始原の{j}の輪。",
+        f"{P}page.RBMASTERSRINGOF{k}.1=驚くべき発見だ。真珠は現実そのものを歪めるようで、指輪を最後にもう一度強化するのに打ってつけの素材らしい。指輪を真珠にさらすだけで強化できる。真珠は注入が終わると戻ってくる。"]
+SKY_C="空の力が互いにどう作用し合うかに着想を得て、風、炎、秩序の組み合わせが調和することを突き止めた。"
+EARTH_C="足元の大地の力が互いにどう作用し合うかに着想を得て、大地、水、無秩序の組み合わせが調和することを突き止めた。"
+LOSS="<BR><BR>残念ながら完成した指輪は力の多くを失ってしまうが、失われた力を取り戻す方法が見つかるかもしれない……"
+MERGE="指輪に力を取り戻させる唯一の方法は、複数の指輪を一つに融合させることだとわかった。"
+L+=["randomboubles_research_name.RBMASTEROFTHEELEMENTALRINGS=指輪の達人",
+"randomboubles_research_text.RBMASTEROFTHEELEMENTALRINGS=元素の指輪の達人",
+"randomboubles_research_page.RBMASTEROFTHEELEMENTALRINGS.1=指輪のような小さな品に遥かに多くの力を押し込んだことで、この方面の研究は行き着くところまで行き着いた。<BR>指輪を強化する別の方法を探る時が来たのかもしれない……",
+"randomboubles_research_name.RBTHEORYRINGOFCOMBINATIONS=指輪の組み合わせ",
+"randomboubles_research_text.RBTHEORYRINGOFCOMBINATIONS=組み合わさった魔法の力",
+"randomboubles_research_page.RBTHEORYRINGOFCOMBINATIONS.1=大発見だ！<BR>指輪同士を作用させることに注目した結果、異なる指輪を組み合わせて複数の相に作用させられることに気づいた。<BR><BR>さて……<BR>どんな組み合わせが可能か研究するとしよう……",
+"randomboubles_research_name.RBTHEORYRINGOFMAGICALPROTECTION=防護の理論",
+"randomboubles_research_text.RBTHEORYRINGOFMAGICALPROTECTION=知識の過負荷",
+"randomboubles_research_page.RBTHEORYRINGOFMAGICALPROTECTION.1=作り上げた指輪をいじっているうちに、ふと気づいた。どの指輪も魔導障壁のエンチャントを受け入れるようだ。複数のレベルを施せるが、費用は通常どおり増えていく。",
+"randomboubles_research_name.RBSPELLCASTERSRINGOFTHESKY=呪文使いの第一の組み合わせ",
+"randomboubles_research_text.RBSPELLCASTERSRINGOFTHESKY=空を見上げて",
+f"randomboubles_research_page.RBSPELLCASTERSRINGOFTHESKY.1={SKY_C}<BR><BR>真珠は注入が終わると戻ってくる。{LOSS}",
+f"randomboubles_research_page.RBSPELLCASTERSRINGOFTHESKY.WG.1={SKY_C}<BR><BR>これにより始原の真珠の力の大半が吸い取られ、力を失った真珠が残る。{LOSS}",
+"randomboubles_research_name.RBEXOTICRINGOFTHESKY=空の第二の組み合わせ",
+"randomboubles_research_text.RBEXOTICRINGOFTHESKY=空の力を精錬する",
+f"randomboubles_research_page.RBEXOTICRINGOFTHESKY.1={MERGE}<BR><BR>この段階でも始原の真珠が残る。",
+f"randomboubles_research_page.RBEXOTICRINGOFTHESKY.WG.1={MERGE}<BR><BR>この段階でも力を失った真珠が残る。",
+"randomboubles_research_name.RBRUNEFORGEDRINGOFTHESKY=空の最後の組み合わせ",
+"randomboubles_research_text.RBRUNEFORGEDRINGOFTHESKY=空の力を調律する",
+"randomboubles_research_page.RBRUNEFORGEDRINGOFTHESKY.1=ついに、指輪の真の力が明らかになった。<BR><BR>この段階でも始原の真珠が残る。",
+"randomboubles_research_page.RBRUNEFORGEDRINGOFTHESKY.GTNH.1=ついに、指輪の真の力が明らかになった。<BR><BR>これにより真珠の力はさらに消費され、不活性な真珠の破片が残る。",
+"randomboubles_research_name.RBSPELLSLINGERSRINGOFTHEEARTH=呪文撃ちの第一の組み合わせ",
+"randomboubles_research_text.RBSPELLSLINGERSRINGOFTHEEARTH=大地を見つめて",
+f"randomboubles_research_page.RBSPELLSLINGERSRINGOFTHEEARTH.1={EARTH_C}<BR><BR>真珠は注入が終わると戻ってくる。{LOSS}",
+f"randomboubles_research_page.RBSPELLSLINGERSRINGOFTHEEARTH.WG.1={EARTH_C}<BR><BR>これにより始原の真珠の力の大半が吸い取られ、力を失った真珠が残る。{LOSS}",
+"randomboubles_research_name.RBEXOTICRINGOFTHEEARTH=大地の第二の組み合わせ",
+"randomboubles_research_text.RBEXOTICRINGOFTHEEARTH=大地の力を精錬する",
+f"randomboubles_research_page.RBEXOTICRINGOFTHEEARTH.1={MERGE}<BR><BR>この段階でも始原の真珠が残る。",
+f"randomboubles_research_page.RBEXOTICRINGOFTHEEARTH.WG.1={MERGE}<BR><BR>この段階でも力を失った真珠が残る。",
+"randomboubles_research_name.RBRUNEFORGEDRINGOFTHEEARTH=大地の最後の組み合わせ",
+"randomboubles_research_text.RBRUNEFORGEDRINGOFTHEEARTH=大地の力を調律する",
+"randomboubles_research_page.RBRUNEFORGEDRINGOFTHEEARTH.1=ついに、指輪の真の力が明らかになった。<BR><BR>この段階でも始原の真珠が残る。",
+"randomboubles_research_page.RBRUNEFORGEDRINGOFTHEEARTH.GTNH.1=ついに、指輪の真の力が明らかになった。<BR><BR>これにより真珠の力はさらに消費され、不活性な真珠の破片が残る。",
+"randomboubles_research_name.RBTHAUMATURGESRING=魔導師の指輪",
+"randomboubles_research_text.RBTHAUMATURGESRING=すべての相のための指輪",
+"randomboubles_research_page.RBTHAUMATURGESRING.1=空の指輪と大地の指輪を組み合わせ、究極の相の指輪を作り上げた。<BR><BR>この注入でも始原の真珠が残る。<BR><BR>この指輪は着用者をありふれた毒や衰弱から守り、簡単な魔導障壁のエンチャントも備えている。だがその代償として、Visを導く力の多くが失われた。またしても力を取り戻す方法を探す時だ……",
+"randomboubles_research_page.RBTHAUMATURGESRING.GTNH.1=空の指輪と大地の指輪を組み合わせ、究極の相の指輪を作り上げた。<BR><BR>この注入でも不活性な真珠の破片が残る。<BR><BR>この指輪は着用者をありふれた毒や衰弱から守り、簡単な魔導障壁のエンチャントも備えている。だがその代償として、Visを導く力の多くが失われた。またしても力を取り戻す方法を探す時だ……",
+"randomboubles_research_name.RBEXOTICTHAUMATURGESRING=異質な魔導師の指輪",
+"randomboubles_research_text.RBEXOTICTHAUMATURGESRING=すべての相の力を帯びて",
+"randomboubles_research_page.RBEXOTICTHAUMATURGESRING.1=これまでと同じく、複数の指輪を組み合わせることでしか真の力は取り戻せない。<BR><BR>ただしこれまでと違い、この注入では始原の真珠が完全に消費される。",
+"randomboubles_research_name.RBRUNEFORGEDTHAUMATURGESRING=ルーン鍛造の魔導師の指輪",
+"randomboubles_research_text.RBRUNEFORGEDTHAUMATURGESRING=すべての相の最後の指輪",
+"randomboubles_research_page.RBRUNEFORGEDTHAUMATURGESRING.1=最後の始原の真珠を指輪に注入すると、すべての組み合わせの極致となる指輪が生まれる。あらゆる相を完全に制御するにふさわしい指輪だ。"]
+open(out,"w",encoding="utf-8",newline="\n").write("\n".join(L)+"\n")
