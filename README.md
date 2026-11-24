@@ -5,6 +5,7 @@ GregTech: New Horizons (GTNH) のクエストブックを、日本語で読む�
 - 公式の日本語訳（GTNH-Translations / ParaTranz のコミュニティ訳）を使い、未訳の部分は AI（Claude）による翻訳で補っています。AI訳には「AI訳」バッジが付きます。
 - ブラウザで開くだけで使え、インターネット接続は不要です（同期するときだけ必要）。
 - 作ったゲーム用の翻訳ファイルを、自分の GTNH に入れることもできます。
+- Thaumonomicon（Thaumcraft の研究書）の未訳部分の AI 訳も、同じ手順でゲームに入れられます（→「5. ゲームへの反映」）。
 
 ---
 
@@ -142,6 +143,19 @@ qb_common.js / qb_common.css … 両ページ共通の処理と見た目
 - **バージョンに注意**：遊んでいる GTNH と翻訳データのバージョンがずれると、追加・変更されたクエストは英語のまま表示されます。公式訳を取り直したら、もう一度「ゲームに反映…」を押してください。
 - ゲーム用ファイルを手で取り出したい場合は `dist\config\txloader\forceload\betterquesting\lang\ja_JP.lang` にあります。
 
+### Thaumonomicon の AI 訳
+「ゲームに反映…」は、Thaumonomicon（Thaumcraft の研究書）の未訳部分の AI 訳も一緒にコピーします。
+
+- 置き場所は mod ごとに、公式の翻訳パックと同じフォルダ名で `forceload` 側です。
+  ```
+  <.minecraft>\config\txloader\forceload\Automagy[automagy]\lang\ja_JP.lang  など
+  ```
+  TX Loader は `forceload` を公式の `load` より後に読むので、ここに置いた項目だけが上書きされます。ファイルに入れるのは、公式訳がまだ英語のままの項目だけです。
+- 公式の翻訳パック（GTNH-Translations の ja_JP）を入れていることが前提です。
+- 公式が訳し終えて要らなくなったファイルは、次の「ゲームに反映…」で消えます。消すのは先頭に `# GTNH Thaumonomicon AI 訳` とある、このツールが置いたファイルだけです。
+- 元に戻すときは、`forceload` の下の該当する mod のフォルダを削除してください。
+- 手で取り出したい場合は `thaumonomicon\dist\config\` 以下を `.minecraft\config\` に重ねます。
+
 ---
 
 ## 6. メンテナンス（翻訳の追加・ファイル構成）
@@ -184,6 +198,22 @@ lang ファイルでは `%n`＝改行、`%%`＝「%」、`\\`＝「\」です。
 
 ---
 
+### Thaumonomicon の AI 訳（`thaumonomicon/`）
+同期ツールの「1. 公式訳を取得」で `fetch.py` が、「3. HTMLを生成」で `build.py` も実行されます。新しく未訳が出たときの翻訳の流れ：
+
+1. `python split.py` … 未訳の研究キーを `work/in/<mod>__NN.lang` に分割し、用語集 `<mod>__NN.glossary.tsv` を作る（既に訳したキーで英語が変わっていないものは除く。番号は続きから）
+2. 各チャンクを `GUIDE.md`（翻訳の手引き）に沿って訳し、`work/out/<mod>__NN_p01.lang` に保存（Claude に依頼）
+3. `python check.py <チャンク名の一部>` … 欠落・書式（`<BR>` `<IMG>` `%s` など）の崩れを検査
+4. `python build.py` … `dist/` にゲーム用ファイルを生成
+
+| パス | 内容 |
+|---|---|
+| `common.py` | 対象キーの判定（`research_name/text/page` ほか、mod 独自の形は `EXTRA`）など共通処理 |
+| `src/<mod>.en.lang` / `.ja.lang` | 研究ページを持つ mod の英語原文と公式訳 |
+| `src/names/` | 用語集だけに使う mod（Blood Magic・Witchery・Botania など）のアイテム名 |
+| `work/fix_terms.py` | 訳語を公式名にそろえた置き換えの記録（`--apply` で適用） |
+| `work/make_randomboubles.py` | Random Boubles の定型文を組み立てたスクリプト |
+
 ## 7. 既知の制限
 
 - **アイテム名が一部 ID 表示**：クエスト定義には登録名とダメージ値しかないため、名前はゲーム内 NEI のダンプから作った対応表 `src/item_names.tsv` で表示しています。現在はクエストに出てくるアイテムの約 97% に名前が付き、残り（主に GregTech の一部部品など、ダンプしたゲームのバージョンに無いもの）は ID 表示です。ダンプ一式は `src/dumps/` に置いています（git 管理外）。
@@ -194,6 +224,7 @@ lang ファイルでは `%n`＝改行、`%%`＝「%」、`\\`＝「\」です。
 - **アイコンなし**：マップのノードはアイコンではなく四角と番号で表示します。
 - **AI 訳の品質**：AI 訳は書式の検査は通していますが、人の目で内容を確認したものではありません。気になる箇所は「対訳」表示で英語原文と見比べてください。
 - **ページ上での同期は未対応**：同期は同期ツールで行います。
+- **Thaumonomicon の AI 訳はゲーム内で未確認**：置き換えの仕組みは TX Loader のソースで確認しましたが、実際のゲームで表示を確かめてはいません。対象は研究の題名・副題・本文で、アイテム名やツールチップは含みません。
 
 ---
 
