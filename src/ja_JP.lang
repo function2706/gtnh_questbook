@@ -130,7 +130,7 @@ betterquesting.quest.U7JoxM0mRaWx0MYriD2LtQ.name=§9§n永遠のオフハンド�
 betterquesting.quest.U7JoxM0mRaWx0MYriD2LtQ.desc=モダンなオフハンドスロットがバックポートされました。%n%nこのオフハンドは、バックパックといった右クリックでGUIを開くアイテムでも同様に機能します。これによりインベントリ管理が簡単になり、一部の面倒な作業の助けになります。%n%nメインハンドとオフハンドの交換はデフォルトで§9F§rキーに割り当てられています。%n%n[note]BackhandのMod設定から、クライアント側のコンフィグで松明に関する様々な設定を切り替えることもできます。デフォルトでは無効化されていますが、オフハンドに松明を持っていることが多い場合、扱いが便利になることでしょう。[/note]
 
 # Quest: In-game Guide
-betterquesting.quest.pcDIaSYHTkuVTBkdRwWWJw.name=ゲーム内ガイド
+betterquesting.quest.pcDIaSYHTkuVTBkdRwWWJw.name=§9§nゲーム内ガイド
 betterquesting.quest.pcDIaSYHTkuVTBkdRwWWJw.desc=ゲーム内ガイドはチェックしましたか？各バージョンにおける新規要素や詳細なチュートリアル、映像ガイドなど、他のどこよりも詳しい情報が書いてあります！%n%nガイドを開くには、「§aホーム画面を開く§r 」にホットキーを割り当ててください。%n%n[img height=200]midnight:textures/gui/guide-nh-pictures/guide-nh-image.png[/img]
 
 
@@ -155,8 +155,8 @@ betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.name=報酬バッグのTier上げ
 betterquesting.quest.ZM4oSqeWQRW1Y-zoE01ivg.desc=GTNHにおける §7《§r報酬バッグ§7／Lootbag》§r は資源を増やすのにとても役立ちます。報酬バッグの種類は幅広く、すべてアップグレード可能です。アップグレードによってより良い資源を入手できるようになるのです。%n%n%n報酬バッグをアップグレードする方法は2通りあります。幸運のエンチャントを施すか、バッグ自体をアップグレードする方法です。%n%n報酬バッグを幸運でエンチャントすると、開封時に「はずれ」枠がピックされることが無くなり、また、レアなアイテムの出現確率も上昇します。%n%n一方、バッグをアップグレードすると、アイテムプール自体が変化します。%n%nバッグ自体のTierを上げる際には1段階下のTierのものが3つ必要になるため、作成前にその価値があるかをよく確認してください！%n%n§2報酬を最大限活用したい場合、報酬バッグのTier上げと幸運エンチャントの両方を行うのがおすすめです。§r%n%n[note]報酬バッグにカーソルを合わせUキーを押すと、ドロップする可能性のあるアイテム、幸運レベルに応じたドロップ確率、バッグのTierを上げるレシピを確認することができます。[/note]
 
 # Quest: Build Your Own Keep Inventory
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§lBuild Your Own Keep Inventory
-betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=The Ender IO mod adds one of the handiest enchantments in the game: Soulbound. An item enchanted with it stays in your inventory when you die, while everything else drops into your grave.%n%nThe best part: it works on almost anything, even items that normally reject enchantments:%n%n- Backpacks (both normal and adventure backpacks) - including everything inside them%n- The Mantle of the Raven and the Rod of the Skies%n- Even Tinkers' Construct tools, which normally ignore vanilla enchantments completely%n%nHow to get it:%n%n1. The Ender IO Enchanter crafts soulbound books from a Book and Quill and an Ender Crystal. See the [questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] quest.%n%n2. Loot bags regularly drop enchanted books, soulbound among them - higher tiers give better chances. See the "Do You Feel Unlucky?" quest.%n%n3. Found an item that already has soulbound? Strip it off with the Draconic Evolution Disenchanter to get the book. See the [questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink]quest - surrounding the Disenchanter with bookcases reduces the damage it deals.%n%nApplying it is easy: use a vanilla anvil, just like any other enchantment.%n%n[note]PS: Put soulbound on your backpack itself - the backpack and everything inside it stays with you on death.[/note]
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.name=§5§nキープインベントリを自作しよう
+betterquesting.quest.ezKBb_2UTLWr71XJ03B7wQ.desc=Ender IOは、このゲームで最も便利なエンチャントの一つである §7《§rソウルバウンド§7／Soulbound》§r を追加します。これを付けたアイテムは死亡時もインベントリに残り、それ以外は墓に落ちます。%n%n一番うれしい点は、通常エンチャントを受け付けないものも含め、ほぼ何にでも効くことです:%n%n- バックパック(通常のものも冒険家のバックパックも) — 中身ごと%n- §7《§rカラスのマント§7／Mantle of the Raven》§r と §7《§r空の杖§7／Rod of the Skies》§r%n- 通常はバニラのエンチャントを完全に無視するTinkers' Constructのツールにまで%n%n入手方法:%n%n1. Ender IOの §7《§rエンチャンター§7／Enchanter》§r で、本と羽根ペンと §7《§rエンダークリスタル§7／Ender Crystal》§r からソウルバウンドの本を作ります。[questlink]AAAAAAAAAAAAAAAAAAAAqg==[/questlink] のクエストを参照してください。%n%n2. 報酬バッグからはエンチャント本がよく出ます。その中にソウルバウンドもあります。Tierが高いほど確率が上がります。「ツイてない気分ですか?」クエストを参照してください。%n%n3. すでにソウルバウンドが付いたアイテムを見つけましたか? Draconic Evolutionの §7《§rディスエンチャンター§7／Disenchanter》§r で剥がして本にできます。[questlink]AAAAAAAAAAAAAAAAAAAIFA==[/questlink] のクエストを参照してください。ディスエンチャンターの周囲を本棚で囲むと、アイテムへのダメージが減ります。%n%n付与は簡単です。他のエンチャントと同じく、バニラの金床を使ってください。%n%n[note]追記: ソウルバウンドはバックパック本体に付けてください。死亡してもバックパックとその中身が手元に残ります。[/note]
 
 
 ## Quest Line: Tier 0 - Stone Age
@@ -237,7 +237,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIA.desc=水を持ち運ぶ方法を見�
 
 # Quest: Tinker-Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.name=§a§n鋳掛けの時間
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=木製の道具はブタやウシを食べたいときには便利ですが、長持ちはしないし修理もできません。%n%nそれに、インファーナルはあなたが彼らを殺そうとやってくるたびに嘲笑います。%n%nそこで、修理やアップグレードができる道具の作り方を編み出しましょう。%nしかし、これにはより高度な製造技術が要求されるようです。%n%n[note]オーク以外の木で部品作成台をクラフトした場合でも、単体クラフトで変換することでクエストを完了できます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=木製の道具はブタやウシを食べたいときには便利ですが、長持ちはしないし修理もできません。%n%nそれに、インファーナルはあなたが彼らを殺そうとやってくるたびに嘲笑います。%n%nそこで、修理やアップグレードができる道具の作り方を編み出しましょう。%nしかし、これにはより高度な製造技術が要求されるようです。
 
 # Quest: Making Bronze
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIw.name=§a§n青銅を作る
@@ -798,7 +798,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHA.desc=鉄のドアは素手で開け�
 
 # Quest: How to Open Your Wooden Doors?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.name=§a§n木のドアはどうやって開ける？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木のドアは家を安全にします。ドアを開けるために感圧板とボタンを作りましょう。%n%nドアは、レッドストーン信号を受け取ると開き、信号が無くなると再び閉まります。ドアの正面に感圧板を置くことで、ドアの開閉を自動化できます。モンスターが乗っても反応するのでご注意を。ドアを2つ並べると2つのドアが同時に開閉します。%n%nクエストの完了のためにはオーク製のものを用意する必要があります。近くにオークがない場合、§7《§r自動販売機§7／Vending Machine》§r で苗木を購入できます。%n%n感圧板は上にエンティティが乗っているときにレッドストーン信号を出力します。感圧板の種類によって、アイテムに反応しなかったり、プレイヤーにのみ反応したりと、特性が異なります。%n%nボタンは右クリックすると、約2秒間レッドストーン信号を出力します。%n%nレバーは、右クリックしてレッドストーン信号の継続的な出力/停止を切り替えできます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木のドアは家を安全にします。ドアを開けるために感圧板とボタンを作りましょう。%n%nドアは、レッドストーン信号を受け取ると開き、信号が無くなると再び閉まります。ドアの正面に感圧板を置くことで、ドアの開閉を自動化できます。モンスターが乗っても反応するのでご注意を。ドアを2つ並べると2つのドアが同時に開閉します。%n%n感圧板は上にエンティティが乗っているときにレッドストーン信号を出力します。感圧板の種類によって、アイテムに反応しなかったり、プレイヤーにのみ反応したりと、特性が異なります。%n%nボタンは右クリックすると、約2秒間レッドストーン信号を出力します。%n%nレバーは、右クリックしてレッドストーン信号の継続的な出力/停止を切り替えできます。
 
 # Quest: Tame an Ocelot to Get a Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.name=§c§nヤマネコを手懐けて友達をゲット
@@ -1399,11 +1399,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=§7《§r二重アルミニウ�
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§n雲母鉱脈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈は §7《§r錫鉱脈§7／Tin Vein》§r から採掘できる §7《§r錫石§7／Cassiterite》§r を §7《§rダウンジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能です。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=§7《§r雲母§7／Mica》§r は非常に希少であり、そしてそれと同じくらいに重要な鉱物です。%n%nこのケイ酸塩鉱物は優れた絶縁性を持つため、 §7《§r電気高炉§7／Electric Blast Furnace》§r の §7《§rコイルブロック§7／Coil Block》§r の作成に必要となる絶縁体として利用できます。%n%n§7《§rキュプロニッケルコイルブロック§7／Cupronickel Coil Block》§r のみ、 §7《§rアルミノケイ酸塩ウール§7／Alumino Silicate Wool》§r を用いるアナザーレシピでも作成することができるため、雲母の入手をスキップできます。どうしても見つからない場合、使用を検討しましょう。%n%n雲母鉱脈の探査には §7《§r地質解析スキャナー§7／Prospector's Scanner》§rが役立ちます。%n%n黄昏の森を解放すれば、Y座標20-32に存在する§7《§r錫鉱脈§7／Tin Vein》§rが探しやすくなります。そこから §7《§r錫石§7／Cassiterite》§rを持ち帰り、§7《§rダウンジングロッド§7／Ore Finder Wand》§r に配置することで、探知が可能になります。%n%n[note]雲母鉱脈はY20-40の間に、20の確率で生成されます。[/note]
 
 # Quest: Steam Regulator
-betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§lSteam Regulator
-betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.desc=Being able to pump steam with twice the throughput is great, but what if you also want to regulate it with that same 32x range? Well, look no further than the Steam Regulator.%n%nThis allows you to set the regulator's precise transfer rate in L/t.%n%n[note]Like the valves, Steam Regulators also have MV, HV, EV, and IV versions.[/note]
+betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§n蒸気調節器
+betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.desc=蒸気を2倍の流量で送れるのは素晴らしいことですが、同じ32倍の範囲で流量を調節もしたいとしたらどうでしょう？そんなときは、§7《§r蒸気調節器§7／Steam Regulator》§rの出番です。%n%nこれを使うと、調節器の転送速度をL/t単位で正確に設定できます。%n%n[note]バルブと同様に、蒸気調節器にもMV、HV、EV、IVバージョンがあります。[/note]
 
 # Quest: Handle Resources Like a Bo$$ #2
 betterquesting.quest.JRrD8MoLRuCHCD-fFpeNvQ.name=§2§nリソースをBo$$のように扱う パート2
@@ -1414,12 +1414,12 @@ betterquesting.quest.b47jlBoHTFGGB3j7nq60Zw.name=§2§n整理整頓の極意
 betterquesting.quest.b47jlBoHTFGGB3j7nq60Zw.desc=§7《§r押出機§7／Extruder》§r や §7《§r液体成型機§7／Fluid Solidifier》§r の周りが、  §7《§r押出型§7／Extruder Shape》§r や§7《§r型§7／Mold》§r 保管用のチェストでぐちゃぐちゃなのに、もう耐えられないって？%n%n今日はきっとラッキーデーです。%nこの §7《§rアイテムホルダー§7／Item Holder》§r があなたの整理整頓の一助となるからです！%n%n%nアイテムホルダーはGregTechタイルに拡張インベントリを追加できるカバーです。%n%n電動ポンプやコンベヤーモジュールのような他のカバーと同様に、殆どのGregTechタイルにShift+右クリックで貼り付けることができます。%nアイテムホルダーを貼り付けた面にShfift+右クリックするか、或いは取付先機械GUIから、アイテムホルダーのインベントリへアクセスできます。%n%nLV~HVの3段階のグレードが存在し、収納容量が異なります:%n%n§7《§r基本型アイテムホルダー§7／Basic Item Holder》§r: 9スロット%n§7《§r改良型アイテムホルダー§7／Good Item Holder》§r: 12スロット%n§7《§r発展型アイテムホルダー§7／Advanced Item Holder》§r: 15スロット%n%n%n最上位グレードのものでも物足りないとお思いの場合... 複数面に貼り付けて、収納数を更に拡張することもできます。
 
 # Quest: Reading the Grid
-betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.name=§2§lReading the Grid
-betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.desc=While the GT EU Meter can inspect one cable or machine at a time, troubleshooting a large power network that way quickly becomes rather tedious. If only there was a dedicated tool for that...%n%nThe Network Analyzer displays the entire connected EU network directly in the world, allowing you to follow power from generators to machines and identify dangerous sections before they become craters.%n%nRight-click a GT cable to bind the Analyzer to its network, then keep it in your hand to display the overlay. You can also use it on a multiblock controller to inspect the networks connected to all of its Energy and Dynamo Hatches.%n%nYou can shift-right-click to cycle through its five modes:%n- §9Topology§r displays the complete network and its worst case condition.%n- §cCritical§r displays only overloaded or otherwise dangerous sections.%n- §2Active§r displays cables that are currently carrying amperage.%n- §6Amperage§r compares the expected load with each cable’s capacity.%n- §5Voltage§r displays expected cable loss and warns about cables or machines receiving excessive voltage.%n%nOrange nodes are power sources, cyan nodes are consumers, and green nodes are forks in the network. Gray indicates an idle or unknown section, green is safe, yellow warns of significant voltage loss, and red indicates an overload, a cable that may burn, or a machine that may explode.%n%nLook directly at a node to see more detailed information about amperage, voltage loss, and any detected problems.%n%n[note]Amperage mode displays the potential load of the connected machines, while Active mode shows what is actually carrying power at that moment.[/note]%n%n[warn]Machines from other mods cannot always report their real amperage requirements. The Analyzer must estimate their consumption, so readings for IC2 machines, reactors, and other non-GT consumers may be inaccurate.[/warn]
+betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.name=§2§n電力網を読み解く
+betterquesting.quest.dDgHg5ddQm2_3kX59SlROA.desc=§7《§rGT-EU計測器§7／GT EU Meter》§rでは一度に1本のケーブルや1台の機械しか調べられないので、大きな電力網の不具合をその方法で探すのは、すぐにかなり面倒になります。そのための専用の道具があればいいのですが...%n%n§7《§rネットワーク分析器§7／Network Analyzer》§rは、つながっているEUネットワーク全体をワールド内に直接表示します。発電機から機械までの電力の流れをたどり、危険な区間がクレーターになる前に見つけられます。%n%nGTのケーブルを右クリックすると分析器がそのネットワークに紐付き、手に持っているあいだオーバーレイが表示されます。マルチブロックのコントローラーに使うと、そのエネルギーハッチとダイナモハッチすべてにつながったネットワークを調べられます。%n%nシフト右クリックで5つのモードを切り替えられます:%n- §9Topology§r: ネットワーク全体と、その中で最も悪い状態を表示します。%n- §cCritical§r: 過負荷の区間や、そのほかの危険な区間だけを表示します。%n- §2Active§r: 今まさに電流が流れているケーブルを表示します。%n- §6Amperage§r: 想定される負荷と、各ケーブルの許容量を比べます。%n- §5Voltage§r: 想定されるケーブルの損失を表示し、過電圧を受けるケーブルや機械を警告します。%n%nオレンジのノードは電源、シアンのノードは消費側、緑のノードはネットワークの分岐点です。灰色は動いていないか不明な区間、緑は安全、黄色は大きな電圧損失の警告、赤は過負荷、焼き切れるおそれのあるケーブル、爆発するおそれのある機械を表します。%n%nノードを直接見ると、アンペア数、電圧損失、見つかった問題について詳しい情報が表示されます。%n%n[note]Amperageモードはつながっている機械の潜在的な負荷を表示し、Activeモードはその瞬間に実際に電力を運んでいるものを表示します。[/note]%n%n[warn]ほかのMODの機械は、実際に必要なアンペア数を常に報告できるとは限りません。分析器はその消費量を推定するしかないため、IC2の機械や原子炉、そのほかGT以外の消費側の表示は不正確なことがあります。[/warn]
 
 # Quest: Void Buses
-betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.name=§2§lVoid Buses
-betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=Another good use for Trash Cans is combining them in the Assembler with either an Output Bus or an Output Hatch to create a Void Bus or Void Hatch. These handy buses allow you to instantly void any desired item or fluid output from a multiblock.%n%nYou may or may not find these useful now, depending on whether you are taking advantage of steam multiblocks, but you will definitely find them useful later when you start creating electric multiblocks.
+betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.name=§2§n消去バス
+betterquesting.quest.kYGqUPpnQqq4aQJJTQakqw.desc=ゴミ箱のもう一つの便利な使い道は、組立機で出力バスか出力ハッチと組み合わせて、§7《§r消去バス§7／Void Bus》§rや§7《§r消去ハッチ§7／Void Hatch》§rを作ることです。これらの便利なバスを使うと、マルチブロックから出る好きなアイテムや流体を、すぐに消去できます。%n%n蒸気式マルチブロックを活用しているかどうかによって、今は役に立つかどうか分かりませんが、あとで電動式のマルチブロックを作り始めたら、間違いなく役に立つはずです。
 
 # Quest: Refined Firestone
 betterquesting.quest.njE33db1TxaiJhEBA16E4A.name=§2§l精製したファイヤーストーン
@@ -1548,7 +1548,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=運良く醸造台を見つけ�
 
 # Quest: Fermented Biomass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=§6§n発酵したバイオマス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=バイオマスを発酵させることで、メタノール、エタノール、アンモニアなどのより多くの資源を生産することが可能になります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=MV発酵槽を使ってバイオマスを発酵させることで、メタノール、エタノール、アンモニアなどの資源を生産することが可能になります。%n%nHV時代では蒸留塔が登場し、発酵バイオマスをより効率的に処理できるようになります。
 
 # Quest: Extrude All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=§6§nあらゆる部品を押出成形しよう
@@ -1800,7 +1800,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFLA.desc=MVの液体抽出機はLVの二
 
 # Quest: MV Superconductors (128 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.name=§6§nMV超伝導(128EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=損失ゼロの128EU配線はいかがですか？ペンタカドミウムマグネシウムヘキサオキサイドは超伝導体であり、エネルギー損失なく電力を伝送します。この先のすべての電圧ポイントには損失ゼロの超伝導体が作成可能です。%n%nMVミキサーでカドミウム、マグネシウム、酸素を混合してください。次に、ベースの粉をEBF(カンタルコイル)で精錬する必要があります。超伝導体ベースMVワイヤーを製造したら、アセンブラを使用してこれらの線材とヘリウム、ステンレスパイプ、MVポンプを組み合わせて、128EU/tのMV超伝導体ワイヤーを完成させましょう。%n%n[warn]これらの線材がわずかな電力節約に見合うかどうかは、もちろんあなた次第です。また、これらは被覆していないワイヤーではありますが、接触しても人体に害はありませんのでご注意ください。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfA.desc=損失ゼロの128EU配線はいかがですか？五カドミウムマグネシウム六酸化物は超伝導体であり、エネルギー損失なく電力を伝送します。この先のすべての電圧ポイントには損失ゼロの超伝導体が作成可能です。%n%nMVミキサーでカドミウム、マグネシウム、酸素を混合してください。次に、ベースの粉をEBF(カンタルコイル)で精錬する必要があります。超伝導体ベースMVワイヤーを製造したら、アセンブラを使用してこれらの線材とヘリウム、ステンレスパイプ、MVポンプを組み合わせて、128EU/tのMV超伝導体ワイヤーを完成させましょう。%n%n[warn]これらの線材がわずかな電力節約に見合うかどうかは、もちろんあなた次第です。また、これらは被覆していないワイヤーではありますが、接触しても人体に害はありませんのでご注意ください。[/warn]
 
 # Quest: Cough Cough - Something Needs to Be Done About the Smell
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFiQ.name=§6§nゴホッゴホッ！ - この臭いをどうにかするために動きましょう
@@ -1880,7 +1880,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHSw.desc=MVで使用するほとんど�
 
 # Quest: Ultra Low Power IC
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTA.name=§6§n超低電圧パワーIC
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTA.desc=エネルギーハッチ(MV)には、§7《§r超低電圧パワーIC§7／Ultra Low Power IC》§rが必要です。今すぐ作成してください。%n%nこの工程にMVレーザー刻印機は必要ありませんが、どちらにせよ後で必要になります。%n%n[note]このクエストはLVまたはMVのレーザー刻印機のクエストを完了すると解放されます。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHTA.desc=エネルギーハッチ(MV)には、§7《§r超低電圧パワーIC§7／Ultra Low Power IC》§rが必要です。今すぐ作成してください。%n%nこの工程にMVレーザー刻印機は必要ありませんが、どちらにせよ後で必要になります。%n%n[note]このクエストはLVまたはMVの精密レーザー刻印機(とウェハー)のクエストを完了すると解放されます。[/note]
 
 # Quest: Vinyl Chloride
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHUA.name=§6§n塩化ビニル
@@ -1980,11 +1980,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMjg.desc=もし、ケイ素精製に必�
 
 # Quest: MV Wiremill
 betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.name=§6§nMVワイヤーミル
-betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.desc=The MV Wiremill is twice as fast as the LV one but uses 4x the power.
+betterquesting.quest.Bgu0MatiTJae3tNwj5FS1w.desc=MVワイヤーミルはLVワイヤーミルと比べて2倍の処理速度を誇りますが、その分、消費電力は4倍になります。
 
 # Quest: MV Cutting Machine
-betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.name=§6§lMV Cutting Machine
-betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=As I'm sure you've figured out by now, some of the Cutting Machine recipes take quite a long time to complete. Fortunately, the MV Cutting Machine should help speed that process along nicely compared to the LV version.%n%n[note]This will also be required later in the questline for cutting up ULPICs![/note]
+betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.name=§6§nMV切断機
+betterquesting.quest.dJfn1aekS9asG9ve6FJskQ.desc=もうお気づきだと思いますが、§7《§r切断機§7／Cutting Machine》§rのレシピの中には、完了までにかなり時間がかかるものがあります。幸い、MV切断機ならLV版と比べてその工程をしっかり速めてくれるはずです。%n%n[note]これはクエストラインの後半で、ULPICを切り出すのにも必要になります！[/note]
 
 # Quest: Dislocator Inhibitor
 betterquesting.quest.epVKHW7jSUiiLW4BPCqv9g.name=§6§nディスロケーター抑制器
@@ -2245,7 +2245,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFCQ.desc=HV圧延機はLV圧延機の4�
 
 # Quest: HV Superconductors (512 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.name=§5§nHV超伝導(512EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.desc=損失ゼロの512 EU配線はいかがですか？チタンバナジウムデカ銅二酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはニクロムコイルとHV組立機が必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfQ.desc=損失ゼロの512 EU配線はいかがですか？チタン九バリウム十銅二十酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはニクロムコイルとHV組立機が必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
 
 # Quest: Some Rare High Tier Metals
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgw.name=§5§n希少な高位金属
@@ -2562,19 +2562,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4g.desc=ナノプロセッサーアセ�
 
 # Quest: Nano Supercomputer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.name=§8§nナノスーパーコンピューター
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.desc=The Nano Supercomputer is an IV circuit.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE4w.desc=ナノスーパーコンピューターはIVの回路です。
 
 # Quest: EV Chemical Bath
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.name=§8§n化学槽 EV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.desc=An HV chemical bath or better is needed for the quantum eye. If you make an EV one you can also process Ilmenite better.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE5A.desc=クアンタムアイの作成にはHV以上の化学槽が必要です。もしEVのものを作れば、より良いイルメナイトの処理ができます。
 
 # Quest: Nano Mainframe
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.name=§8§nナノメインフレーム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.desc=The Nano Mainframe is the first LuV Circuit, and the end of this circuit line produced in EV. To craft the Tier 2 Rocket and reach Mars, Phobos and Deimos, you need to reach this circuit and make 8 of it.%n%nAfter that, you will be able to progress into IV much more easily, but you will need two more circuits to make the IV Circuit Assembling Machine.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7Q.desc=ナノメインフレームは最初のLuV回路で、EVでの回路ラインの終点です。火星、フォボス、ダイモスに行くためのTier2ロケットに、8個使用します。%n%nこの後はIVに進むことでより簡単に作れるようになりますが、IV回路組立機にはこの回路がさらに2つ必要です。
 
 # Quest: Blue Steel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.name=§8§nブルースチール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=Sunnarium batteries are made out of blue steel: a mixture of steel, black steel, brass and rose gold.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAE7w.desc=§7《§rサナリウム蓄電池§7／Sunnarium Batterie》§rは、スチール、ブラックスチール、真鍮、ローズゴールドを混ぜた§7《§rブルースチール§7／Blue Steel》§rから作れます。
 
 # Quest: EV Circuit Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAExw.name=§8§n回路組立機 EV
@@ -2590,11 +2590,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzA.desc=エピクロロヒドリンは�
 
 # Quest: Phenol
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.name=§8§nフェノール
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.desc=The next circuit line requires Epoxid. To start, let's get some Phenol.%n%nThe easiest way is to get phenol out of heavy fuel. There are other ways, like getting it out of wood tar from a pyrolyse oven, isopropylbenzene and oxygen, or chlorobenzene and water.%n%n§3Already automated Epoxid? Hold 128 sheets to skip this questline.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzQ.desc=次の回路ラインにはエポキシを使います。では早速、フェノールの入手に入りましょう。%n%nフェノールを入手する最も簡単な方法は、重質燃料を蒸留することです。他には、熱分解炉で作れる木タールから、イソプロピルベンゼンと酸素から、クロロベンゼンと水からなどの手段があります。%n%nすでに自動化されたエポキシをお持ちですか？128枚のシートを保持していれば、このクエストラインをスキップできます。
 
 # Quest: Bisphenol A
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.name=§8§nビスフェノールA
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.desc=The next step towards Epoxid is to get Bisphenol A. You will need to combine Phenol, Acetone and HCl in a chemical reactor.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEzg.desc=エポキシ作成の次のステップは、ビスフェノールAの作成です。フェノール、アセトン、塩酸を化学反応器で反応させましょう。
 
 # Quest: HSS-G
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAF0w.name=§8§nHSS-G
@@ -2606,27 +2606,27 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfg.desc=EV組立機はラポトロン�
 
 # Quest: EV Laser Engraver
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.name=§8§n精密レーザー刻印機 EV
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.desc=An EV precision laser is required to make quantum crystals.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFfw.desc=EVのレーザー刻印機は、§7《§rクアンタムクリスタル§7／Quantum Crystal》§rの作成に必要です。
 
 # Quest: EV Superconductors (2048 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.name=§8§nEV超伝導(2,048EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.desc=How about lossless 2048 EU Wires? Uraniumtriplatinide is a superconductor wire and will transfer your energy without any loss.%n%nYou'll need TPV Coils.%n%n[note]Whether these are worth it to save a little power or not is up to you of course.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgA.desc=損失ゼロの2048 EU配線はいかがですか？白金-ウラン化合物は超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nこの製作にはTPV合金コイルが必要です。%n%n[note]多少の電力節約のためにこれらを作る価値があるかどうかは、もちろんあなた次第です。[/note]
 
 # Quest: Pure Uranium Ores
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.name=§8§n純粋なウラン鉱石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.desc=If you want pure uranium ores for your nuke, you'll need to visit Deimos or Phobos to fetch them. They're at Y 20-30.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFhw.desc=原子力のために純粋なウラン鉱石が欲しいなら、§7《§rダイモス§7／Deimos》§rか§7《§rフォボス§7／Phobos》§rに行きましょう。Y20~30に生成されます。
 
 # Quest: Want to Join a Band?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.name=§8§lWant to Join a Band?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.desc=Or at least play with drums? If you have extra Meteoric Iron after building your rocket and making your thermal padding, turn it into Meteoric Steel and use it to make some drums. These drums can hold 256 buckets even after breaking.%n%nAnd did you know you can use them as cells? Try loading or unloading a supertank!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.name=§8§lバンドに入りたい？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFwg.desc=せめてドラムを叩きたい？ロケットと§7《§r熱調整§7／Thermal Padding》§r装備を作っても§7《§r隕鉄§7／Meteoric Iron》§rが余っているのなら、§7《§r隕石鋼§7／Meteoric Steel》§rにしてドラム缶を作りましょう。このドラムは256バケツ分の容量があり、破壊しても中身が維持されます。%n%n実は、これらはセルのように使えるということは知っていましたか？スーパータンクでの流体出し入れを試してみましょう！
 
 # Quest: Radon Decay
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.name=§8§lRadon Decay
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=Radon is needed for EV Emitters and Sensors.%n%nYou can get Radium-226 from sifting Thorium, Pitchblende, Uraninite, or Uranium 238. It needs 4500 seconds, or 75 mins, to decay, and it will debuff you unless you have complete hazmat protection. It's a good idea to make a Lead-Lined Box and let the Radium decay there.%n%nThorium can be obtained from the Nether, whereas the other 3 ores are locked after the Tier 2 Rocket. However, Thorium gives a much smaller chance of getting Radium, so you'll need a good amount of it to continue.%n%nAfter it decays, you can electrolyze Radon out of it and progress into the next circuit line. However, you will not be able to do the Radon loop here, that can only be done with Plutonium 239.%n%n[note]You only need to fulfill one of the listed material requirements.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.name=§8§lラドンへの崩壊
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFyA.desc=EVのエミッターとセンサーには§7《§rラドン§7／Radon》§rが必要です。%n%n§7《§rトリウム§7／Thorium》§r、§7《§r瀝青ウラン鉱§7／Pitchblende》§r、§7《§r閃ウラン鉱§7／Uraninite》§r、§7《§rウラン238§7／Uranium 238》§rをふるいにかけると、§7《§rラジウム226§7／Radium-226》§rを入手できます。崩壊には4500秒(75分)かかり、有害物質耐性が無い状態では悪い効果を受けます。§7《§r鉛の格納容器§7／Lead Lined Box》§rの中でラジウムを崩壊させるのが良いでしょう。%n%nトリウムはネザーにありますが、他の3つの鉱石はTier2ロケットの先にあります。しかし、トリウムはラジウムの入手確率が低く、かなりの量が必要です。%n%n崩壊した後は、電気分解をすることでラドンを手に入れ、次の回路ラインに進むことができます。しかし、ラドンループを行うには§7《§rプルトニウム239§7／Plutonium 239》§rが必要で、こちらの方法では利用できません。%n%n[note]どれかの素材を手に入れれば大丈夫です。[/note]
 
 # Quest: Sodium Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.name=§8§n硫化ナトリウム
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.desc=Combine Sodium and Sulfur to get Sodium Sulfide.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdA.desc=ナトリウムと硫黄を合わせて§7《§r硫化ナトリウム§7／Sodium Sulfide》§rを作りましょう。
 
 # Quest: One Dragon Egg is Not Enough Mr Bond
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGdw.name=§8§lOne Dragon Egg is Not Enough Mr Bond
@@ -2690,31 +2690,31 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhQ.desc=Wondering how to make your Radi
 
 # Quest: Platinum Processing, Step 4
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.name=§8§nプラチナ処理、ステップ4
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.desc=Platinum Chloride? You were promised Pure Platinum Metal at a much higher efficiency than just smelting it! No worries, just react the Platinum Chloride with Calcium and you're done. The Calcium and Chlorine can be recycled as well!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-A.desc=塩化プラチナって？ 単に精錬するよりもはるかに高い効率で純粋なプラチナを入手できるという約束だったはずなのに！ 心配無用です。塩化プラチナをカルシウムと反応させるだけでプラチナが入手できます。カルシウムと塩素もリサイクル可能です！
 
 # Quest: Platinum Processing, Step 3
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.name=§8§nプラチナ処理、ステップ3
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.desc=Hooray! All my Platinum Metal is now a fluid.... Time to add the second chemical to recrystallize the dust.%n%nYou do different things with each of the results:%n%nReprecipitated Platinum: Go to step 4, the last step.%nPlatinum Salt: Go to the recycling step.%nPalladium Enriched Ammonia: Keep it like the Platinum Residue until IV. Or process it now if you like, but you don't §oneed§r it until later.%nOthers: Can be reused.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-Q.desc=ばんざい！プラチナは液体になりましたが...粉を再結晶させるために、2つ目の化学物質を加える時が来ました。%n%n成果物として出てきた物質にはそれぞれ異なる処理を施します。%n%n再沈殿プラチナ: 最後のステップであるステップ4に行きましょう。%nプラチナ塩: リサイクルのステップへ行きましょう。%nパラジウム濃縮アンモニア: プラチナ残留物と同様、IV時代まで保管しておきましょう。今から処理をしても構いませんが、その時になるまでは§o必要ありません§r。%nその他: 再使用できます。
 
 # Quest: Platinum Salt Recycling
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.name=§8§nプラチナ塩リサイクル
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=What, recycling? That's lame. I just wanna void this stuff! - is what you might think right now, but be aware that Platinum Salt still holds a high concentration of Platinum. We can recycle it to get even more Platinum out of it!%n%nYou need to sift it to get Refined Platinum Salt. You only have a 95%% chance to get a dust.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-g.desc=なに、リサイクル？ダサいなぁ。こんなものさっさと捨てたいのに！ - そんなことを考えたかもしれませんが、§7《§rプラチナ塩§7／Platinum Salt》§rにはまだ高濃度のプラチナが含まれています。これをリサイクルすればさらに多くのプラチナを入手できますよ！%n%nふるいにかけて§7《§r精製プラチナ塩§7／Refined Platinum Salt》§rを入手する必要があります。粉の入手確率は95%%です。
 
 # Quest: Platinum Processing, Step 2b
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.name=§8§nプラチナ処理、ステップ2-b
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.desc=Now, start with dissolving all the PMP into the Aqua Regia. You will also gain some Platinum Residue Dust. This highly concentrated dust contains a lot of even Rarer Metals, like Rhodium, Ruthenium, Osmium, and Iridium. You will need this at IV and higher, so stockpile it!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI-w.desc=では、プラチナ金属粉末を王水に溶かし、処理を始めましょう。プラチナ残留物の粉もいくらか入手できます。この高濃縮された粉にはロジウムやルテニウム、オスミウム、イリジウムといった、より貴重なレアメタルが含まれています。これはIV以降の時代で必要になるため、しっかり貯蔵しておいてください。
 
 # Quest: Platinum Processing, Step 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.name=§8§nプラチナ処理、ステップ1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.desc=Aqua Regia, the water of the Kings, is a chemical that will dissolve Platinum. The perfect solvent for Platinum processing. Get a few Cells of it.%n%n§6Don't wanna do all these cell quests because you already automated it? Hold a stack of any platline dust to skip to the end of that chain.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_A.desc=§7《§r王水§7／Aqua Regia》§rは「王の水」と書く通り、プラチナをも溶かす化学物質です。プラチナ処理用の溶媒としてぴったりですね。何セル分か入手しましょう。%n%n§6自動化済みなのでセルを要求するクエストをいちいちクリアしたくない？それなら、プラチナ処理で出てくる任意の粉をインベントリに1スタック入れれば、その粉までのクエスト群をスキップすることができます。
 
 # Quest: Platinum Processing, Step 2a
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.name=§8§nプラチナ処理、ステップ2-a
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.desc=Ammonium Chloride is used to precipitate the dissolved Platinum into a purer form, you'll need some of this.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_Q.desc=§7《§r塩化アンモニウム§7／Ammonium Chloride》§rは、溶解したプラチナをより純粋な形に沈殿させるのに使います。いくらか必要になるので作っておきましょう。
 
 # Quest: Back to Step 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.name=§8§lBack to Step 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=The Refined Platinum Salt can be heated to evaporate the last remaining impurities. Now you are left with PMP again, which you can use back in the first step again.%n%n[note]Add an output hatch to the bottom layer of your EBF to capture the Chlorine for reuse.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.name=§8§nステップ1へ戻る
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI_g.desc=精製プラチナ塩を加熱すると、最後に残った不純物を蒸発させることができます。さて、またプラチナ金属粉末に戻ってきました。これで最初のステップに戻って処理できます。%n%n[note]EBFの最下段または最上段に出力ハッチを組み込むと塩素が回収され、再使用できるようになります。[/note]
 
 # Quest: Dealing with Radiation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIog.name=§8§n放射能への対処
@@ -2730,15 +2730,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJVw.desc=Now that you have drums, you wa
 
 # Quest: Dichlorobenzene
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.name=§8§nジクロロベンゼン
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=To make higher tier cables, you'll have to use Polyphenylene Sulfide to coat them. Let's start with Dichlorobenzene.%n%n§6Already automated Polyphenylene Sulfide? Hold 128 sheets to skip this questline.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkA.desc=より高い電圧のケーブルを作るには、被覆用に§7《§rポリフェニレンサルファイド§7／Polyphenylene Sulfide》§rを使わなければいけません。まずは§7《§rジクロロベンゼン§7／Dichlorobenzene》§rから始めましょう。%n%n§6すでにポリフェニレンサルファイドの自動生産がお済みですか？シート128個をインベントリに入れるとこのクエストラインをスキップできます。
 
 # Quest: Polyphenylene Sulfide
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.name=§8§nポリフェニレンサルファイド
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=Combine Dichlorobenzene with Sodium Sulfide and Oxygen to get Polyphenylene Sulfide.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkQ.desc=ジクロロベンゼンと硫化ナトリウム、それと酸素を合わせてポリフェニレンサルファイドを入手しましょう。
 
 # Quest: Higher Tier Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.name=§8§lHigher Tier Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=Now you can use Polyphenylene Sulfide Foils and Silicone or Styrene-Butadiene Rubber to coat higher tier cables.%nYou'll need both Tungsten and Platinum in IV-tier.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.name=§8§n高電圧のケーブル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJkg.desc=薄いポリフェニレンサルファイドのシートとシリコーンゴム、またはスチレンブタジエンゴムを使うことで高電圧のケーブルを被覆できるようになりました。%nIV時代ではタングステンとプラチナのケーブルに必要になります。
 
 # Quest: Advanced Ilmenite Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAg.name=§8§lAdvanced Ilmenite Processing
@@ -2750,15 +2750,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKog.desc=The Remote IO Water Reservoir w
 
 # Quest: Tungstate Processing - Step 1
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.name=§8§nタングステン酸塩処理、ステップ1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.desc=First, let's turn our Tungstate into Scheelite. When you can get Scheelite ore, you can just skip this step.%n%nNote that if you're processing Huebnerite or Ferberite from ross128b or 128ba, the first step is slightly different.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALSQ.desc=最初に、§7《§rタングステン酸塩§7／Tungstate》§rを§7《§r灰重石§7／Scheelite》§rへと変換しましょう。灰重石鉱石を入手可能な場合、この過程はスキップできます。%n%nもしロス128bまたは128baにある§7《§rマンガン重石§7／Huebnerite》§rや§7《§r鉄重石§7／Ferberite》§rを処理する場合、最初のステップが若干異なります。
 
 # Quest: Tungstate Processing - Step 2
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.name=§8§nタングステン酸塩処理、ステップ2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.desc=Next up is Tungsten Trioxide. Note that you got back all of the Calcium Chloride. If you process Scheelite ore at all, you'll want to set up an electrolyzer.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALSg.desc=次は§7《§r三酸化タングステン§7／Tungsten Trioxide》§rです。このステップで塩化カルシウムがすべて戻ってくることに注意してください。灰重石鉱石を少しでも処理するのであれば、電解槽を用意したほうがいいでしょう。
 
 # Quest: Playing With Dust in EV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.name=§8§nEVでも粉と遊ぼう！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.desc=The EV Autoclave is needed to process tungsten and other high tier materials.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpA.desc=EVオートクレーブはタングステンやその他の高Tier素材の加工に要求されます。
 
 # Quest: Power of the Sun from Nuclear
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMAg.name=§8§nパワー・オブ・サン - 原子力編
@@ -2781,8 +2781,8 @@ betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.name=§8§lHV Field Generator
 betterquesting.quest.R1fjb3jrS1-qPPNcQrRJBg.desc=The HV Field Generator isn't used frequently, but it does have something to offer for those who prefer upgraded Super Chests or Super Tanks. It can also be used to make the Grandmaster Magic Energy Absorber if you're deep enough into Thaumcraft.%n%n[note]Don't forget to look closely at NEI when choosing your recipe.[/note]
 
 # Quest: EXTREME MIXING
-betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.name=§8§lEXTREME MIXING
-betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.desc=Well, maybe it's not as extreme as the quest name suggests, but it gets the job done.%n%nYou'll need one anyway so why not make one now and save some time on the mixing?
+betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.name=§8§n究極の混合
+betterquesting.quest.kQL8JceoSMSLDU_2AFjoqw.desc=まあ、究極というほどではないかもしれませんが、仕事はきっちりこなします。%n%nいずれにせよ必要にはなるので、今すぐクラフトしてミキサーの処理時間を短縮しましょう。
 
 
 ## Quest Line: Tier 5 - IV
@@ -2811,7 +2811,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAF_g.desc=Ledox is a material you need fo
 
 # Quest: IV Superconductors (8192 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.name=§9§nIV超伝導(8,192EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.desc=How about lossless 8192 EU Wires? Vanadiumtriindinide is a superconductor wire and will transfer your energy without any loss.%n%nFrom now on, SCs are not optional, you need to make them to craft stuff.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgQ.desc=損失ゼロの8192 EU配線はいかがですか？三インジウム化バナジウムは超伝導配線で、エネルギー損失なく電力を伝達できます。%n%nここからは超伝導体の作成はオプションではなく、苦難を受け入れる必要があります。
 
 # Quest: IV Mixer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAFgg.name=§9§nミキサー IV
@@ -3416,7 +3416,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrg.desc=The Crystal Mainframe is the fi
 
 # Quest: LuV Superconductors (32,768 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.name=§d§nLuV超伝導(32,768EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.desc=How about lossless 32768 EU Wires? Tetraindiumditindibariumtitaniumheptacoppertetrakaidekaoxide is a superconductor wire and will transfer your energy without any loss.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAGrw.desc=損失ゼロの32768 EU配線はいかがですか？四インジウム二錫二バリウムチタン七銅十四酸化物は超伝導配線で、エネルギー損失なく電力を伝達できます。
 
 # Quest: LuV Assembler
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAGug.name=§d§n組立機 LuV
@@ -3562,8 +3562,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALfw.desc=If you want ingots, you can sme
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.name=§d§nシリコンブール
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALgA.desc=You can also use naquadahine dust directly to make a Silicon Boule in the EBF. It takes less time than with naquadah ingots.
 
-# Quest: Molecular Transformer, finally!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.name=§d§lMolecular Transformer, finally!
+# Quest: Molecular Transformer, Finally!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.name=§d§lMolecular Transformer, Finally!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMBQ.desc=If you're reading this before LuV and want to know how to make Sunnarium, check out EV or IV quests.%n%n[note]Yes, this multi is somewhat buggy.[/note]
 
 # Quest: Sun Fusion
@@ -3616,7 +3616,7 @@ betterquesting.quest.rlVdurFlSbuoWZAIUG0-aA.desc=You're so close... just a few m
 
 # Quest: Nether Air & Semifluid
 betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.name=§d§lNether Air & Semifluid
-betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.desc=Ever take a deep breath while roaming the nether and start to feel lightheaded or dizzy? Turns out that's from the highly toxic air. There may be no saving our lungs, but at least we can take advantage of this dense air for our own material gain!%n%nIf you haven't already been taking advantage of the Nether Air for it's sulfurous properties, (talking to you, Nitrobenzene lovers) you'll need to take advantage of it now for making §4Nether Semifluid§r.%n%nSetup a §5§lVacuum Freezer§r in the nether and attach an§2§l Air Intake Hatch§r to start collecting the Nether Air. You can move onto the next step once you've started Semifluid production. 
+betterquesting.quest.x79CeO4ORDWIbPLtdtp1wQ.desc=Ever take a deep breath while roaming the nether and start to feel lightheaded or dizzy? Turns out that's from the highly toxic air. There may be no saving our lungs, but at least we can take advantage of this dense air for our own material gain!%n%nIf you haven't already been taking advantage of the Nether Air for its sulfurous properties, (talking to you, Nitrobenzene lovers) you'll need to take advantage of it now for making §4Nether Semifluid§r.%n%nSetup a §5§lVacuum Freezer§r in the nether and attach an§2§l Air Intake Hatch§r to start collecting the Nether Air. You can move onto the next step once you've started Semifluid production. 
 
 # Quest: Intensely Bonded Netherite Nanoparticles
 betterquesting.quest.zb1nbwNuSFKuSEyW3mVj-Q.name=§d§lIntensely Bonded Netherite Nanoparticles
@@ -3781,7 +3781,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKew.desc=Many TecTech multis can be cust
 
 # Quest: Lasers Solve Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.name=§b§lLasers Solve Everything
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=Laser hatches are a high-end way of sending lots of amps of power, so much in fact, that it starts at 256A. This goes 1024/4096/16384+ and continues from there. They're also so powerful that only a few machines support them outside of the ever §owonderful§r TecTech: LSC, MBF, EnF, and PSS. Remember to paint the Laser Vacuum Pipes, the Source Hatch, and the Target Hatch. Also, Source = Output, Target = Input. Laser Vacuum Pipes do not split or bend. To turn your laser, use an [note]Active Transformer[/note]. Later on, you can use a Laser Vacuum Mirror to bend your Laser Vacuum Pipes; this will not allow splitting.%n%n[note]Laser hatches can have their operational amperage adjusted in their GUI.[/note]%n%n[warn]Be careful with using very high amp hatches as every Laser Hatch has 1EU/s * max amps passive power loss. For example, a 256A Laser Source Hatch and 256A Laser Target Hatch will both lose 256 EU/s regardless of the amount of power flowing through.[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=Laser hatches are a high-end way of sending lots of amps of power, so much in fact, that it starts at 256A. This goes 1024/4096/16384+ and continues from there. They're also so powerful that only a few machines support them outside of the ever §owonderful§r TecTech: LSC, ExH, EnF, and PSS. Remember to paint the Laser Vacuum Pipes, the Source Hatch, and the Target Hatch. Also, Source = Output, Target = Input. Laser Vacuum Pipes do not split or bend. To turn your laser, use an [note]Active Transformer[/note]. Later on, you can use a Laser Vacuum Mirror to bend your Laser Vacuum Pipes; this will not allow splitting.%n%n[note]Laser hatches can have their operational amperage adjusted in their GUI.[/note]%n%n[warn]Be careful with using very high amp hatches as every Laser Hatch has 1EU/s * max amps passive power loss. For example, a 256A Laser Source Hatch and 256A Laser Target Hatch will both lose 256 EU/s regardless of the amount of power flowing through.[/warn]
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§n濃縮ナクアダインゴット
@@ -3845,7 +3845,7 @@ betterquesting.quest.J9eklidSTbyHgMgImYT3-g.desc=After you've managed to grab so
 
 # Quest: Prismarine!? What Do I Need That For?
 betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.name=§b§lPrismarine!? What Do I Need That For?
-betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§lPrismarine§r is an ancient material long rumored to have originated from structures found deep within the ocean. Learning how to create this is extremely important, and may lead to advancements in technology with further exploration into the substrate.%n%nYou can get Prismarine in a few different ways as shown resource-wise by the optional tasks:%n%n§31. Through Botania by transmutating §nNether Quartz§r§3 directly to §nPrismarine§r§3 via an §nAlchemical Catalyst or the Fountain of Alchemy§r%n§r%n§22. Using §nRed Algae Biomass§r§2 and §nCertus Quartz§r §2dust in an §nAutoclave%n§r%n§c3. Using §nRed Algae Biomass§r§c and §nPrismatic Combs§r §cin an §nAutoclave.%n§r%nWhich method you choose is entirely up to you and dependent on what infrastructure you have setup thus-far. Either way you would be wise to make a robust setup as you will be needing a decent amount of Prismarine in the future.%n%n[warn]Hold 64 Naquarite Insulator Foil to skip the Prismarine line Quests.[/warn]
+betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§lPrismarine§r is an ancient material long rumored to have originated in structures deep underwater. Learning how to make it is important and may lead to technological advances as you explore its properties.%n%nYou can get Prismarine in two ways.%n%n§31. Use Botania's Alchemical Catalyst or Fountain of Alchemy to turn Nether Quartz directly into §lPrismarine.§r%n%n§22. Combine Red Algae Biomass with either Certus Quartz Dust or Prismarine Crystals to make Dim Prismarine. Then process it in a Laser Engraver to get Prismarine.§r%n%nIf you're using the Laser Engraver route and have gone the extra mile to breed Prismatic Bees, add their combs to the recipe to double your Prismarine output.%n%nChoose the method that fits the infrastructure you've set up so far. Either way, plan for a steady supply of Prismarine. You'll need plenty later.%n%n[warn]Hold 64 pieces of Naquarite Insulator Foil to skip the Prismarine questline.[/warn]
 
 # Quest: Prismatic Gas
 betterquesting.quest.Oh_EQhvBQUqHeVcUyifCXQ.name=§b§nプリズマガス
@@ -4565,7 +4565,7 @@ betterquesting.quest.j4pFVWCCSBGZsTyI7wpCYA.desc=Using high amounts of energy an
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.name=§9§l§nEternal Coil Upgrade
-betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.desc=Beyond spacetime, beyond reality. You have peered into what never existed and brought it first into a fluid, then into a solid. It has been stabilized against all odds. When you look at it, you feel as though you could hold the entire universe in your hand.%n%nIn the past, you were able to combine almost all materials into one through an Eternal Singularity, an infinitely dense sample of the universe. However, automating this at the scale of the DTPF proved ridiculous and would have stopped your progress altogether if not for the discovery of the Energised Tesseract. To physically manifest spacetime itself, you first needed to manifest the fourth spatial dimension. That is what the Tesseract is: a 4-dimensional cube.%n%nCubes! Almost everything around you is made of cubes. You have only glimpsed the reality of the 4-dimensional world, but you have successfully used it to condense spacetime, which can be arbitrarily molded into the complete Eternal mixture. Needless to say, living circuits will not suffice to maintain an infinitely dense, infinitely stable, multidimensional material.%n%nThe Eternal Coil is currently the final upgrade, reaching 13,501 K. This really makes your DTPF shine!
+betterquesting.quest.jSgzKTJOTiSm6ArYis30dg.desc=Beyond spacetime, beyond reality. You have peered into what never existed and brought it first into a fluid, then into a solid. It has been stabilized against all odds. When you look at it, you feel as though you could hold the entire universe in your hand.%n%nIn the past, you were able to combine almost all materials into one through an Eternal Singularity, an infinitely dense sample of the universe. However, automating this at the scale of the DTPF proved ridiculous and would have stopped your progress altogether if not for the discovery of the Energised Tesseract. To physically manifest spacetime itself, you first needed to manifest the fourth spatial dimension. That is what the Tesseract is: a 4-dimensional cube.%n%nCubes! Almost everything around you is made of cubes. You have only glimpsed the reality of the 4-dimensional world, but you have successfully used it to condense spacetime, which can be arbitrarily molded into the complete Eternal mixture. Needless to say, living circuits will not suffice to maintain an infinitely dense, infinitely stable, multidimensional material.%n%nThe Eternal Coil is currently the final upgrade, reaching 13,501K. This really makes your DTPF shine!
 
 # Quest: UIV Superconductors
 betterquesting.quest.kvqtI5rrRrOhi5jhPR-s4A.name=§9§l§nUIV Superconductors
@@ -4887,7 +4887,7 @@ betterquesting.quest.fTEQD_w8TTerm_ETSVcBmA.desc=The framework of the Stargate. 
 
 # Quest: Simulating a Solar System
 betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.name=§4§l§nSimulating a Solar System
-betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=Almost as expensive as the real one, right? Not to worry, this stargate and the current are only just the beginning.%n%n[note]Our journey reaches the current end, entering the UXV, aka EOH era.%n%nThe year is 2023, and the game continues to be pushed further and further. The EOH exists now, along with machine parts up to UXV. Multiblocks have gained endless amounts of quality of life, including sub 1-tick OC, batch mode, void protection, and numerous AE2 additions like Crafting Input Buses, Stocking Hatches, Level Maintainers and more. Automation has never been easier, yet the goal has never been placed farther. Naquadah Fuel now has many tiers and can compete into the late-game, even competing with (now fixed) Dyson, but outclassed by the huge amount of power a maximized EOH can make (12.8 TEU/t!).%n%nInitially the stargate recipe seemed impossible, requiring months of runtime on hundreds of maximized EOHs, requiring some adjustments to be more realistic to attain. After this was changed, the race began again, this time between §aJohny709§r and §aGDCloud§r. §aJohny§r burned out towards the end, and §aGDCloud§r was surpassed by a silent contender, §aStarStack§r, being the first to conquer this challenge on the §a26th of June, 2023§r.%n%nBeyond just the first, this era marked the beginning of the Group Run Era, with large runs such as §aBallers Run§r (setting this era into motion), §aBee Run§r (affecting wide change on the NH project and its management as a whole), and §aCell Run 2§r (the fastest ever Stargate run at the time, only 73 days, popularizing many automation techniques like Level Maintained lines).%n%nAdditionally, this version saw the first player achieve GTNH Gods, reaching Stargate in a 3rd run, earned by §aGDCloud§r as a part of §aCell Run 2§r on the §a23rd of June, 2024§r. Later this Stargate would see three others reach this goal, §aRamspace§r on the §a29th of September, 2024§r, and §aStaffiX§r and §aserenibyss§r in a group run on the §a17th of November, 2024§r.%n%nP.S.: Here's the list as usual:%n-Many new processing multiblocks like HILE, Fluid Shaper, Industrial Autoclave, etc.%n-Forge of the Gods, Black Hole Compressor, Antimatter power generation, Precise Assembler T4%n-DTPF Convergence, Component Assembly Line tiered bonuses, Mega Vac Subspace Cooling, MK5 fusion skips for Metastable Oganesson%n-Wireless Data Hatches, Wireless Optical Hatches, Uncertainty Resolution%n-Artificial Universe Cells, smart blocking mode[/note]
+betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=Almost as expensive as the real one, right? Not to worry, this stargate and the current are only just the beginning.%n%n[note]Our journey reaches the current end, entering the UXV, aka EOH era.%n%nThe year is 2023, and the game continues to be pushed further and further. The EOH exists now, along with machine parts up to UXV. Multiblocks have gained endless amounts of quality of life, including sub 1-tick OC, batch mode, void protection, and numerous AE2 additions like Crafting Input Buses, Stocking Hatches, Level Maintainers and more. Automation has never been easier, yet the goal has never been placed farther. Naquadah Fuel now has many tiers and can compete into the late-game, even competing with (now fixed) Dyson, but outclassed by the huge amount of power a maximized EOH can make (12.8 TEU/t!).%n%nInitially the stargate recipe seemed impossible, requiring months of runtime on hundreds of maximized EOHs, requiring some adjustments to be more realistic to attain. After this was changed, the race began again, this time between §aJohny709§r and §aGDCloud§r. §aJohny§r burned out towards the end, and §aGDCloud§r was surpassed by a silent contender, §aStarStack§r, being the first to conquer this challenge on the §a26th of June, 2023§r.%n%nBeyond just the first, this era marked the beginning of the Group Run Era, with large runs such as §aBallers Run§r (setting this era into motion), §aBee Run§r (affecting wide change on the NH project and its management as a whole), and §aCell Run 2§r (the fastest ever Stargate run at the time, only 73 days, popularizing many automation techniques like Level Maintained lines).%n%nAdditionally, this version saw the first player achieve GTNH Gods, reaching Stargate in a 3rd run, earned by §aGDCloud§r as a part of §aCell Run 2§r on the §a23rd of June, 2024§r. Later this Stargate would see three others reach this goal, §aRamspace§r on the §a29th of September, 2024§r, and §aStaffiX§r and §aserenibyss§r in a group run on the §a17th of November, 2024§r.%n%nP.S.: Here's the list as usual:%n-Many new processing multiblocks like HILE, Mass Solidifier, Industrial Autoclave, etc.%n-Forge of the Gods, Black Hole Compressor, Antimatter power generation, Precise Assembler T4%n-DTPF Convergence, Component Assembly Line tiered bonuses, Mega Vac Subspace Cooling, MK5 fusion skips for Metastable Oganesson%n-Wireless Data Hatches, Wireless Optical Hatches, Uncertainty Resolution%n-Artificial Universe Cells, smart blocking mode[/note]
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3 Exo-Foundry
@@ -5401,9 +5401,9 @@ betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.desc=確かに §7《§rケルタス
 
 # Quest: A Summary of Crossbreeding
 betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.name=交配の概要
-betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=交配に際して覚えておかなければならないことが2つあります。%n%n- その作物がそれ以上成長するかしないかに関わらず、交配時には[note]親株の成長度が最低80%%必要です[/note]。%n- [note]子株は成長条件をすべて満たしていないと現れません。.[/note]%n%n交配時、子株のステータスは§o交配に参加した§r親株の平均値を切り下げた値をもとに、プラスまたはマイナスにランダムに振れます。%n%nこのランダムな値は2つの因子によって決まります。親株の数と親株の支柱に蓄積した肥料の量です。%n%n- 初期段階では、複数の親株を交配させることがステータスを向上させる唯一の方法です。ただしこの工程は非常に遅いものです。%n- 肥料を与えると、複数の親株による交配での変動幅は広がり、伝播時のステータスは安定します。%n- §7《§r作物管理機§7／Crop Manager》§rを使うと作物のステータスを素早く向上させることができます。%n%n親株複数:%n- 肥料値 0-49: -1 -> +1 (-1と1が高確率)%n- 肥料値 50-100: -2 -> +2%n- 肥料値 101+: 0 -> +4 (0の確率は40%%)%n%n親株単一:%n-肥料値  0-49 : -1 -> 0 (0が高確率)%n- 肥料値 50-100: 変動なし%n- 肥料値 100+: 0 -> +4 (0の確率は40%%)%n%n交配時、子株が親株の片方と同じ種になる確率は50％％です。このとき、子株と同一種の親株のステータスが、ステータスの平均を切り下げた値の計算に使用されます。%n%n新たな種を入手する方法は2つあります。ランダム変異と決定論的変異です。%n%nほとんどの作物は変異プールと呼ばれるものに属しています。このプールはそれぞれの種に関連付けられたタグのようなものです。交配をするとき、親のうち何株かが1つ以上の変異プールを共有している場合、ランダムな突然変異が生じる可能性があります。結果生まれた子株は必ず、その共有しているプールでタグ付けされた別の種になります。
+betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=交配に際して覚えておかなければならないことが2つあります。%n%n- その作物がそれ以上成長するかしないかに関わらず、交配時には[note]親株の成長度が最低80%%に達している必要があります。[/note]%n- [note]子株は成長条件をすべて満たしていないと現れません。[/note]%n%n交配時、子株のステータスは§o交配に参加した§r親株の平均値を切り下げた値をもとに、プラスまたはマイナスにランダムに振れます。%n%nこのランダムな値は、親株の数と親株の支柱に蓄積した肥料の最低量という2つの因子によって決まります。。%n%n- 初期段階では、複数の親株を交配させることがステータスを向上させる唯一の方法です。ただしこの工程は非常に遅いものです。%n- 肥料を与えると、複数の親株による交配での変動幅は広がり、伝播時のステータスは安定します。%n- §7《§r作物管理機§7／Crop Manager》§rを使うと作物のステータスを素早く向上させることができます。%n%n親株複数:%n- 肥料値 0-49: -1 -> +1 (-1と1が高確率)%n- 肥料値 50-100: -2 -> +2%n- 肥料値 101+: 0 -> +4 (0の確率は40%%)%n%n親株単一:%n-肥料値  0-49 : -1 -> 0 (0が高確率)%n- 肥料値 50-100: 変動なし%n- 肥料値 101+: 0 -> +4 (0の確率は約43%%)%n%n交配時、子株が親株の片方と同じ種になる確率は50%%です。このとき、子株と同一種の親株のステータスが、ステータスの平均を切り下げた値の計算に使用されます。%n%n新たな種を入手する方法は2つあります。ランダム変異と決定論的変異です。%n%nほとんどの作物は変異プールと呼ばれるものに属しています。このプールはそれぞれの種に関連付けられたタグのようなものです。交配をするとき、親のうち何株かが1つ以上の変異プールを共有している場合、ランダムな突然変異が生じる可能性があります。結果生まれた子株は必ず、その共有しているプールでタグ付けされた別の種になります。
 %n
-%n[note]Once you've obtained your first 31/31/31 seed, it can be helpful to use these random pool mutations to collect many different types of crops.[/note]%n%nDeterministic breeding is similar to how bees work, where you must bring the right species together. Some situations require more than two parents, and all parents must be adjacent to the double crop stick. During the early stages, you can often emulate deterministic breeding by tailoring the soil, sub-soil and environment of a double cropstick to control the outcome of a random mutation. This process is usually much slower than deterministic mutations, and might require a lot of baby sitting if the crop you wan\u0027t can be singled out/%n%n[note]Deterministic Mutations always take priority over Random Mutations.§r[/note]%n%n[note]Advanced crops (§5MV§r and above materials) will require the breeding machine.[/note]%n%n
+%n[note]Once you've obtained your first 31/31/31 seed, it can be helpful to use these random pool mutations to collect many different types of crops.[/note]%n%nDeterministic breeding is similar to how bees work, where you must bring the right species together. Some situations require more than two parents, and all parents must be adjacent to the double crop stick. During the early stages, you can often emulate deterministic breeding by tailoring the soil, sub-soil and environment of a double cropstick to control the outcome of a random mutation. Even if you can narrow the pool to the crop you want, this approach is usually much slower than deterministic breeding and can require more babysitting.%n%n[note]Deterministic Mutations always take priority over Random Mutations.§r[/note]%n%n[note]Advanced crops (§5MV§r and above materials) will require the breeding machine.[/note]%n%n
 
 # Quest: Thauminite Berries
 betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=魔導鋼の鉱石ベリー
@@ -5543,7 +5543,7 @@ betterquesting.quest.Z4d2MWOOTyuBxdWVoaOMkQ.desc=§7《§rシーリニウム§7�
 
 # Quest: Simple Propagation
 betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.name=単純増殖
-betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=植物の増殖は、成熟した植物の隣に交差した支柱を置くだけで、あとは待つだけの簡単な作業です。%n%n交差した支柱に隣接する植物が他になければ、目的の植物がそこに育つはずです。%n%n[warn]この作業を行うときには肥料値を50以上に保つようにしてください。おろそかにするとステータスが下がってしまいます。[/warn]%n%n[note]交配時と同じように、伝播には成長度が80%%に達している必要があります。[/note]
+betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=植物の増殖は、成熟した植物の隣に交差した支柱を置くだけで、あとは待つだけの簡単な作業です。%n%n交差した支柱に隣接する植物が他になければ、目的の植物がそこに育つはずです。%n%n作物のステータスが変わらないように増やすには、親株に与える肥料を50-100の範囲で維持しましょう。50を下回ると子株のステータスが下がる可能性があります。%n%nLV時代より前では、作物のステータスを上げたい場合、2つ以上の親株を交配させる必要があります。これは手動で与えられる肥料の上限が100ポイントまでであるためです。LVの§7《§r作物管理機§7／Crop Manager》§rを作ることができれば、親株の肥料を101ポイント以上にすることができます。そこまで到達すれば、単一の親株から子株が生まれた場合でもステータスが向上するようになります。%n%n[note]交配時と同じように、伝播には成長度が80%%に達している必要があります。[/note]
 
 # Quest: Flower Power!
 betterquesting.quest._D2Fw1VcSoqeHHMb8aK5DA.name=フラワー・パワー！
@@ -6008,7 +6008,7 @@ betterquesting.quest._D1VyrEFSICL70afdVd1YQ.desc=This device is fashioned to gre
 
 # Quest: Speed up with the Sash
 betterquesting.quest.aXAQD7T1SnGCAu0L4iV64w.name=Speed up with the Sash
-betterquesting.quest.aXAQD7T1SnGCAu0L4iV64w.desc=The Sashes from Botania improves your speed passively along with a jump boost and provide Step assist all while fitting in your belt slot, how convenient is that?%n%nYou will need a method of powering them with either the mana tablet or the mana mirror linked to a pool.%n%nThe Soujourner Sash provides the basic speed boost, jump boost and step assist while the Globetrotter provides double the jump height and speed boost.%n%nThe Planestrider is special since it provides a slowly increasing speed boost as long as you are moving. You can even reach up to 11 times the Soujourner Sash speed boost!%n%n[note]You only need to make one Sash to complete the quest.[/note]
+betterquesting.quest.aXAQD7T1SnGCAu0L4iV64w.desc=The Sashes from Botania improve your speed passively along with a jump boost and provide Step assist all while fitting in your belt slot, how convenient is that?%n%nYou will need a method of powering them with either the mana tablet or the mana mirror linked to a pool.%n%nThe Soujourner Sash provides the basic speed boost, jump boost and step assist while the Globetrotter provides double the jump height and speed boost.%n%nThe Planestrider is special since it provides a slowly increasing speed boost as long as you are moving. You can even reach up to 11 times the Soujourner Sash speed boost!%n%n[note]You only need to make one Sash to complete the quest.[/note]
 
 # Quest: Alternative to blasting off!?
 betterquesting.quest.iWmU5h_ZSPqAcObmxgW5bw.name=発射させずに宇宙へ！？
@@ -6666,7 +6666,7 @@ betterquesting.quest.KfgATF33ToiE0aYS4pp04Q.desc=The Obsidian barrel holds as ma
 
 # Quest: Obsidian Shulker Box
 betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.name=§6§lObsidian Shulker Box
-betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.desc=The portable equivalent of the Obsidian Barrel that retains it's explosion-proof qualities.%n%nHas §n108§r slots.%n%n[note]Can be dyed![/note]
+betterquesting.quest.MbFXZcovQ1GRxQCeS2PUuw.desc=The portable equivalent of the Obsidian Barrel that retains its explosion-proof qualities.%n%nHas §n108§r slots.%n%n[note]Can be dyed![/note]
 
 # Quest: Manipulator Upgrades
 betterquesting.quest.NKKa001sQ9qXBPAUEV4Vrg.name=§8§lManipulator Upgrades
@@ -6757,8 +6757,8 @@ betterquesting.quest.wRh-bN4UTemsx4Wskrrb6w.name=§2§lChiseling the Way Greg In
 betterquesting.quest.wRh-bN4UTemsx4Wskrrb6w.desc=Another way to automatically chisel blocks to your heart's content, this time sponsored by GregoriousT himself!
 
 # Quest: The Beginnings of a Humble Chest Monster
-betterquesting.quest.zOwLuytjTFS18_K1we6TOw.name=§9§lThe Beginnings of a Humble Chest Monster
-betterquesting.quest.zOwLuytjTFS18_K1we6TOw.desc=Did you really think a single chest would suffice for your storage needs? Come back when you've made at least a few.%n%n[note]You can place chests next to each other by chiseling every other chest into a trapped chest![/note]
+betterquesting.quest.zOwLuytjTFS18_K1we6TOw.name=§9§nささやかなチェストモンスターの始まり
+betterquesting.quest.zOwLuytjTFS18_K1we6TOw.desc=チェスト1つで収納が足りると本気で思いましたか？少なくともいくつか作ってから、また来てください。%n%n[note]1つおきにチェストをノミでトラップチェストに変えれば、チェストを隣り合わせに置けます！[/note]
 
 
 ## Quest Line: Forestry and Multifarms
@@ -7240,7 +7240,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHGQ.desc=To process more advanced materi
 
 # Quest: Grinding With Wind
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.name=§6§n滑るように粉砕を、風の力で
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.desc=§7《§r風車§7／Windmill》§r は風力エネルギーを利用してアイテムを粉砕する、 §7《§r破砕機§7／Macerator》§r の一種です。%n%n鉱石粉砕時副産物は出力されず、2倍化の可不可はローターや風速に左右されます。%n%n一部のアイテムの処理にはボーナスが乗ります。例えば、ネザーラックは1つではなく2つの粉が出力される場合があり、小麦は必ず1.25倍の §7《§r小麦粉§7／Flour》§r が出力されます。%n%nアイテム出力用のディスペンサーを任意のテラコッタと置き換える必要があります。マルチブロック内部には、ベッド、階段、松明など、好きなものを配置して装飾できます。%n%nこのマルチブロックは非常に装飾的で美しいため、忘れてしまわないように警告しておきます。GregTechのマルチブロックはチャンクを跨いで設置しないよう注意してください。%n%n初心者へのガイド: GregTechマルチブロックは §7《§rソフトマレット§7／Soft Mallet》§r で本体を右クリックして起動状態を切り替えます。%n%n構造体が不完全と表示される場合。構造体が完全であるか、ディスペンサーが配置されているかを再度確認し、本体ブロックを設置し直してください。レンガの面が正面を向いていることを確認してください。その後ソフトマレットで起動を試みてください。%n%n入力は本体スロットから行います。本体にホッパーなどを接続してアイテムの入力を半自動化できます。ディスペンサーが満杯にならないように注意してください。出力スペースがない場合でも処理を続けるため、アイテムが無駄になってしまいます。%n%n処理を行っていない間でも、 §7《§r原始的な動力シャフトボックス§7／Primitive Kinetic Shaftbox》§r に配置された §7《§rローター§7／Rotor》§r は回転を続け、耐久値を消費し続けることに注意してください。%n%n処理速度と出力アイテム量は、風速、レシピの種類、ローターの性能に左右されます。%n%n一度に16個のアイテムを処理できます。%n%n高い風速はアイテム出力量を減少させます。%n%nローターの耐久値は回転数に応じて消費されます。従って、風速の強い場所では、耐久値の消耗も速くなります。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKA.desc=§7《§r風車§7／Windmill》§r は風力エネルギーを利用してアイテムを粉砕する、 §7《§r破砕機§7／Macerator》§r の一種です。%n%nNEIのレシピ表示で1番目に示されているアイテムのみが出力されます。%n%nアイテム出力用のディスペンサーを任意のテラコッタと置き換える必要があります。マルチブロック内部には、ベッド、階段、松明など、好きなものを配置して装飾できます。%n%n初心者へのガイド: GregTechマルチブロックは §7《§rソフトマレット§7／Soft Mallet》§r で本体を右クリックして起動状態を切り替えます。%n%n構造体が不完全と表示される場合。構造体が完全であるか、ディスペンサーが配置されているかを再度確認し、本体ブロックを設置し直してください。レンガの面が正面を向いていることを確認してください。その後ソフトマレットで起動を試みてください。%n%n入力は本体スロットから行います。本体にホッパーなどを接続してアイテムの入力を半自動化できます。ディスペンサーが満杯にならないように注意してください。出力スペースがない場合でも処理を続けるため、アイテムが無駄になってしまいます。%n%n処理を行っていない間でも、 §7《§r原始的な動力シャフトボックス§7／Primitive Kinetic Shaftbox》§r に配置された §7《§rローター§7／Rotor》§r は回転を続け、耐久値を消費し続けることに注意してください。%n%n並列処理できるアイテム数は風速に左右されます。%n%n最大16個のアイテムを一度に粉砕できます。%n%n風が吹いていないまたはものすごく強い場合、風車は動作しません。%n%n使用するごとにローターの耐久力が減っていきます。
 
 # Quest: Awakened Draconium Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHKQ.name=§6§n覚醒ドラコニウムコイルへのアップグレード
@@ -7260,23 +7260,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=This facility will process cert
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§lBetter Glass Upgrade, EV Glass
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=The next tier of Borosilicate glass is Titanium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the MBF, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=The next tier of Borosilicate glass is Titanium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the ExH, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
 
 # Quest: IV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.name=§9§nIVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=The next tier of Borosilicate glass is Tungstensteel. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the MBF, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.%n%n[note]PS: If you just want to use it to make machines, check out the Thorium Yttrium glass blocks.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=The next tier of Borosilicate glass is Tungstensteel. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the ExH, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.%n%n[note]PS: If you just want to use it to make machines, check out the Thorium Yttrium glass blocks.[/note]
 
 # Quest: LuV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.name=§d§nLuVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=The next tier of Borosilicate glass is Rhodium-Plated Palladium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the MBF, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=The next tier of Borosilicate glass is Rhodium-Plated Palladium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the ExH, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
 
 # Quest: ZPM Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.name=§b§nZPMガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=The next tier of Borosilicate glass is Iridium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the MBF, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=The next tier of Borosilicate glass is Iridium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the ExH, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
 
 # Quest: UV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.name=§2§nUVガラス
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=The next tier of Borosilicate glass is Osmium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the MBF, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=The next tier of Borosilicate glass is Osmium. Make it to allow higher tier recipes in the Bacterial Vat, higher tier Energy Hatches in the ExH, or better Capacitors in your LSC. Or just use it for machine recipes, whatever.
 
 # Quest: Bacterial Vat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAQ.name=§6§nバクテリア槽
@@ -7388,7 +7388,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc="宇宙そのものの猛烈な
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.name=§9§l§nエターナルコイルへのアップグレード
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.desc=Beyond spacetime, beyond reality. You have peered into what never existed and brought it first into a fluid, then into a solid. It has been stabilized against all odds. When you look at it, you feel as though you could hold the entire universe in your hand.%n%nIn the past, you were able to combine almost all materials into one through an Eternal Singularity, an infinitely dense sample of the universe. However, automating this at the scale of the DTPF proved ridiculous and would have stopped your progress altogether if not for the discovery of the Energised Tesseract. To physically manifest spacetime itself, you first needed to manifest the fourth spatial dimension. That is what the Tesseract is: a 4-dimensional cube.%n%nCubes! Almost everything around you is made of cubes. You have only glimpsed the reality of the 4-dimensional world, but you have successfully used it to condense spacetime, which can be arbitrarily molded into the complete Eternal mixture. Needless to say, living circuits will not suffice to maintain an infinitely dense, infinitely stable, multidimensional material.%n%nThe Eternal Coil is currently the final upgrade, reaching 13,501 K. This really makes your DTPF shine!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.desc=Beyond spacetime, beyond reality. You have peered into what never existed and brought it first into a fluid, then into a solid. It has been stabilized against all odds. When you look at it, you feel as though you could hold the entire universe in your hand.%n%nIn the past, you were able to combine almost all materials into one through an Eternal Singularity, an infinitely dense sample of the universe. However, automating this at the scale of the DTPF proved ridiculous and would have stopped your progress altogether if not for the discovery of the Energised Tesseract. To physically manifest spacetime itself, you first needed to manifest the fourth spatial dimension. That is what the Tesseract is: a 4-dimensional cube.%n%nCubes! Almost everything around you is made of cubes. You have only glimpsed the reality of the 4-dimensional world, but you have successfully used it to condense spacetime, which can be arbitrarily molded into the complete Eternal mixture. Needless to say, living circuits will not suffice to maintain an infinitely dense, infinitely stable, multidimensional material.%n%nThe Eternal Coil is currently the final upgrade, reaching 13,501K. This really makes your DTPF shine!
 
 # Quest: Algae Pond
 betterquesting.quest.Ds_ok-hRS2ODJNs3LUP9kw.name=§6§n藻類養殖場
@@ -8825,8 +8825,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.name=木タール
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIg.desc=Benzene cannot be extracted directly from Charcoal. To get to it, you need to process the extracted fluid, called Wood Tar. In the past, this was a very slow step, which forced players to spam Fluid Extractors to keep up with the other parts of their Benzene line, but it's a lot faster now. Regardless, you still need more than one Fluid Extractor for each machine used in the step after this one, if you are using LV machines here.%n%nSince it's an LV recipe, you can overclock it with an MV machine, but you'll waste some EU that way (each recipe will cost twice as much EU). To continue, craft either 2 LV Fluid Extractors or 1 MV one.
 
 # Quest: The Most Powerful Biodiesel 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.name=The Most Powerful Biodiesel 
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.desc=If you've been working with renewable diesels before, you might want to upgrade them further. Instead of just duplicating your existing setup, you can upgrade Biodiesel to Cetane-Boosted Diesel (CBD), with a specific additive called Tetranitromethane (TNM). You'll get more bang for your buck if you upgrade to this fuel, instead of just making more Biodiesel, since it has 3x more EU per bucket, and the TNM is needed in small quantities. Before you start working on the new setup, though, it's important that you increase the amount of Seed/Fish Oil you're making, and in turn the items that turn into those oils.%n%nAs before, you can use crops, regular crops/trees or fishing. For crops, you can use the Industrial Farm multiblock unlocked in MV, Multifarm set to IC2 crop mode, which needs HV-gated Uranium Electron Tubes but automates more than 1000 crops while being very conservative with power and fertilizer, or the HV Crop Manager. For normal crops/trees, use the EnderIO Farming Station, also unlocked in HV. For fishing, you don't have new tools, you can only add more Fish Catchers or use Goldfish crops if you're oriented that way.%n%nTo complete this quest, make an HV fluid extractor and an Industrial Farm, a Multifarm, a Farming Station or some Fish Catchers.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.name=最強のバイオディーゼル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMIw.desc=これまで再生可能なディーゼルを扱ってきたなら、さらにアップグレードしたくなるかもしれません。既存の設備をそのまま増やす代わりに、§7《§rテトラニトロメタン§7／Tetranitromethane》§r(TNM)という特定の添加剤を使って、バイオディーゼルを§7《§rセタン価ブーストディーゼル§7／Cetane-Boosted Diesel》§r(CBD)にアップグレードできます。この燃料はバケツあたりのEUが3倍で、TNMも少量で済むので、ただバイオディーゼルを増産するよりも、こちらにアップグレードしたほうがずっとお得です。ただし新しい設備に取りかかる前に、種油や魚油の生産量と、その元になるアイテムの生産量を増やしておくことが大切です。%n%nこれまでと同様に、作物、通常の作物や木、または釣りが使えます。作物には、MVで解放されるマルチブロックの§7《§r工業用大型農場§7／Industrial Farm》§r、IC2の作物モードにした§7《§rマルチファーム§7／Multifarm》§r、またはHVの作物管理機が使えます。マルチファームにはHVで解禁されるウラン238の電子管が必要ですが、電力と肥料をとても節約しながら1000個以上の作物を自動化できます。通常の作物や木には、同じくHVで解放されるEnderIOの§7《§r農業ステーション§7／Farming Station》§rを使いましょう。釣りについては新しい手段はなく、§7《§r補強型魚用かご網§7／Fish Catcher》§rを増やすか、そちらの方面に進んでいるならキンギョソウの作物を使うしかありません。%n%nこのクエストをクリアするには、HVの液体抽出機と、工業用大型農場、マルチファーム、農業ステーション、補強型魚用かご網のいずれかを作ってください。
 
 # Quest: Trees Growing Faster
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMJA.name=Trees Growing Faster
@@ -8991,7 +8991,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUA.desc=The most advanced nuclear techn
 
 # Quest: Building the Reactor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUQ.name=Building the Reactor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUQ.desc=All the regular Fusion Reactors share the same structure. The tier they belong to is determined by the materials used, which become more expensive for each tier. Tier 1 is LuV, tier 2 is ZPM, tier 3 is UV and there's also a tier 4 and 5. The structure looks like a huge ring, which barely fits in one chunk, with the controller on the inside of the ring, not the outside.%n%nTo help you with placing all the blocks in the right places, the controller's interface shows a diagram of which blocks go where. To get a 3D view of the placements in the world, use the Multiblock Structure Hologram Projector on the controller. If you need even more assistance, there are lots of resources on the internet that explain how it's build, since this is a big GregTech multiblock that is required in many packs, and almost always built the same way.%n%nThe original quests for each reactor tier will be included in the questline, since they provide good information about each tier and are updated.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUQ.desc=All the regular Fusion Reactors share the same structure. The tier they belong to is determined by the materials used, which become more expensive for each tier. Tier 1 is LuV, tier 2 is ZPM, tier 3 is UV and there's also a tier 4 and 5. The structure looks like a huge ring, which barely fits in one chunk, with the controller on the inside of the ring, not the outside.%n%nTo help you with placing all the blocks in the right places, the controller's interface shows a diagram of which blocks go where. To get a 3D view of the placements in the world, use the Multiblock Structure Hologram Projector on the controller. If you need even more assistance, there are lots of resources on the internet that explain how it's built, since this is a big GregTech multiblock that is required in many packs, and almost always built the same way.%n%nThe original quests for each reactor tier will be included in the questline, since they provide good information about each tier and are updated.
 
 # Quest: Fluid Nukes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMUg.name=加圧水型原子炉
@@ -9079,7 +9079,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMZw.desc=より多くの §7《§rプル
 
 # Quest: Nuclear Fuel Processing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaA.name=核燃料の精製
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaA.desc=The previous reactor is useless on its own, unfortunately. Even if you have built it fully, there's no way to get fuel that it will accept without making another multi that mixes and processes several chemical mixtures into one, the molten salt that generates all that nuclear energy in the LFTR.%n%nThe multi's name is Reactor Fuel Processing Plant (RFPP), although it's easier to call it the Fuel Refinery. It's a mid-late IV multiblock, like the LFTR, especially due to needing 2 ZPM circuits for the Computer Cube used in the controller's recipe. The other casings are similar to what you've made before, and the tooltip gives a good description of what exactly is needed to build the Fuel Refinery.%n%nWhen it's fully built, you can focus on the recipes. Out of the 5 that are available, you can only do one at this time, the Fuel 1 recipe. To make this fuel, you need molten U235, but also Lithium Fluoride, Beryllium Fluoride and Zirconium Tetrafluoride. Each of the these elements can be obtained with relative ease, each in their own way, but Fluorine is the main part of all this, the main component of the molten salt, so it's a good idea to have a decent source of it. However, the LFTR fuels are also very, very energy dense, so each bucket of Fluorine can bring you a long way.%n%nIf you're looking through NEI, your first response might be "There are no recipes for these fluorides other than reprocessing the depleted fuels! How am I supposed to make these?". The answer is in the dusts: you have to craft the dusts and then fluid extract them into the fluids. There is a spreadsheet which has all the steps in crafting and reprocessing ([url]https://docs.google.com/spreadsheets/d/1_1JGSt5-ELdra6emngUc7XvKSJc-_-RO0yreRIbOrx0/edit?usp=sharing[/url]), to help with how complicated this chain is.%n%nJust make sure you remember, each bucket of fuel is worth many millions, perhaps even billions of EU! Don't let the 207M EU cost per bucket of Fuel 1 discourage you, it turns into much more energy in the LFTR. Besides, this first fuel is just a stepping stone, so don't worry about fully automating everything just yet, the final setup is different from this one.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaA.desc=The previous reactor is useless on its own, unfortunately. Even if you have built it fully, there's no way to get fuel that it will accept without making another multi that mixes and processes several chemical mixtures into one, the molten salt that generates all that nuclear energy in the LFTR.%n%nThe multi's name is Reactor Fuel Processing Plant (RFPP), although it's easier to call it the Fuel Refinery. It's a mid-late IV multiblock, like the LFTR, especially due to needing 2 ZPM circuits for the Computer Cube used in the controller's recipe. The other casings are similar to what you've made before, and the tooltip gives a good description of what exactly is needed to build the Fuel Refinery.%n%nWhen it's fully built, you can focus on the recipes. Out of the 5 that are available, you can only do one at this time, the Fuel 1 recipe. To make this fuel, you need molten U235, but also Lithium Fluoride, Beryllium Fluoride and Zirconium Tetrafluoride. Each of these elements can be obtained with relative ease, each in their own way, but Fluorine is the main part of all this, the main component of the molten salt, so it's a good idea to have a decent source of it. However, the LFTR fuels are also very, very energy dense, so each bucket of Fluorine can bring you a long way.%n%nIf you're looking through NEI, your first response might be "There are no recipes for these fluorides other than reprocessing the depleted fuels! How am I supposed to make these?". The answer is in the dusts: you have to craft the dusts and then fluid extract them into the fluids. There is a spreadsheet which has all the steps in crafting and reprocessing ([url]https://docs.google.com/spreadsheets/d/1_1JGSt5-ELdra6emngUc7XvKSJc-_-RO0yreRIbOrx0/edit?usp=sharing[/url]), to help with how complicated this chain is.%n%nJust make sure you remember, each bucket of fuel is worth many millions, perhaps even billions of EU! Don't let the 207M EU cost per bucket of Fuel 1 discourage you, it turns into much more energy in the LFTR. Besides, this first fuel is just a stepping stone, so don't worry about fully automating everything just yet, the final setup is different from this one.
 
 # Quest: Inputs and Outputs in the LFTR
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMaQ.name=Inputs and Outputs in the LFTR
@@ -10166,8 +10166,8 @@ betterquesting.quest.Ix6qrScZQPGnl3jEm9P2Ag.name=There Is Extra Stuff...
 betterquesting.quest.Ix6qrScZQPGnl3jEm9P2Ag.desc=Sometimes, a recipe has some extra outputs but the crafting module only has 1 output slot.%n%nThat is where the Crafting Byproduct Extraction Upgrade comes in. You can assign a byproduct of the recipe and this upgrade will make the module extract the byproduct as well. Now they won't clog the output buffer.
 
 # Quest: Remote requests
-betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.name=Remote requests
-betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=Remote requests aren't always convenient. As long as you are in range with a request pipe, the remote orderer can take the order and send it to a request pipe the orderer binds to.%n%nPretty handy if you have an ender chest and an ender pouch...%n%n[note]Author's note: Too bad ender chests and pouches are gated behind IV and Thaumcraft... And why people would use an LP system at that point is really beyond me...[/note]
+betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.name=離れた場所からの要求
+betterquesting.quest.MwRByyNxQt-LfGgUqm8QDQ.desc=§7《§r要求パイプ§7／Request Logistics Pipe》§rの前まで行って注文するのは、いつも都合がいいとは限りません。要求パイプの範囲内にいれば、§7《§rリモートオーダー§7／Remote Orderer》§rで注文を受け付け、リモートオーダーに紐付けた要求パイプへ送れます。%n%nエンダーチェストとエンダーポーチがあれば、かなり便利です...%n%n[note]作者のメモ: エンダーチェストとエンダーポーチがIVとThaumcraftの先にあるのは残念です...それに、その段階でなぜLPのシステムを使うのか、正直さっぱりわかりません...[/note]
 
 # Quest: Get Those Machines to Work
 betterquesting.quest.N8isBrjBRNe-3f-IHVymDg.name=機械を働かせよう
@@ -10584,7 +10584,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ7A.desc=The ME Fluid Auto Filler will a
 
 # Quest: Wireless 2.0
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ7g.name=Wireless 2.0
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ7g.desc=This is the good wireless terminal. It allows you to combine 4 different types of terminals into one ultimate terminal for usage on the go; Crafting, Patterning, Interface, & Level.%n%nIf you make this combined version, it even allows you to program large processing patterns without needing LuV parts to make the Processing Pattern Terminal first.%n%n[note]Recommended to set a keybind for this so you can keep it in your Baubles rather than in your hotbar.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ7g.desc=This is the good wireless terminal. It allows you to combine 4 different types of terminals into one ultimate terminal for usage on the go; Crafting, Patterning, Interface, & Level.%n%nIf you make this combined version, it even allows you to program large processing patterns without needing LuV parts to make the Processing Pattern Terminal first.%n%n[note]It is recommended to set a keybind for this so you can keep it in your Baubles rather than in your hotbar.[/note]
 
 # Quest: Cut the Power!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ8A.name=Cut the Power!
@@ -11113,7 +11113,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=§7《§r滑らかなプロポ�
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=養蜂用防護服
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=絹質の織布を24枚集めれば、蜂の刺やその他の有害な効果から身を守る養蜂用防護服一式を作れます。装備の各パーツは、Ender IOのダークスチール防具を同じ効果付きにアップグレードするのにも使えます。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=絹質の織布を24枚集めれば、蜂の刺やその他の有害な効果から身を守る養蜂用防護服一式を作れます。%n%n装備の各パーツは、モジュラーアーマーやEnder IOのダークスチール防具を同じ効果付きにアップグレードするのにも使えます。
 
 # Quest: A Chest for Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVw.name=養蜂家のチェスト
@@ -11184,8 +11184,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.name=数百万匹の蜂
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKQ.desc=エンドゲームの高速生産が必要なら、§7《§r産業用養蜂箱§7／Industrial Apiary》§r一択です。産業用養蜂箱は壊れないアップグレードを受け付けます。生産アップグレードは最大8個まで重ねられます。環境模倣、花粉回収量増加など、多くの選択肢もあります。%n%n産業用養蜂箱は現在GregTechマシンです。UVまで、最大4Aまで受け付けますが、基本消費電力は37 EU/tだけです。世界加速器はもう使えず、マシンは1種類のみなのでGregTechのオーバークロックもありません。代わりに、§o加速アップグレード§rが新登場し、世界加速器と同様に動作しますがマシンに直接組み込まれます。使う価値は十分あり、速度と消費電力を大幅に上げます。最終Tierは生産性も上げます。%n%nあまり雄蜂のように喋りすぎないでおきましょう。作って自分で確かめてください。
 
 # Quest: Fastest Way to Get There
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.name=Fastest Way to Get There
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=A GT++ Mutagenic frame will get your bees to their final destination faster than you can blink. Just remember to wear your rubber suit while making it!%n%n[note]These will break in the alveary before they take effect since their durability is under 6. So you can only get to 125x, but I think that's enough, don't you?[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.name=最速の到達方法
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKg.desc=GT++の§7《§r変異誘発の巣枠§7／Mutagenic Frame》§rを使えば、まばたきするより速く蜂を最終目的地へ連れて行けます。作るときはゴムのスーツを着るのを忘れないでください！%n%n[note]耐久値が6未満なので、大型養蜂箱では効果が出る前に壊れてしまいます。そのため125倍までしか上げられませんが、それで十分ですよね？[/note]
 
 # Quest: Upgrading the Alveary
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIKw.name=大型養蜂箱のアップグレード
@@ -11292,8 +11292,8 @@ betterquesting.quest.FLhv4l1HSSmaLiwukzMVSg.name=Pollen Collection Kit
 betterquesting.quest.FLhv4l1HSSmaLiwukzMVSg.desc=The easy way to get some pollen, just right-click on leaves. The Pollen Collection Kits are one-time use though, so maybe make a few.
 
 # Quest: Living It Larvae
-betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.name=Living It Larvae
-betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.desc=To play with Binnie's Genetics with bees, you'll need some Larvae, and a Hatchery block inside an Alveary is the only way to make them. There's a little side perk for having them: they produce at a much faster rate than you'd get from any one species' drones. Those leftovers can feed into the Gene Pool for extra raw DNA. Just remember to keep a few Larvae on standby for the actual genetic modification!%n%nThe bee you use in the Alveary should be whatever you intend to modify. It can be any kind if you intend to overwrite all the traits, but you probably should have it either be:%n%n1. Some new species which will have everything else overwritten.%n2. Some existing superbee that you want to switch to a new species.%n%nThe Larvae will eventually be hatched in an Incubator into a modified drone based on whatever genetic traits you have inserted into it.
+betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.name=幼虫ライフを満喫
+betterquesting.quest.Hhjp0qVoTpGwa7tXdFxDIg.desc=BinnieのGeneticsで蜂をいじるには§7《§r幼虫§7／Larvae》§rが必要です。幼虫を作る方法は、大型養蜂箱に組み込んだ§7《§r大型養蜂箱用孵化場§7／Hatchery》§rしかありません。幼虫にはちょっとしたおまけもあります: どの種の雄蜂よりも、ずっと速いペースで生産されるのです。余った幼虫は§7《§r遺伝子プール§7／Gene Pool》§rに入れれば、未加工のDNAを余分に得られます。ただし、実際の遺伝子改変に使う幼虫をいくつか取っておくのを忘れずに！%n%n大型養蜂箱で使う蜂は、改変したい蜂にしてください。すべての特性を上書きするつもりなら種類は問いませんが、次のどちらかにしておくのがよいでしょう:%n%n1. 新しい種で、それ以外の特性はすべて上書きするもの。%n2. 手持ちの超優秀な蜂で、種だけ新しいものに切り替えたいもの。%n%n幼虫はいずれ§7《§r培養槽§7／Incubator》§rで孵化し、組み込んだ遺伝子の特性をもとに改変された雄蜂になります。
 
 # Quest: Fluorescent Dye
 betterquesting.quest.TXoGYz4yQZa_Ei-7Xmmt-A.name=Fluorescent Dye
@@ -11489,12 +11489,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.name=奇怪種
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI4w.desc=§7《§r奇怪種§7／Ghastly》§rはガストをスポーンさせるので、十分気を付けてください。得意とするのはガストの涙です。繁殖力は1倍なので、雄蜂はマスターテンプレートの王女蜂と交配してください。蝙蝠種と天上種を交配してみましょう。
 
 # Quest: Smouldering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=Smouldering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=Smouldering drones will spawn blazes, and make Blaze Rods as their specialty. Breed the drones with your template princesses so you can prevent the harmful effects from destroying your base. Also, their Hellish temperature and Normal humidity requirements are interesting - use an Acclimatiser from Genetics to make the bee tolerant or other methods to adjust the biome. Must be bred in the Nether. Breed them from Ghastly and Hateful.%n%nTo get their Blaze Rod drop, however, you'll need to place them in a biome that matches their default requirements. Sorry.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.name=焦煙種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5A.desc=§7《§r焦煙種§7／Smouldering》§rの雄蜂はブレイズをスポーンさせ、得意とするのはブレイズロッドです。有害な効果で拠点が壊されないよう、雄蜂はテンプレートの王女蜂と交配してください。また、温度がネザー、湿度が普通という条件も興味深いところです。Geneticsの§7《§r順応機§7／Acclimatiser》§rで蜂に耐性を付けるか、ほかの方法でバイオームを調整しましょう。ネザーで交配する必要があります。奇怪種と憎悪種を交配してみましょう。%n%nただし、ブレイズロッドを落とさせるには、本来の条件に合ったバイオームに置く必要があります。ごめんなさい。
 
 # Quest: Refined
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.name=精製種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.desc=Ah, here it is. This bee has been known to power whole civilizations. Placed in a top tier bee housing like an Alveary or Industrial Apiary, with appropriate frames, it can produce oil faster than some wells. In addition, you will get small amounts of Diesel fuel as well! Breed them from Oily and Distilled.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5Q.desc=ああ、ついに来ました。この蜂は文明をまるごと支えてきたことで知られています。大型養蜂箱や§7《§r産業用養蜂箱§7／Industrial Apiary》§rのような最上位の養蜂設備に入れ、適切な巣枠を使えば、ある種の油井よりも速く石油を生産できます。さらに、ディーゼル燃料も少し手に入ります！油質種と蒸留種を交配してみましょう。
 
 # Quest: Distilled
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAI5g.name=蒸留種
@@ -11710,7 +11710,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkg.desc=紅砒種は資源として有�
 
 # Quest: Zinc
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.name=亜鉛種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.desc=Zinc makes great early game item pipes when mixed into brass. Also, these bees have a small chance of producing Gallium combs, which is very useful for players needing to make circuits or SMD devices. These bees will require a Zinc block. Breed them from Tin and Iron.%n%nZinc Combs cannot be centrifuged. You now need to use a Chemical Reactor with some hydrochloric acid.%n%n[note]Breeder's Notes:%n%nYou probably only bred this as a stepping stone into the other metals. Nonetheless, that gallium is no joke! The queen will need to be jubilant for you to get those, so you need to match up its temperature and humidity band exactly. Your HUD will have a note when you are pointed at the apiary about if it's not jubilant. The default band is just NORMAL/NORMAL so any old plain/prairie kind of place will probably do.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIkw.desc=亜鉛を混ぜて作る真鍮は、序盤の優れたアイテムパイプになります。また、この蜂は低確率で§7《§rガリウムの巣板§7／Gallium Comb》§rも生産します。ガリウムは回路やSMD部品を作る必要があるプレイヤーにとって、とても役に立ちます。この蜂には亜鉛ブロックが必要です。錫鉱種と鉄鉱種を交配してみましょう。%n%n§7《§r亜鉛の巣板§7／Zinc Comb》§rは遠心分離できません。代わりに、塩酸を入れた化学反応器を使う必要があります。%n%n[note]養蜂家のメモ:%n%nこの蜂は、ほかの金属へ進むための足がかりとして交配しただけかもしれません。とはいえ、このガリウムは侮れません！ ガリウムを手に入れるには女王蜂が適正な環境にいる必要があるので、温度と湿度の範囲を正確に合わせなければなりません。養蜂箱に照準を合わせたとき、適正な環境でなければHUDにその旨が表示されます。初期の範囲は温度・湿度ともに普通なので、ありふれた平原や草原のような場所なら、たいてい大丈夫でしょう。[/note]
 
 # Quest: Lead
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIlA.name=鉛鉱種
@@ -11853,12 +11853,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.name=魔相種
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuQ.desc=§7《§r魔相種§7／Vis》§rは、パック全体でも最強クラスの蜂へとつながります。蜂の住居から75m以内にオーラ節が必要です。月相が条件を満たしていることも確認してください。天上種と黄泉種を交配してみましょう。%n%n[note]天文学者のメモ:%n%n満ちていく相と欠けていく相は交互の日に訪れます。月の次の相は日の出から始まり、その日一晩中同じ相のままです。前日に準備し、ベッドで眠って翌日を始め、すぐ取り掛かるのがよいでしょう。ところで、Minecraftにも月相があることを今知ったなら、おめでとう!%n%n交配者のメモ:%n%n特定の月相でしか突然変異しないからといって、他の月相では手を付けられないわけではありません。突然変異自体を出すには、はい、正しい月相が必要です。ただし始めるには予備の黄泉種か天上種の王女蜂が要り、それはいつでも準備できます。また、魔相種の特性が雄蜂や王女蜂に現れたら、あとは通常の交配で純系の王女蜂と雄蜂を作るだけです。それもいつでもできます。%n%n月相ばかり気にしがちですが、突然変異を起こすのに夜間である必要はありません。%n%n天上種と黄泉種の組み合わせは厄介です。この蜂用に新しい王女蜂が要るなら、攻撃性がなく天上種の気候に近い純系の王女蜂を使うのがよいでしょう。運が良ければ攻撃性を交配で落とし、灼熱環境なしでも機能する雑種の黄泉種ができたりします。交配した女王蜂が数サイクル優性の黄泉種特性を持つなら、養蜂用防護服が要るでしょう。[/note]
 
 # Quest: Rejuvenating
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=Rejuvenating
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=Rejuvenating bees must be bred within 25m of a node. They will slowly charge the nearest node. Breed them from Vis and Attuned.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.name=回春種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIug.desc=§7《§r回春種§7／Rejuvenating》§rは、オーラ節から25m以内で交配する必要があります。一番近くのオーラ節をゆっくりと充填します。魔相種と同調種を交配してみましょう。
 
 # Quest: Empowering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=Empowering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=The Empowering bee will randomly add aspects to nearby nodes, allowing enormous power to build up. The best chance to breed them is during a full moon. Breed them from Rejuvenating and Vis.%n%n[note]The maximum node size was capped for a few versions, but that cap is now removed! Maybe go on the GTNH discord and praise Runakai for that. :)[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.name=奮起種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIuw.desc=§7《§r奮起種§7／Empowering》§rは、近くのオーラ節にランダムに相を追加し、莫大な力を蓄えさせます。交配に最も成功しやすいのは満月のときです。回春種と魔相種を交配してみましょう。%n%n[note]オーラ節の最大サイズは、いくつかのバージョンの間は上限が設けられていましたが、今ではその上限が撤廃されました！ GTNHのDiscordでRunakaiを称えてみてはいかがでしょう。:)[/note]
 
 # Quest: Edenic
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIvA.name=楽園種
@@ -11909,12 +11909,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.name=獄魂種 - ウィザー
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIxw.desc=The Wither bee will let you generate Wither skulls and small amounts of Nether star dust. It requires a block of Nether Star, and must be bred in the End. Breed them from Withering and Draconic.
 
 # Quest: Withering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=Withering
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=Inflicts Withering all those who come near. Must be bred in the Nether. Chances are going to be low, so now would be the time to look for frames that increase mutation rates. Breed them from Demonic and Spiteful.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.name=衰弱種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyA.desc=近づく者すべてを衰弱させます。ネザーで交配する必要があります。成功率は低いので、そろそろ突然変異率を上げる巣枠を探すときかもしれません。悪魔種と悪意種を交配してみましょう。
 
 # Quest: Spiteful
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=Spiteful
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.desc=The sheer disdain this bee shows you is awe inspiring. Must be bred in the Nether. Don't walk around it without proper protection, it seems to laugh when you think about that. Breed them from Hateful and Infernal.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.name=悪意種
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyQ.desc=この蜂があなたに向けるむき出しの軽蔑には、畏怖の念すら覚えます。ネザーで交配する必要があります。適切な防護なしにそばを歩き回らないでください。あなたがそんなことを考えただけで、この蜂は笑っているようです。憎悪種と黄泉種を交配してみましょう。
 
 # Quest: Hateful
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIyg.name=憎悪種
@@ -11946,15 +11946,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAM4g.desc=Critical for your Ichor product
 
 # Quest: Space Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.name=宇宙の種
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.desc=宇宙種は勤勉種と英雄種を交配することで入手できますが、氷点下の環境である必要があります。%n%nこれはあなたにとっては小さな一歩ですが、蜂にとっては大きな飛躍です。%n%n[note]そして、これは宇宙関連の種の始まりでもあります。NEIを確認して、必要な種を見つけ出してください。[/note]%n%n※また、衛星の種などは語源となったものから名前を取っていることが多いです。%n例: フォボス → 敗神 (§o敗§r走を表すギリシャ神話の§o神§r、ポボスから)
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMpg.desc=宇宙種は勤勉種と英雄種を交配すると手に入りますが、温度は極寒である必要があります。%n%nこれはあなたにとっては小さな一歩ですが、蜂にとっては大きな飛躍です。%n%n[note]これは宇宙関連の多くの蜂の出発点です。NEIを確認して、何を目指せるか見てみてください。[/note]%n%n※また、衛星の種などは語源となったものから名前を取っていることが多いです。%n例: フォボス → 敗神 (§o敗§r走を表すギリシャ神話の§o神§r、ポボスから)
 
 # Quest: Energium
 betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.name=エネルジウム種
 betterquesting.quest.B0XRo_S1RveAsKZSXms9vg.desc=ルビーの粉とレッドストーンの粉を混ぜてエネルジウムの粉を作るのに飽きましたか？§7《§rエネルジウム種§7／Energium》§rなら、それを直接手に入れられます。便利でしょう？交配するには、ネザーのBoneyardの中で、巣の下にIC2過熱冷却材を置く必要があります。%n%n親種とは違い、この蜂は拠点を焼きません。ただし、養蜂用防護服を着ていないと、あなたに火をつけます！
 
 # Quest: Attuned
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=Attuned
-betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=You're now getting into Magic Bees, and one of its mundane bee species is the Attuned species. These are scooped out of Deep Hives that you can find in the Overworld. These hives are a pain to find, so you should consider just buying hives with coins until you get a princess and a drone. However, if you are a real masochist or completionist try-hard, then here's some information about where they spawn:%n%n* From Y=1 to Y=25%n* In stone, surrounded on 5 sides. Not just vanilla stone.%n* In biomes tagged with one or more of:%n   * MOUNTAINS: Actual mountains may not count. It's the biome type that counts.%n      * Example: Canyon.%n   * HILLS: Again, actual hills don't count.%n      * Example: Snowy Coniferous Forest.%n   * MAGICAL: Unlike the others, they do have some ethereal aspect.%n      * Examples: Magical Forest is obvious, but also Cherry Blossom Grove counts.%n* Surrounded by a small redstone vein. This often fills any open space around them.%n%nThey also like to just kind of show up whatever-what-the-heck in other biomes. Our beekeeping intern found a Deep Hive in a Lush Desert:%n%nLush Desert [HOT, DRY, SAVANNA, LUSH, SANDY]%n%nYou can dump the biome data in NEI by clicking on the NEI options button (the wrench), then the Tools button, then the Data Dumps button, and finally the Dump button in the biomes category. This creates a "dumps" directory in the root folder of the modpack with a biome.csv inside of it. Any listed biome that has the tags of HILLS, MOUNTAINS, and/or MAGICAL can generate Deep Hives. You can feed these biomes into a Nature's Compass and see if there are any nearby.%n%nProspector's Scanners will pick up the little ore pockets for these (traces, small samples). If you had one of those end-game ones with a display, it would come up as a few red pixels. Larger ones are probably just regular ore veins. The ore finding wand doesn't do a good job from the surface. Chasing lava veins and tunnels helps. Ore veins filled with redstone will saturate either tool.%n%nOf course, just buying hives is the low-effort way.%n%n[note]Beekeeper's Notes:%n%nIf you get real bad luck and wind up with an ignoble princess, then just get a bunch of drones out of it and convert some other pristine princess afterwards. However, using base princesses will compel the bees to turn into the Common species. There are two choices:%n%n1. Use an Alveary with an Alveary Stabilizer to block mutations.%n2. Create a princess that doesn't line up with the Attuned species' breeding possibilities before starting.[/note]
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.name=同調種
+betterquesting.quest.EM4Z9io4QGSBNdSnymJNmg.desc=いよいよMagic Beesの蜂に入ります。その野生の蜂の一つが§7《§r同調種§7／Attuned》§rです。この蜂は、オーバーワールドで見つかる§7《§r深層の蜂巣§7／Deep Hive》§rから採取します。この蜂巣は探すのがとても大変なので、王女蜂と雄蜂が手に入るまでは、コインで蜂巣を買ってしまうことも考えてみてください。それでも探したいという筋金入りのマゾヒストや、コンプリートにこだわる頑張り屋さんのために、出現場所の情報を載せておきます:%n%n* Y=1からY=25まで%n* 石の中で、5面を囲まれていること。バニラの石に限りません。%n* 次のタグを1つ以上持つバイオーム:%n   * MOUNTAINS: 実際の山は含まれないことがあります。重要なのはバイオームの種類です。%n      * 例: Canyon。%n   * HILLS: こちらも、実際の丘は数に入りません。%n      * 例: Snowy Coniferous Forest。%n   * MAGICAL: ほかと違い、こちらは実際に幻想的な雰囲気があります。%n      * 例: Magical Forestは言うまでもなく、Cherry Blossom Groveも該当します。%n* 周りを小さなレッドストーンの鉱脈に囲まれていること。この鉱脈が周囲の空間を埋めていることがよくあります。%n%nほかのバイオームにも、なぜかひょっこり現れることがあります。うちの養蜂インターンは、Lush Desertで深層の蜂巣を見つけました:%n%nLush Desert [HOT, DRY, SAVANNA, LUSH, SANDY]%n%nバイオームデータはNEIから出力できます。"NEI設定"ボタン(レンチ)からツール、データの出力と進み、バイオームカテゴリの出力ボタンを押します。Modpackのルートフォルダに"dumps"ディレクトリが作られ、中にbiome.csvがあります。HILLS、MOUNTAINS、MAGICALのいずれかのタグを持つバイオームなら、どれでも深層の蜂巣が生成されます。それらのバイオームを大自然のコンパスに入れて、近くにあるか確認できます。%n%n地質解析スキャナーは、この蜂巣の周りにある小さな鉱石だまり(痕跡や小さなサンプル)を検出します。ディスプレイ付きのエンドゲーム向けのものなら、赤いピクセルが数個表示されるでしょう。それより大きいものは、おそらくただの普通の鉱脈です。ダウジングロッドは、地表からではあまり役に立ちません。溶岩の筋や洞窟をたどると見つけやすくなります。レッドストーンで埋まった鉱脈があると、どちらの道具も反応で埋め尽くされます。%n%nもちろん、蜂巣を買ってしまうのが一番楽な方法です。%n%n[note]養蜂家のメモ:%n%n運悪く遺伝子汚染個体の王女蜂を引いてしまったら、そこから雄蜂をたくさん取り、あとで別の純系個体の王女蜂を変換してください。ただし、基本種の王女蜂を使うと、蜂は平凡種に変わろうとします。選択肢は2つです:%n%n1. 大型養蜂箱用安定化装置を付けた大型養蜂箱を使い、突然変異を防ぐ。%n2. 始める前に、同調種との交配で突然変異が起きない種の王女蜂を用意しておく。[/note]
 
 # Quest: Uranus
 betterquesting.quest.L38n8nAGSHGtZuBgrrf1mg.name=天王星
@@ -11981,8 +11981,8 @@ betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.name=インフィニティ
 betterquesting.quest.S8uP6eAqQ0Wc8ouKTvq2Hg.desc=This bee lets you produce molten Infinity in the DTPF!%n%n[note]Faster than an Infiniti drives on the road![/note]
 
 # Quest: Infernal
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=Infernal
-betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=Infernal bees are mundane: you get them from hives, and they have no ancestors.%n%nInfernal hives are in The Nether, surrounded by nether quartz. Avoid large nether quartz blobs in ore chunks. Instead, look for little pockets of nether quartz. Any ghast-infested, open area will show a few dabs of them. Alternately, if you're tunneling around, you'll inevitably bump into some of these small pockets.%n%nZombie pigmen will get mad if they spot you nibbling on their quartz, so consider just breaking away the netherrack around the quartz to see that it's a solid cluster that could surround a hive. If so, you are just one or two mining hammer swings away from a likely infernal hive.%n%nThere's another way to get these hives: §obuy them with coins! Ka-ching!%n§o§r%nTheir molten combs are nice for a mundane bee. They centrifuge down to refractory wax, which can be used for fireproof wood and refractory capsules.%n%n[warn]Infernal bees have an aggressive trait, so they'll damage entities--namely, you--when you are within their territory. You want an apiarist's suit before you start working with them. Alternately, if you set them up in an isolated spot, you can just run real fast. This isn't sustainable for all types of aggressive bees, by the way.[/warn]%n%n[note]Breeder's Notes: You can run these bees in the Overworld if you can find a hot/arid climate. When in doubt, place an apiary and look at what it claims the climate is in the upper right of its GUI. Even if the bee isn't jubilant, but you can get drones out of them for breeding. Then you don't have to run back and forth to The Nether to run a cycle with a fussy queen while cross-breeding.%n%nUse nether wart to keep them happy, and don't forget some soul sand!%n%nThey don't cross breed with other mundane bees into stuff like Common and Cultivated bees, so you can convert another mundane princess to an Infernal princess if you have the drones. Just take some care with this. For example, if you try this with an Arctic princess, you could wind up with an Infernal princess that needs a scorching/arid climate, but also needs snow to pollinate.[/note]
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.name=黄泉種
+betterquesting.quest.SlWASRc9TkKi7H0KiDPAlQ.desc=§7《§r黄泉種§7／Infernal》§rは野生の蜂です。蜂巣から手に入り、祖先となる種はいません。%n%n§7《§r黄泉の蜂巣§7／Infernal Hive》§rはネザーにあり、ネザークォーツに囲まれています。鉱脈チャンクにある大きなネザークォーツの塊は避けてください。代わりに、ネザークォーツの小さな鉱石だまりを探しましょう。ガストがうようよいる開けた場所なら、どこでもぽつぽつと見えるはずです。あるいは、トンネルを掘り進んでいれば、いずれこうした小さな鉱石だまりにぶつかります。%n%nゾンビピッグマンは、自分たちのクォーツをかじっているところを見つけると怒ります。クォーツの周りのネザーラックだけを崩して、蜂巣を囲めるほど詰まった塊かどうかを確かめるとよいでしょう。そうなら、ハンマーを1、2回振るだけで、おそらく黄泉の蜂巣にたどり着けます。%n%nこの蜂巣を手に入れる方法はもう一つあります: §oコインで買えばいいのです！チャリーン！%n§o§r%n黄泉種の溶けた巣板は、野生の蜂としては優秀です。遠心分離すると耐熱性の蜜蝋になり、耐火性の木材や耐熱性カプセルに使えます。%n%n[warn]黄泉種は「攻撃的」の特性を持つので、活動範囲内にいるエンティティ、つまりあなたにダメージを与えます。扱い始める前に養蜂用防護服を用意しましょう。あるいは、離れた場所に設置するなら、全力で走って逃げるという手もあります。ちなみに、この手はどの攻撃的な蜂にも通用するわけではありません。[/warn]%n%n[note]養蜂家のメモ: 熱暑で乾燥地の気候を見つけられれば、この蜂はオーバーワールドでも飼えます。迷ったら養蜂箱を置き、GUIの右上に表示される気候を見てください。蜂が適正な環境になくても、交配用の雄蜂は取れます。そうすれば、交配中に気難しい女王蜂のために、ネザーを行ったり来たりしなくて済みます。%n%nネザーウォートで機嫌よくさせて、ソウルサンドも忘れずに！%n%n黄泉種はほかの野生の蜂と交配しても、平凡種や洗練種などにはなりません。なので、雄蜂があれば、ほかの野生の蜂の王女蜂を黄泉種の王女蜂に変換できます。ただし、少し注意が必要です。たとえば寒冷地の蜂の王女蜂でこれを試すと、灼熱で乾燥地の気候が必要なのに、受粉には雪も必要な黄泉種の王女蜂ができてしまうかもしれません。[/note]
 
 # Quest: Trinium
 betterquesting.quest.V3flGsmJS0KdoLi63cw0lw.name=トリニウム
@@ -12021,8 +12021,8 @@ betterquesting.quest.csd4ls5qRbSctFw65k9juw.name=バーナードF
 betterquesting.quest.csd4ls5qRbSctFw65k9juw.desc=Barnarda F - Press F
 
 # Quest: Gold
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=Gold
-betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=There are a plethora of ways to acquire gold, but here's one more for the dedicated apiarist. This breeding chain will eventually allow you to reach Sunnarium. You'll need a Block of Gold and a biome with a hot temperature. Breed them from Copper and Lead.
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.name=金鉱種
+betterquesting.quest.jvKBzB6tRpCQGlnboQxSAA.desc=金を手に入れる方法はいくらでもありますが、養蜂に打ち込む人のためにもう一つ紹介しましょう。この交配の系統を進めると、いずれサナリウムにたどり着きます。金鉱種は銅鉱種と鉛鉱種を交配することで入手できますが、巣の下に金ブロックを設置し、温度が熱暑のバイオームで交配する必要があります。
 
 # Quest: Pluto
 betterquesting.quest.m6IZ4sQnQrekZK6pkb5dOg.name=冥王星
@@ -12087,7 +12087,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=Once you've explored a bit, you
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=Welcome to the End!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=Welcome to the End! And more importantly, Hardcore Ender Expansion.%n%nIf you've already fought the Ender Dragon, you'll have noticed that the fight itself was challenging, far more than usual. Though much of the island may be destroyed, have no worry, there are plenty of End blobs out there for you to gather ore or endstone from.%n%nFirst, you will want to gather some End Powder, a key catalyst for most of HEE. Any means of flight is also highly recommended.%n%nHint: Press the P key (unless you rebound it) for a key list of information about HEE related stuff. Once you've looked through it you'll realize you need knowledge in order to unlock pages. Looking at blocks or items or certain things will also grant you knowledge. Consuming Knowledge Notes will also grant you knowledge points. Here are some for you to get started on. Good luck!%n%nYou can also search for the Adventurer's Diary for some lore if you want.%n%n[note]PS: Hold shift and whack the egg with a vanilla sword to get it to drop.[/note]%n%n[warn]The End has invisible rain, cover up your miners, and then complain on Discord.[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=Welcome to the End! And more importantly, Hardcore Ender Expansion.%n%nIf you've already fought the Ender Dragon, you'll have noticed that the fight itself was challenging, far more than usual. Though much of the island may be destroyed, have no worry, there are plenty of End blobs out there for you to gather ore or endstone from.%n%nFirst, you will want to gather some End Powder, a key catalyst for most of HEE. Any means of flight is also highly recommended.%n%nHint: Press the P key (unless you rebound it) for a key list of information about HEE related stuff. Once you've looked through it you'll realize you need knowledge in order to unlock pages. Looking at blocks or items or certain things will also grant you knowledge. Consuming Knowledge Notes will also grant you knowledge points. Here are some for you to get started on. Good luck!%n%nYou can also search for the Adventurer's Diary for some lore if you want.%n%n[note]PS: Hold shift and whack the egg with a vanilla sword to get it to drop.[/note]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=Dragon Essence Altar
@@ -12343,8 +12343,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=The Choice: Perditio
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=In exchange for 6 clusters, I will give you this node. May it serve you well. Oh, don't place it too close to another node, or it might start to drain vis...
 
 # Quest: This is the End...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=This is the End...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=...of your apprenticeship. You have mastered all 6 primal aspects, you mastered the weak and strong infusion of essentia and vis, and you've already made your adept wand. But be warned, young one. The further you progress, the more darkness, and evil will tempt you to follow the forbidden ways of magic. I have seen things... weather changing, random teleportation, or even a Wither tearing its way into our universe right next to someone. Be careful, my friend...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.name=これでおしまい...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=...あなたの見習い期間のことです。%n%nあなたは6種の根源相すべてについて熟達し、エッセンシアとVisの注入について熟達し、ひとつの到達点といえる杖を作った。だが、若き者よ、気をつけなさい。この先では、より暗く、邪悪な意志が、禁じられた魔法の道へとあなたを誘惑してくるだろう。天気の変化、ランダムなテレポート、そして誰かのすぐそばで、我々の世界へと侵入してきているウィザー...様々な末路を見てきた。気をつけなさい、我が友よ...
 
 # Quest: Turning Liquids Into Essentia
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.name=液体をエッセンシアに
@@ -12375,12 +12375,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.name=Infinite Water!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABAw.desc=The struggle is over. You've finally discovered a way to get infinite amounts of water.
 
 # Quest: Improved Armor: Samurai Style
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=Improved Armor: Samurai Style
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.desc=Time to get some decent armor. With this, those infernal monsters won't be as much of a pain as they are now.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.name=改良型防具: サムライスタイル
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABIg.desc=まともな防具を入手するときです。これがあれば、インファーナルモンスターの攻撃も今までほど痛くはなくなるでしょう。
 
 # Quest: A New Way to "Farm" Resources
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.name=A New Way to "Farm" Resources
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=While regular plants are mostly used to make food, these magical plants (courtesy of Thaumic Bases) will grow you some good ol' resources!%n%nSpecifically, you have the ability to create Redlon (for Redstone), Metalleat (for Iron). Lucrite (for Gold), and Lazullia (for Lapis Lazuli).%n%nThere's also the fabled "Rainbow Cacti", which should help those who like to build with various colors...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.name=資源を「栽培」する新しい方法
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABLg.desc=普通の植物はほとんどが食料を作るのに使われますが、これらの魔法の植物(Thaumic Basesの提供です)からは、昔ながらの資源が育ちます！%n%n具体的には、§7《§rレッドロン§7／Redlon》§r(レッドストーン用)、§7《§rメタリート§7／Metalleat》§r(鉄用)、§7《§rルクリット§7／Lucrite》§r(金用)、§7《§rラズリア§7／Lazullia》§r(ラピスラズリ用)を作れるようになります。%n%n伝説の「§7《§rニジイロサボテン§7／Rainbow Cacti》§r」もあり、いろいろな色で建築するのが好きな人の役に立つはずです...
 
 # Quest: Lead, Galena, Silver and Cryolite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACYg.name=鉛、方鉛鉱、銀、そして氷晶石
@@ -12395,12 +12395,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=鉄留めのグレートウッ�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=金留めのグレートウッドの杖を作るには30Vis必要ですが、あなたの古い杖の上限は25です。ですから、まずは50Visを保持可能な鉄または銅留めのグレートウッドの杖を作製し、次のクエストで金留めのグレートウッドの杖を作りましょう。%n%n§3NEIの'U'コマンドで石突・杖身・ボス素材を確認し、GT:NH仕様の正確な杖のレシピを見つけましょう。
 
 # Quest: Gold-Banded Greatwood Scepter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=Gold-Banded Greatwood Scepter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=A scepter is crafted from a wand core, a primal charm, three wand caps, a twilight forest monster mob drop, and some screws. Any sort of core or cap may be used, but the caps must match each other. A scepter cannot hold a focus, but holds 150 percent as much vis as a wand with the same core, and gives an additional 10 percent discount for costs, beyond any discounts from its caps or the user's worn equipment.%n%nThis is ideal for all your crafting needs and to progress further!%n%n[note]There are multiple ways to get enough vis capacity to craft the scepter. If you are not yet able to make it, maybe first work on Fusion and make yourself some boots with better discounts.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.name=金留めのグレートウッドの錫杖
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbQ.desc=錫杖は杖身、根源の魔除け、石突3個、黄昏の森のモブドロップ、スクリューでクラフトできます。どんな杖身や石突を使ってもいいですが、石突の種類は統一しなければいけません。錫杖には杖星を取り付けることができませんが、同じ杖身の普通の杖と比べて150%%のVis容量を誇ります。また、石突や装備によるVis消費軽減率に追加で10%%の軽減が乗ります。%n%nこの杖はクラフトやこの先の攻略進行に理想的といえます！%n%n[note]錫杖をクラフトするのに必要なVis容量を確保する方法はいくつかあります。まだ作れないようであれば、まずは注入の儀式をセットアップして、より軽減率の高いブーツを作るといいかもしれません。[/note]
 
 # Quest: Primal Charm
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=Primal Charm
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=With your new 50 vis wand you are able to make a Scepter which holds up to 75 vis.%nFirst you need some primal charms which cost 50 vis to craft.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=根源の魔除け
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=50 Vis貯蔵可能な新しい杖で、75 Vis貯蔵可能な§7《§r錫杖§7／Scepter》§rを作れます。%nまずは、クラフトに50 Vis要求される§7《§r根源の魔除け§7／Primal Charm》§rが必要になります。
 
 # Quest: Magic Feather
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAELg.name=魔法の羽根
@@ -12431,8 +12431,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.name=シルキージュエル
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUA.desc=§7《§rシルキージュエル§7／Silky Jewel》§r は Tinkers' Construct の改造用アイテムです。%n同Modのツールに付与することで §7《§rシルキー§7／Silky》§r の改造を施せます。%nこれはシルクタッチのエンチャントのように動作し、通常回収できないブロックを回収できるようになります。%n%nGT鉱石をブロックのまま回収できるようになります。%n%n草ブロックや §7《§r呪われた土壌§7／Cursed Earth》§r を回収するのにも便利です。%n%n§9詳細な情報や作成方法については、 §7《§9ソーモノミコン§7／Thaumonomicon》§9 の §7《§9新地平術§7／New Horizons》§9 タブを参照してください。%n%n§7《§9エンチャントテーブル§7／Enchantment Table》§9 の研究が前提です。
 
 # Quest: Blub Blub Blub.....
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=Blub Blub Blub.....
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=The brewing stand is really important for brewing the various potions like night vision, healing, haste and jump. Toxic potions or splash potions can be created too. You'll also need it to make a brewery.%n%nWith your basic wand you can finally create one. The recipes can be found on the GTNH page in the Thaumonomicon.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.name=ぶくぶくぶく.....
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEUg.desc=醸造台は、暗視、治癒、採掘速度上昇、跳躍などのさまざまなポーションを醸造するのにとても重要です。毒のポーションやスプラッシュポーションも作れます。§7《§r醸造機§7／Brewery》§rを作るのにも必要です。%n%n初歩的な杖があれば、ようやく醸造台を作れます。レシピは§7《§rソーモノミコン§7／Thaumonomicon》§rの§7《§r新地平術§7／New Horizons》§rタブにあります。
 
 # Quest: Ironwood
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEhg.name=魔法の金属 - 樹鉄
@@ -12487,8 +12487,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.name=棒が足りない？
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHLg.desc=§7《§r黄昏の森§7／Twilight Forest》§r に数分以上滞在すればすぐに、 §7《§r林冠木§7／Canopy Tree》§r の群生地を発見できるはずです。そこら中にありますからね。%n%nこれらの巨大な気は、 §7《§rコークス炉§7／Coke Oven》§r で木炭を大量生産するための原木の供給源として優秀です。%nまた、成長時に §7《§r根§7／Roots》§r を生み出し、ここから大量の棒を採取することもできます。%n%n[warn]林冠木は成長時、周辺のブロックを'押し退けて'生成されることがあります。これはつまり、あなたの拠点の外壁やチェストが"食べられる"可能性を秘めているという意味です。植付場所は十分に吟味するよう、注意してください。%n%nあるいは、この性質を悪用して、本来行けるはずの無いどこかの"天井裏"へ不法侵入するという手もあります。[/warn]%n%n[note]まだご存知でない場合、 §7《§r雨林のオーク§7／Rainforest Oak》§r や §7《§r盆栽§7／Bonsai》§r もまた、最適な原木の供給源になり得ます。[/note]
 
 # Quest: 3 Plus 4, Carry the 2...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.name=3 Plus 4, Carry the 2...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=When doing infusions, it's always good to know how close you are in stability. The Arcane Abacus will tell you at a quick glance how stable your infusion altar is, and any asymmetries present. %n%nFor now, you can have one in exchange for a few types of common infusion stabilization blocks- but if you need to replace it, it will cost you some circuits!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.name=3たす4、2を繰り上げて...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHeA.desc=注入の儀式を行う際は、安定状態まであとどれくらいか把握しておくのが重要です。§7《§r神秘の算盤§7／Arcane Abacus》§rは、祭壇の安定度、非対称な装飾の存在を一目でわかるように教えてくれます。%n%n今回は一般的な注入安定化ブロック何種類かと引き換えに1つ入手できますが、自力で作製する場合は、回路をいくつか消費することになります！
 
 # Quest: What Are You, a Seamstress?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHyw.name=あんた、仕立て屋かい？
@@ -12499,8 +12499,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.name=K-Martスペシャル
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzA.desc=Visは1ポイントだって重要です。魔法のローブに身を包み、Visを節約しましょう。後々、さらに良いローブを作れるようになります。ただし、防御力はそこまでではないため、狩りに出かける前には着替えを忘れないでください。
 
 # Quest: Boots Are Made For Walking
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.name=Boots Are Made For Walking
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=And swimming. These boots of the traveller will make you a blur as you go around the world. You'll need to research infusion before you can make these.%n%n§3There are also Electric versions with greater discounts in the Getting Around... tab.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.name=ブーツは歩くためにある
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzQ.desc=泳ぎにも使いますが...%n%nこの§7《§r旅人の靴§7／Boots of the Traveller》§rを履けば、世界中を駆け巡るあなたの姿は、残像を残し素早く過ぎ去っていくことでしょう。作製には注入の研究を完了する必要があります。%n%n§7《§3旅に出かけよう...§7／Getting Around...》§3タブでは、電動で、より優れたVis軽減率を誇る靴を紹介しています。
 
 # Quest: I Can See Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHzg.name=何でも見える
@@ -12535,20 +12535,20 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.name=Gimme gimme gimme
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYw.desc=The Avarice Pearl is the next object Automagy requires you to interact with in order to unlock the next section. Make an Avarice Pearl, throw some stuff on the ground, and throw Avarice Pearls at them by right-clicking quickly over and over to get a Shattered (ha ha) Pearl to unlock a few more research items.
 
 # Quest: It's Called the Thaumatorium, OK?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=It's Called the Thaumatorium, OK?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=This device will allow automating the crucible. Check the research to the far right of the crucible for details.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.name=ソーマトリウムって言うんです、いいですね？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALRg.desc=この装置を使うと、るつぼを自動化できます。詳しくは、るつぼの研究のずっと右にある研究を確認してください。
 
 # Quest: Growing Auram
-betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=Growing Auram
-betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=One Essentia you might have a hard time gathering is Auram. Maybe you've gotten some from Ethereal Essence, which is dropped by the flying balls of light that rarely show up in the Nether, or some from Nodes. But that is hardly a good supply. The Aurelia plant can resolve this.%n%nWhen a full moon is visible overhead, Aurelia flowers will open up their petals presumably to feed off of the light. Significant for you is that they will occasionally shed these petals, which can be collected off the ground as a dense source of Auram Essentia.%n%nYou should make sure the ground near the flower is level and clear, so you'll be able to collect the petals later. The flower itself is simply planted on grass, not farmland, so no need to have a water source nearby either.%n%n[note]Gaia Wart is also a growable source of Auram Essentia. It has a quest in the Green Revolution quest tab.[/note]
+betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.name=Auramを育てる
+betterquesting.quest.BiGj2-sBQ62nf0YtAKpGMw.desc=集めるのに苦労しそうなエッセンシアの一つがAuramです。ネザーにまれに現れる、宙を漂う光の玉が落とす§7《§r天上のエッセンス§7／Ethereal Essence》§rや、§7《§rオーラ節§7／Node》§rから少し手に入れたことがあるかもしれません。しかし、それでは十分な供給源とは言えません。§7《§rアウレリア§7／Aurelia》§rという植物なら、この問題を解決できます。%n%n頭上に満月が見えていると、アウレリアの花は花びらを開きます。おそらく月の光を養分にするためでしょう。あなたにとって重要なのは、この花びらがときどき散ることです。散った花びらは地面から拾うことができ、Auramのエッセンシアを豊富に含んでいます。%n%n花の周りの地面は平らにして、何も置かないようにしておきましょう。そうすれば、あとで花びらを拾えます。花そのものは耕地ではなく草ブロックに植えるだけなので、近くに水源を用意する必要もありません。%n%n[note]§7《§rガイアウォート§7／Gaia Wart》§rも、育てて手に入るAuramのエッセンシアの供給源です。こちらは「緑の革命」のクエストタブにクエストがあります。[/note]
 
 # Quest: Thauminite Helmet
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.name=魔導鋼のヘルメット
 betterquesting.quest.CAqER5QVQg2Hq9lLZ9zDzg.desc=魔導金属を魔導鋼に仕上げれば、このしゃれた§7《§r魔導鋼のヘルメット§7／Thauminite Helmet》§rが作れます！装備中は、Visの消費が5%%軽減される便利な効果もあります。%n%nこの新しい素材は、杖にも使えるかもしれませんね？
 
 # Quest: The Burden of Knowledge
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=The Burden of Knowledge
-betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=Have you made too many mistakes and researched yourself into a corner by getting too much warp with no way to get rid of it? Do you wish you could just start everything over? The [warn]Potion of Blissful Oblivion[/warn] is the solution you are looking for.%n%nAt the cost of your knowledge of [warn]all research, all discovered aspects, all knowledge points in the Research Table, and everything scanned with a Thaumometer[/warn], all of your warp will be removed. It won't do anything about warp from armor, so you might still get minor warp events if you're wearing any warpy armor. Be absolutely certain you know what you are doing before you drink this.%n%nKeep in mind that there are better alternatives for dealing with warp (which you can see in the Adept Thaumaturgy tab). This is just the cheapest one.%n%n[note]It's also a rather decent source of Strontio.[/note]
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.name=知識の重荷
+betterquesting.quest.EL2z-VAzS9eVmQFpNnwimg.desc=失敗を重ねすぎて、取り除く手段のない歪みを溜め込み、研究で行き詰まってしまいましたか？すべてを最初からやり直せたらと思いませんか？[warn]至高の忘却のポーション[/warn]は、まさにあなたが探している解決策です。%n%n[warn]すべての研究、発見したすべての相、研究テーブルにあるすべての研究ポイント、ソーモメーターでスキャンしたすべてのもの[/warn]の知識と引き換えに、歪みがすべて取り除かれます。防具による歪みには効かないので、歪みの付いた防具を着ていると、小さな歪みのイベントはまだ起こるかもしれません。飲む前に、自分が何をしているのかを完全に理解しておいてください。%n%n歪みに対処するには、もっと良い方法もあることを覚えておいてください(§7《§r発展的な魔導学§7／Adept Thaumaturgy》§rタブで確認できます)。これは一番安上がりな方法にすぎません。%n%n[note]Strontioのなかなか良い入手源にもなります。[/note]
 
 # Quest: Comparing at a Distance
 betterquesting.quest.HF-prjNuRP-RUOYzn170cQ.name=Comparing at a Distance
@@ -12559,12 +12559,12 @@ betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.name=汚染の警告
 betterquesting.quest.JyVKlIbSSiaXjYfQ2FFLhQ.desc=エッセンシアという形でVisを使い始めたので、§7《§r汚染§7／Taint》§rについて警告しておきます。%n%n正しく保管しないと、エッセンシアの状態のVisは不安定です。長く放置したり、るつぼから捨てたりすると、エッセンシアは分解します。ただしVisには戻りません。代わりに§7《§rフラックス§7／Flux》§rになります。%n%nフラックスは液体や気体として現れますが、それ自体はただの厄介者です。これに晒された魔導士は§7《§rフラックス症§7／Flux Flue》§rになることがあり、Visを通しにくくなりますが、一時的なものです。%n%nフラックスが濃くなると固まって§7《§r魔導スライム§7／Thaumic Slime》§rになります。互いに合体して大きくなろうとする奇妙な生き物です。危険ではありますが、たいていの相手と同じくクロスボウの矢には弱いです。%n%nしかし、フラックスを長く放置しすぎると土地を腐敗させ、触手となって固まります。これが汚染と呼ばれる災厄の現れです。§7《§r繊維状の汚染§7／Fibrous Tendril》§r(およびそれを凝り固めたブロック)は、歪めた魔法を糧にして§7《§r汚染された土地§7／Tainted Lands》§rを広げます。オーラ節は特に弱く、この歪んだ魔法に晒されると自身も汚染されます。%n%n触手を壊せば拡散は止まりますが、§oすべて§rを壊さない限り一時しのぎです。より効果的なのは汚染された土地そのものを壊すことです。このバイオームの外では、触手はすぐに枯れて死にます。%n%nるつぼの扱いが§o極端に§r雑だと、実際に汚染された土地を作り出せてしまいます。だから、無駄にするエッセンシアはできるだけ少なくし、無駄にしたものは片付けた方が賢明です。
 
 # Quest: Growing Glowstone the Magical Way
-betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=Growing Glowstone the Magical Way
-betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=There are many plants that can provide you with Glowstone Dust. But the best one might just be Glieonia. This magical plant, once matured, can be harvested for two Glowstone Dust directly.
+betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.name=魔法の力でグロウストーンを育てる
+betterquesting.quest.LUwrS4RnQGilkbdPQ_DrBg.desc=グロウストーンダストが手に入る植物はたくさんありますが、一番良いのは§7《§rグリーオニア§7／Glieonia》§rかもしれません。この魔法の植物は、完全に成長したら収穫するとグロウストーンダストが直接2個手に入ります。
 
 # Quest: Timewood Tree
-betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.name=Timewood Tree
-betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=The Timewood Clock is a special block that can be obtained in The Twilight Forest. It can be used to accelerate vanilla crops in a 16 block radius, making farms significantly faster and more efficient.%n%nTo get one, you must explore inside the massive Twilight Forest trees and search the loot chests hidden within them. There is a small chance to find a Tree of Time sapling. The clock generates hidden inside the tree after it grows.%n[warn]%nAfter growing the tree, you will need a Silk Touch tool to obtain the Timewood Clock itself.[/warn]%n[note]%nIf you break it without Silk Touch, it will instead drop several vanilla gold clocks.[/note]
+betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.name=時の木
+betterquesting.quest.LjblTeS1RdGLz6IeIq5oWw.desc=§7《§r時の木の時辰儀§7／Timewood Clock》§rは、§7《§r黄昏の森§7／Twilight Forest》§rで手に入る特別なブロックです。半径16ブロック以内のバニラの作物の成長を速められるので、農場をずっと速く、効率的にできます。%n%n手に入れるには、黄昏の森の巨大な木の中を探索し、そこに隠されたチェストを漁る必要があります。わずかな確率で§7《§r時の木の苗木§7／Tree of Time Sapling》§rが見つかります。時辰儀は、苗木が育ったあとの木の内部に隠れて生成されます。%n[warn]%n木を育てたあと、時の木の時辰儀そのものを手に入れるには、シルクタッチの道具が必要です。[/warn]%n[note]%nシルクタッチなしで壊すと、代わりにバニラの金の時計がいくつかドロップします。[/note]
 
 # Quest: Shadow Metal
 betterquesting.quest.NO4JlNzcR_-1gaQi-kb3JA.name=Shadow Metal
@@ -12583,12 +12583,12 @@ betterquesting.quest.TvVeFhtYQCSmlekVCdADaQ.name=へんぺくりんな行商人
 betterquesting.quest.TvVeFhtYQCSmlekVCdADaQ.desc=旅の途中で、魔力に満ちた森の噂を聞いた。その森には、結晶片を含む魔法の品物を取引する、少し風変わりな小さな商人がいるのだという。世界中をめぐって宝石や金を集めているが、価値ある物を何一つ持たぬ旅人には冷たいらしい。%n%nその商人を見つけ出し、品物を手に入れることはできるだろうか。手がかりとなる場所があるとすれば…… §7《§r魔法の森§7／Magical Forest》§r である。%n%n[note]このクエストは、§7《§rペックの略奪者§7／Pech Forager》§r に限らず、どの種類のペックと遭遇しても達成されます。[/note]
 
 # Quest: Need More Sugar?
-betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.name=Need More Sugar?
-betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=With Briar starting to consume you might also want to increase your sugar production.%n%nSweeds are planted on grass, not farmland, and will spread to propagate themselves. Once fully matured they can be harvested for sugar as well as sugar cane.
+betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.name=砂糖がもっと必要？
+betterquesting.quest.UAWjHTM_SAW95_Cji-9PiA.desc=§7《§rブライア§7／Briar》§rで砂糖を消費するようになるので、砂糖の生産量も増やしておくとよいでしょう。%n%n§7《§rスウィード§7／Sweed》§rは耕地ではなく草ブロックに植えます。ひとりでに広がって増えていきます。完全に成長したら収穫すると、砂糖とサトウキビが手に入ります。
 
 # Quest: Thaumic Dendrology
-betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=Thaumic Dendrology
-betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=Thaumcraft saplings can be quite useful early on, now that you have access to infusion you can create them. Each type has a special trait:%n%n§6§lGolden Oak§r - Drops Golden Apples as opposed to regular Apples.%n%n§c§lNether§r - Creates a miniature nether biome upon placement that can spawn mobs- be careful! Placing the leaves from this tree on top of a block will cause that block to turn into its nether counterpart.%n%n§d§lEnder§r - Creates a miniature end biome upon placement that can also spawn mobs. Placing the leaves from this tree on top of a block will cause that block to turn into its end counterpart. (§3A great source of Endstone§r)%n%n§b§lPeaceful§r - Gathers passive creatures underneath its leaves. The types of animals attracted depends on the biome its planted in.
+betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.name=魔導樹木学
+betterquesting.quest.VJvOr8S8R3SMamYdt0yyFw.desc=Thaumcraftの樹木には、初期において非常に便利なものがあります。そして注入が可能になったため、それらの樹木を作れるようになりました。それぞれ特別な性質を持っています:%n%n§6§l黄金のオーク§r - 通常のリンゴの代わりに金のリンゴをドロップします。%n%n§c§lネザー§r - 植えられた場所に小さなネザーバイオームを生み出し、モブをスポーンさせます。気をつけて！この木の葉をブロックの上に置くと、そのブロックはネザー版のブロックに変わります。%n%n§d§lエンダー§r - 植えられた場所に小さなエンドバイオームを生み出し、モブをスポーンさせます。この木の葉をブロックの上に置くと、そのブロックはエンド版のブロックに変わります。(§3エンドストーンの優秀な供給源です。§r)%n%n§b§lピースフル§r - 葉の下に中立モブを誘引します。引き寄せられる動物の種類は植えられたバイオームによります。
 
 # Quest: Keeping Out the Riff-Raff
 betterquesting.quest._N4B3gVMTZOoUdf9--7aPQ.name=烏合の輩を締め出す
@@ -12611,32 +12611,32 @@ betterquesting.quest.cbv93MoJQESfsccTQMCwUA.name=エッセンシアの保管
 betterquesting.quest.cbv93MoJQESfsccTQMCwUA.desc=ついに、アイテムを溶かしてエッセンシアにし、安定させ、後で使うために保管する道具がそろいました。%n%n最後のステップは§7《§r保護瓶§7／Warded Jar》§rの作成でした。比較的単純な装置ですが、エッセンシアを準液体状態に保ち、フラックスへ変化するのを防ぎやすくします。安定させるために正確に8エッセンシアを入れなければならない薬瓶とは異なり、保護瓶は1〜64エッセンシアまで保管できます。%n%nこれらの保護瓶は安全に持ち上げて運べます。これよりはるかに多くのエッセンシアを蓄えられる容器の多くでは、そうはいかないでしょう。瓶ラベルを持って右クリックすれば、その瓶を特定の種類のエッセンシアだけを受け付けるよう絞り込めます。瓶が空のときは、事前設定した瓶ラベルを使ってください。%n%n素手でスニーク＋右クリックすると、瓶から瓶ラベルを外せます。ラベルがない場合は、中身のエッセンシアを消去します。瓶からエッセンシアを消去してもフラックスは発生しません。なぜかって？……魔法、でしょうね。とても便利なので、あまり深くは問い詰めない方がよいでしょう。
 
 # Quest: Growing your own Knowledge!
-betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=Growing your own Knowledge!
-betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=Ever thought to yourself "man, why does everything have to use primal aspects so much?" Well now you won't have to worry about that anymore!%n%nMeet the Rosa Mysteria. When the sprout is planted on a Crystal Block, it will use that block's essence to grow into an Aspect Shard of the same type! These shards can then be thrown into your Cauldron or Alchemical Furnace, or used as Knowledge Fragments to gain Research Points. Even Mixed Crystals can be used as a catalyst!%n%n[warn]Warning: Planting Rosa Mysteria on Tainted Crystal Blocks will lead to unf§ko§rres§ke§re§kn §rco§kn§rs§ke§rq§kue§rnc§ke§r§ks.§r[/warn]
+betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.name=自分の知識を育てよう！
+betterquesting.quest.eWOxG-reT9ewlW0CNXgQNQ.desc=「どうしてどれもこれも根源相をこんなに使うんだ？」と思ったことはありませんか？ でも、もうその心配はいりません！%n%n§7《§rローザ・ミステリア§7／Rosa Mysteria》§rを紹介しましょう。この新芽を§7《§r結晶ブロック§7／Crystal Block》§rの上に植えると、そのブロックのエッセンスを使って、同じ種類の相の結晶片に育ちます！ この結晶片は、るつぼや錬金かまどに投げ込んだり、§7《§r知識の断片§7／Knowledge Fragment》§rとして使って研究ポイントを得たりできます。混成結晶でさえ触媒として使えます！%n%n[warn]警告：ローザ・ミステリアを汚染結晶ブロックに植えると、予§k期§rせ§kぬ§r結§k果§rを§k招§rき§kま§rす§k。§r[/warn]
 
 # Quest: Solid, Directional Redstone
 betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.name=固体の指向性レッドストーン
 betterquesting.quest.fmeCtrL-SNGqaLb208VSiQ.desc=レッドストーンの粉はすばらしい物質ですが、真のマインクラフターだけが扱える制約がいくつかあります。%n%n幸い、少し魔法を加えると粉が結晶化し、ずっと扱いやすくなります。%n%n§7《§rレッドクリスタル§7／Redcrystal》§rは壁や天井に直接設置でき、杖で指定した面が信号を送受信するかどうかを切り替えられます。これなら、普通のレッドストーンではそもそも置けない場所にも、きれいでコンパクトな回路を組めます。%n%nこのレッドクリスタルをさらに改良して、受け取った信号を何らかの形で操作したり処理したりできるかもしれません……
 
 # Quest: Alleviating Warp
-betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.name=Alleviating Warp
-betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=When you get poisoned or withered a bit of milk solves the problem. Why not create something akin to milk, but for Warp effects?%n%nBriar gives a bit of an answer to that. These two block tall plants, which require good light to grow, will produce Briar Seed Bags when harvested. Those can be combined with sugar and a suitable container in an Arcane Workbench to create Rosehip Syrup.%n%nRosehip Syrup stacks up to 16 and can be used the same as milk, also removing some (though not all) Warp effects as well as Flux Flue and Flux Phage.%n%nThe plant has a strange life cycle where the seed pods will first appear as yellow dots, turn pink as they start to mature, then §odisappear§r, only to return fully matured. Still, if it works, it works.
+betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.name=歪みを和らげる
+betterquesting.quest.gVqhKJAoTfudKA5xUWMzMg.desc=毒や衰弱にかかったときは、牛乳を少し飲めば解決します。では、歪みの効果に効く、牛乳のようなものを作ってみてはどうでしょうか？%n%nその答えの一つが§7《§rブライア§7／Briar》§rです。高さ2ブロックのこの植物は、育つのに十分な明るさが必要で、収穫すると§7《§rブライアの種袋§7／Briar Seed Bag》§rが手に入ります。これを砂糖や適切な容器と一緒に§7《§r神秘の作業台§7／Arcane Workbench》§rで組み合わせると、§7《§rローズヒップシロップ§7／Rosehip Syrup》§rが作れます。%n%nローズヒップシロップは16個までスタックでき、牛乳と同じように使えるうえ、歪みの効果の一部(すべてではありません)や、§7《§rフラックス症§7／Flux Flu》§r、§7《§rフラックス疫§7／Flux Phage》§rも取り除けます。%n%nこの植物は奇妙な生活環をもっていて、種のさやはまず黄色い点として現れ、成熟し始めるとピンク色に変わり、それから§o消えて§rしまい、完全に成熟した姿で再び現れます。とはいえ、ちゃんと使えるならそれで良しとしましょう。
 
 # Quest: Counting Items
 betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.name=Counting Items
 betterquesting.quest.jvbdUzcgTfGX820wUPhxCQ.desc=The Remote Comparator makes it significantly easier to get comparator signals out of whatever block you want, but looking at your storage chests you can't help but see no reason to bother. So what if they're nearly full? You want to know what they're nearly full §oof§r.%n%nTally Boxes can be pointed at a container - either directly or, using a Remote Comparator, remotely - and given a Runic Whitelist that specifies conditions where you want a Tally Box to send a redstone signal. Quantity, metadata and NBT matching are options, as is using a basic name filter.%n%nNote that the redstone side is always opposite the reading side, and Remote Comparators must be placed on top of Tally Boxes to work together, meaning redstone is always output on the down face in that case.%n%n[note]Runic Whitelists don't let you use NEI ghost items to set their filters, unfortunately.[/note]
 
 # Quest: Magical Plants
-betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.name=Magical Plants
-betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=Now that you've made a crucible you can create a bunch of unique Thaumcraft plants. Some of these are incredibly useful so you'll want to take a close look.%n%nThe research for most of these can be found under Thaumic Bases, starting with "Thaumic Nature".%n%n[note]Aside from these, there are more plant types unlocked in the future as you continue to progress.[/note]
+betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.name=魔法の植物
+betterquesting.quest.oNdPEYVuQc2t0oqunOovUg.desc=§7《§rるつぼ§7／Crucible》§rを作ったので、Thaumcraft独自の植物をいろいろと作れるようになりました。中にはとても役に立つものもあるので、よく見ておきましょう。%n%nほとんどの植物の研究は§7《§r基礎魔導学§7／Thaumic Bases》§rタブにあり、§7《§r神秘の自然§7／Thaumic Nature》§rから始まります。%n%n[note]これ以外にも、先に進むにつれて解禁される植物があります。[/note]
 
 # Quest: Tube Madness
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=Tube Madness
-betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=So you want to move essentia from your Alchemical furnace to your warded Jars without getting it all gunked up with different essentia types?%n%nWell you came to the right place, with the use of buffered tubes and your handy wand you can move your essentia in tubes to fill all your jars without having to manually break and replace one jar at a time.%n%nTo create a simple setup place the buffered tubes in a main line from your Arcane Alembic with tubes coming out of the main buffered tube line. These standard tubes will then go directly into a warded jar. To get the essentia to flow correctly into the buffered tubes, shift-right-click the output side of the buffered tube with your wand until it is red. This will change the band to a red band which will limit the suction of the Essentia.%n%nThe Essentia will be forced from the buffered tube to a normal tube then into your Warded jars. Chain your buffered tubes as needed until all your Warded Jars will fit.%n§4%nNote: This system will get gunked up with essentia if any of your Warded Jars are full!%n%n§rIf you would like more information please check out the guide 'A Thaumaturge Guide to Laying Pipe' by xlstadal for more in-depth Thaumcraft 4 Tube knowledge.%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.name=管だらけの狂気
+betterquesting.quest.xoH_knd-RV-22QEfLUtuDA.desc=§7《§r錬金かまど§7／Alchemical Furnace》§rから§7《§r保護瓶§7／Warded Jar》§rへエッセンシアを運びたいけれど、ほかの種類のエッセンシアが混ざって詰まるのは避けたい、と思っていませんか？%n%nそれならここで解決です。§7《§rエッセンシアバッファ§7／Essentia Buffer》§rと手持ちの杖を使えば、瓶を1つずつ手で壊して置き直さなくても、エッセンシアを管で運んですべての瓶を満たせます。%n%n簡単な構成を作るには、§7《§r神秘の蘭引§7／Arcane Alembic》§rからエッセンシアバッファを幹線として並べ、その幹線から§7《§rエッセンシア管§7／Essentia Tube》§rを枝分かれさせます。この普通の管は、そのまま保護瓶につなぎます。エッセンシアがエッセンシアバッファへ正しく流れるようにするには、エッセンシアバッファの出力側を杖でシフト右クリックし、赤くなるまで切り替えます。帯が赤に変わり、エッセンシアの吸引力が制限されます。%n%nエッセンシアはエッセンシアバッファから普通の管へ押し出され、保護瓶に入ります。すべての保護瓶がつながるまで、必要なだけエッセンシアバッファを連ねてください。%n§4%n注意: 保護瓶のどれか1つでも満杯になると、このシステムはエッセンシアで詰まります！%n%n§rさらに詳しく知りたい場合は、xlstadal氏のガイド「A Thaumaturge Guide to Laying Pipe」を見てください。Thaumcraft 4の管について、より踏み込んだ知識が得られます。%n%n§9§n[url]https://docs.google.com/document/d/1fMvJ5HbeOdy4UgBMe47cggis02idxWoMDgK81SgowEo[/url]§r
 
 # Quest: Infinite Durability
-betterquesting.quest.yT18iStZRzKem7FYnZoRzw.name=Infinite Durability
-betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=Pipe some liquid Instrumentum into this bad boy and you can repair anything with Vanilla durability!%n%n§3[note]Doesn't work on Blood Magic potions, TiC tools, GT tools and tools with charge. Every point of Instrumentum equals eight points of durability.[/note]
+betterquesting.quest.yT18iStZRzKem7FYnZoRzw.name=無限の耐久値
+betterquesting.quest.yT18iStZRzKem7FYnZoRzw.desc=Instrumentumの相をこの装置に注ぎ込むと、バニラの耐久値を持つものならなんでも修理できます！%n%n[note]Blood Magicのポーション類、TiCツール、GTツール、 充電式ツールには使えません。Instrumentum1ポイントは耐久値8ポイントに相当します。[/note]
 
 
 ## Quest Line: Adept Thaumaturgy
@@ -12697,7 +12697,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=You totally should get yourself
 
 # Quest: The Dark Realm
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=The Dark Realm
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=We found the way... my precious. We found it! Only need 4 tasty eyes, and some magic to open the door. The secret door, they didn't see it. Hehehe! All the time. It was there... Aaaall the time!%n%n[note]While the Eldrich Portal is the traditional way to reach the Outer Lands, you can also reach them via Gadomancy's single use Gate of the Voidwalkers.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=We found the way... my precious. We found it! Only need 4 tasty eyes, and some magic to open the door. The secret door, they didn't see it. Hehehe! All the time. It was there... Aaaall the time!%n%n[note]While the Eldritch Portal is the traditional way to reach the Outer Lands, you can also reach them via Gadomancy's single use Gate of the Voidwalkers.[/note]
 
 # Quest: They See Me, They Watch Me
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.name=They See Me, They Watch Me
@@ -13440,8 +13440,8 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGw.name="端"に目を向ける
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAGw.desc=ウェザーワックスおばあちゃんも気に入るだろう。%n%n§nカバーされているMod§r%n§9Witchery§r
 
 # Quest: Fire Burn and...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.name=Fire Burn and...
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=In order to get started with your basic witchery needs, you need a Witches Oven.%n%nThe Witches Oven is used to get the most basic ingredients for your recipes - Fumes.%n%nThe oven is able to capture the by-products produced in the cooking process. Activating the oven to show the interface screen, you will see an additional slot to the right of the fuel slot. Clay jars must be placed in this slot. If there are clay jars present when something is cooked, there is a chance a by-product will be captured in one of the jars. These by-products are important ingredients in other recipes. If there are no clay jars in the oven when something is cooked, no by-products will be produced.%n%nUpgrading an Oven%n%nAn oven can be upgraded by placing either a Fume Funnel or a Filtered Fume Funnel to the left and right of it. Each Fume Funnel will increase the cooking speed by an additional 10 percent (over a furnace) and increase the chance of a by-product being produced by an additional 25 percent for a Fume Funnel or 30 percent for a Filtered Fume Funnel.%n%nA fully upgraded oven will therefore cook at 130 percent speed (compared to a furnace) and have a 90 percent chance of producing a by-product.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.name=火よ燃えよ、そして...
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTA.desc=Witcheryの基本的な作業を始めるには、§7《§r魔女のオーブン§7／Witches Oven》§rが必要です。%n%n魔女のオーブンは、レシピに使う最も基本的な材料である臭気を得るのに使います。%n%nこのオーブンは、調理の過程で出る副産物を捕らえられます。オーブンを右クリックして画面を開くと、燃料スロットの右側にもう1つスロットがあります。ここには§7《§r陶器の瓶§7／Clay Jar》§rを入れてください。陶器の瓶が入った状態で何かを調理すると、一定の確率で副産物が瓶の1つに捕らえられます。これらの副産物は、ほかのレシピの重要な材料になります。陶器の瓶を入れずに調理すると、副産物は出ません。%n%nオーブンの強化%n%nオーブンの左右に§7《§r煙霧フィルタ§7／Fume Funnel》§rか§7《§rフィルタ付きの煙突§7／Filtered Fume Funnel》§rを設置すると、オーブンを強化できます。1つ設置するごとに、調理速度が(かまどと比べて)10%%ずつ上がり、副産物が出る確率も、煙霧フィルタなら25%%、フィルタ付きの煙突なら30%%ずつ上がります。%n%nしたがって、完全に強化したオーブンは(かまどと比べて)130%%の速度で調理し、副産物が出る確率は90%%になります。
 
 # Quest: Offerings
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTQ.name=Offerings
@@ -13768,8 +13768,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJUw.name=Mutating Sprig
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJUw.desc=The Mutating Sprig brings a degree of order to the chaotic nature of Mutandis, allowing more limited, but also more predictable effects. It is a key tool in the creation of plant-based devices such as the Leech Chest.%n%nThe Mutating Sprig is crafted in the Witch's Cauldron using an Ent Twig, Nether Wart and Mutandis Extremis.%n%nGrass - Mutates to Mycelium%nMycelium - Mutates to Grass%nDirt (under water) - Mutates to Clay%n%nWheat in a proper configuration should mutate to wormwood, but because of other mods it doesn't work. You can buy wormwood from the Coins tab instead.
 
 # Quest: Changing Biomes With Witchery
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.name=Changing Biomes With Witchery
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.desc=There are two ways to change biomes with Witchery, the easy way or the hard way, choose which one you want to do (or do them both). Remember that you need a Witchery Distillery first!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.name=Witcheryでバイオームを変える
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcQ.desc=Witcheryでバイオームを変える方法は、簡単な方法と難しい方法の2つがあります。どちらにするか選んでください(両方やっても構いません)。まずWitcheryの§7《§r蒸留器§7／Distillery》§rが必要なことを忘れずに！
 
 # Quest: The Easy Way to Change Biomes
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJcg.name=The Easy Way to Change Biomes
@@ -13801,7 +13801,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeA.desc=Now that you have Toads and Owl
 
 # Quest: Greenhouses on Mountains, Hell on Earth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.name=Greenhouses on Mountains, Hell on Earth
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.desc=You're almost there! To actually use the ritual, you need to recruit a coven first. Find some Coven Witches and complete their quests:%nThe means to control the dead -> Necromantic Stone%nThe beating means to master the infernal dimension -> Demon Heart%nI must perform many curses, bring me the necessary brew -> Brew of the Grotesquex5%nI desire to predict the future -> Crystal Ball%nOr just fight something.%n%nOnce completed, they'll disappear until you need them. They will sometimes appear near your spawn point if you walk by it, so don't position it over lava or something, since they CAN die and reduce the number of your coven. You can have 6, with one extra appearing for Cauldron work. Consider keeping some extras around in a dungeon just in case.%n%nAfter you recruit your coven, you just need a few things for the ritual itself: Spider Eye, Toe of Frog, Wool of Bat, Tongue of Dog, Owlet's Wing, Attuned Stone, and Attuned Stone (Charged).%n%nTo specify the biome, look in the Book of Biomes, and find 1) the type (Forest, Plains, etc.), and 2) the number. Type determines the foci used, and number determines the amount of Glowstone Dust used to get that specific biome. Make sure to pack up a ritual circle into a circle talisman so you don't have to redraw it, and bring some cobblestone to make a flat area (15x15, any height). Try not to do it at night unless you like dealing with infernals.%n%nTo actually do the ritual, have the ritual circle on the ground, the items (including the foci and Glowstone) in the circle, and right-click the center with the Seer's Stone.%n%nThe area affected is determined by the number of witches in your coven. It's 16 * (size of coven - 3) radius in a circular area, so 16/32/48 if it doesn't fail.%n%nUnfortunately, sometimes after logging out and back in again, you may find that it didn't work correctly in specific chunks, this is (possibly) due to a lack of chunk updates and it not saving the changed biome ID correctly. Just redoing the ritual doesn't really help, you'll just get patches in the same places, however placing water after the ritual and before logging out may help with this. Or use chickens. Lots of chickens.%n%nAlso, if you already have crops in the area, they'll disappear until a block update or relog.%n%n[note]PS: To pack your circle back up, you need to bring an extra Charged Attuned stone and an extra piece of glowstone to get it back into the circle talisman, as seen on page 3 of Witchraft: Circle Magic.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJeQ.desc=You're almost there! To actually use the ritual, you need to recruit a coven first. Find some Coven Witches and complete their quests:%nThe means to control the dead -> Necromantic Stone%nThe beating means to master the infernal dimension -> Demon Heart%nI must perform many curses, bring me the necessary brew -> Brew of the Grotesquex5%nI desire to predict the future -> Crystal Ball%nOr just fight something.%n%nOnce completed, they'll disappear until you need them. They will sometimes appear near your spawn point if you walk by it, so don't position it over lava or something, since they CAN die and reduce the number of your coven. You can have 6, with one extra appearing for Cauldron work. Consider keeping some extras around in a dungeon just in case.%n%nAfter you recruit your coven, you just need a few things for the ritual itself: Spider Eye, Toe of Frog, Wool of Bat, Tongue of Dog, Owlet's Wing, Attuned Stone, and Attuned Stone (Charged).%n%nTo specify the biome, look in the Book of Biomes, and find 1) the type (Forest, Plains, etc.), and 2) the number. Type determines the foci used, and number determines the amount of Glowstone Dust used to get that specific biome. Make sure to pack up a ritual circle into a circle talisman so you don't have to redraw it, and bring some cobblestone to make a flat area (15x15, any height). Try not to do it at night unless you like dealing with infernals.%n%nTo actually do the ritual, have the ritual circle on the ground, the items (including the foci and Glowstone) in the circle, and right-click the center with the Seer's Stone.%n%nThe area affected is determined by the number of witches in your coven. It's 16 * (size of coven - 3) radius in a circular area, so 16/32/48 if it doesn't fail.%n%nUnfortunately, sometimes after logging out and back in again, you may find that it didn't work correctly in specific chunks, this is (possibly) due to a lack of chunk updates and it not saving the changed biome ID correctly. Just redoing the ritual doesn't really help, you'll just get patches in the same places, however placing water after the ritual and before logging out may help with this. Or use chickens. Lots of chickens.%n%nAlso, if you already have crops in the area, they'll disappear until a block update or relog.%n%n[note]PS: To pack your circle back up, you need to bring an extra Charged Attuned stone and an extra piece of glowstone to get it back into the circle talisman, as seen on page 3 of Witchcraft: Circle Magic.[/note]
 
 # Quest: Dreams of Gold
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMxw.name=Dreams of Gold
@@ -14566,7 +14566,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=バニラの弓やTinkersの武
 
 # Quest: Better Than Barrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=§a§nより良いバレル、より良い？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=§7《§rアイテムバレル§7／Better Barrel》§r と §7《§r引き出し§7／Drawer》§r は数種類のアイテムを複数スタック保持できるストレージ設備で、どちらもよく似ています。以下に違いを記すので、用途に合ったものを選択してください。%n%nバレルは1種類のアイテムしか保持できませんが、引き出しは最大で4種類のアイテムを保持できます。%n%nバレルと引き出しは、デフォルト状態ではどちらも合計64スタックのアイテムしか保持できませんが、アップグレードアイテムを使用して強化を行えます。%n複数種類を保持する引き出しはスロット間で最大スタック数が等分されるため、合計の最大スタック数は通常の引き出しと同等になります。%n%nアップグレードを最大まで施すと、バレルは最大で1,048,576スタック、引き出しは40,960スタックのアイテムを保持できるようになります。%n%n引き出しは §7《§r引き出し制御器§7／Drawer Controller》§r を使用することでストレージネットワークを構築できます。%n%n引き出しはストレージバレルとは異なり、上向き/下向きに設置することはできず、ストレージへのアクセスは正面からしか行えません。ただし、自動化の際は側面や上底面からもアクセスが可能です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=§7《§rアイテムバレル§7／Better Barrel》§r と §7《§r引き出し§7／Drawer》§r は数種類のアイテムを複数スタック保持できるストレージ設備で、どちらもよく似ています。以下に違いを記すので、用途に合ったものを選択してください。%n%nバレルは1種類のアイテムしか保持できませんが、引き出しは最大で4種類のアイテムを保持できます。%n%nバレルと引き出しは、デフォルト状態ではどちらも合計64スタックのアイテムしか保持できませんが、アップグレードアイテムを使用して強化を行えます。%n複数種類を保持する引き出しはスロット間で最大スタック数が等分されるため、合計の最大スタック数は通常の引き出しと同等になります。%n%nアップグレードを最大まで施すと、バレルは最大で1,048,576スタック、引き出しは40,960スタックのアイテムを保持できるようになります。%n%n引き出しは §7《§r引き出し制御器§7／Drawer Controller》§r を使用することでストレージネットワークを構築できます。%n%n引き出しには、ストレージへのアクセスは正面からしか行えないという欠点があります。ただし、自動化の際は側面や上底面からもアクセスが可能です。
 
 # Quest: Framing Drawers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2Q.name=§a§n引き出しの骨組み
@@ -14665,8 +14665,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.name=§a§nさらにもっとコン�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAERw.desc=十分な量の金を手に入れられたなら、 §7《§r金チェスト§7／Gold Chest》§r を作成し、ストレージ容量を9x9に拡張できます。%n%n[note]§7《§3鉄チェスト§7／Iron Chest》§3 の容量に満足できませんか？%n§7《§3チェストアップグレード "鉄 -> 金"§7／Iron to Gold Chest Upgrade》§3 を使用して、既存の鉄チェストを金チェストへ強化することもできます。[/note]
 
 # Quest: Moron's Guide to Better Trees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=Moron's Guide to Better Trees
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=Forestry trees have a variety of attributes. Once you get a tree with a useful attribute, you can breed that attribute into other tree species. This way you can get an ultimate tree that combines all the attributes you want - including the type of fruit! You can also extract the genes with Gendustry if you can make the machines.%n%n[warn]Please do your Forestry tree-breeding indoors or underground because butterflies cause lag.[/warn]%n%nKeep in mind that for quests, you will need to breed the species "pure", not a hybrid. You should probably save the crossbreeding until after you get all the good ones.%n%nFor faster tree breeding, enclose your trees so that butterflies cannot escape, and breed bees with better traits for area and pollination speed. There's also frames too if you can afford it. The sieve may also help if you want to do it more exactly if you can make an alveary. You need either bees or butterflies, trees won't pollinate each other.%n%nTrees have the following characteristics:%n§2Saplings/Fertility§r: chance of getting a sapling from a destroyed leaf. Good for making into biomass or other uses. Balsa, Gooseberry and Sweetgum are what you want.%n%nAllele     Drop Chance%nLowest   1%%%nLower    2.5%%%nLow       3.5%%%nAverage 5%%%nHigh      10%%%n%n[warn]Maturation/Matures[/warn]: the growth speed of a sapling into a tree. Important if you plan to cut it down right away for logs. Golden Raspberry is the fastest.%n%nAllele    Time%nSlowest  10%nSlower   7%nSlow      5%nAverage 4%nFast      3%nFaster   2%nFastest  ?%n%n§dHeight§r: controls how high the tree grows. Giant Sequoia is the best, though it may be a little §otoo§r large.%n%nAllele    Value%nSmallest  25%%%nSmaller   50%%%nSmall      75%%%nAverage 100%%%nLarge    125%%%nLarger   150%%%nLargest  175%%%nGigantic  BIG%n%n§bGirth§r: the width of your tree. Wider trees have more leaves and logs, but will also need more saplings to begin growing. All saplings must be the same species and girth. The sapling in the NW corner determines the stats of the new tree, and is where bone meal must be applied to mature the tree. The Giant Sequoia is best here too.%n%nAllele/Size%n1x1%n2x2%n3x3%n4x4%n%nYield: chances of getting a fruit from a destroyed leaf. Orchard Apple and Chili Pepper are the best here.%n%nAllele     Drop Chance%nLowest   2.5%%%nLower    5%%%nLow       10%%%nAverage 20%%%nHigh       30%%%nHigher    ?%%%n%n§6Sappiness§r: controls two things: (1) the rate at which fruit ripens on leaves, and (2) the amount of biomass a sapling produces in the Forestry Fermenter. Each game tick, a leaf block with fruit has a probability of ripening by one step, and higher sappiness values correspond to a higher ripening chance. You can boost the Fermenter's output by using honey or fruit juice. Blue Mahoe and Red Maple are the best. NEI doesn't show recipes for analyzed saplings, and probably hybrids too, in the fermenter.%n%nAllele     Sappiness  Ripening Speed%nLowest    0.10          1x%nLower     0.20          2x%nLow        0.30          3x%nAverage  0.40          4x%nHigh        0.60          6x%nHigher    0.80          8x%nHighest   1.00         10x%n%nAllele     Fermenter Biomass (water)%nLowest    50mB%nLower     100mB%nLow        150mB%nAverage  200mB%nHigh        300mB%n%n[warn]Fireproof[/warn]: applies to the wood. Only the Coast and Giant Sequoia have this.%n%n§7Effect§r: not used in trees, so it's None for any.%n%nBelow is more information on some other parameters:%n%n§2Growth§r: Sipiri trees have Tropical instead of Light, can only be bred in a Biome with temperature 90%%-190%% and humidity 90%%-200%%, and can only grow in 120%%-190%% temp and 90%%-200%% humidity. All other trees just need light to grow.%n%n[note]Territory/Soil[/note]: all trees have Average, whatever that means. Probably something related to the below that never really got used.%n%n§3Tolerates§r: if it can be planted on sand or not. Only Desert Acacia and Grandidier's Baobab have this. The trait is either Plains or Plains, Desert.%n%n§5Supports§r: what kind of fruits it can theoretically have. Determined by Species. Only fruits from families listed under this trait can be produced by the tree, regardless of what appears under the tree's Fruits trait. There are a number of trees from the Extra Trees mod that support all 4 types, but none from Forestry itself.%n%n§aFruit§r: determines what fruit or nut it produces. Each fruit/nut provides different advantages:%nPlum and Cherry Plum only produces 100L Fruit Juice, but have a 60%% chance of producing Mulch in the Fluid Extractor or Squeezer.%nPapaya produces 600L Fruit Juice, but only has a 10%% chance to produce Mulch.%nCoconuts produce 300L Seed Oil, but only have a 25%% chance to produce Mulch.%nUse a Forestry Multifarm so you don't have to break the leaf block to get the fruit/nut. Set it to Manual Orchard, and place everything first.%n%n§bFamily§r: Tells you what family of the fruit listed under the Fruits trait is: Pomes, Prunes, Nuts or Jungle.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.name=サルでもわかるより良い木の交配
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEWw.desc=Forestryの木にはさまざまな特性があります。有用な特性を持つ木を手に入れたら、その特性を他の樹種へ交配で移せます。こうして、欲しい特性をすべて詰め込んだ究極の木が作れます。果実の種類まで含めてです！機械が作れるなら、Gendustryで遺伝子を取り出すこともできます。%n%n[warn]蝶はラグの原因になるので、Forestryの樹木交配は屋内か地下で行ってください。[/warn]%n%nクエストでは、雑種ではなく「純種」が必要です。良い種を全部揃えてから、特性の掛け合わせに進むのがよいでしょう。%n%n交配を速くするには、蝶が逃げられないよう木を囲い、活動範囲と受粉速度の良い蜂を用意してください。余裕があれば巣枠も使えます。大型養蜂箱が作れるなら、§7《§r大型養蜂箱用篩§7／Alveary Sieve》§rもより正確な交配の助けになります。蜂か蝶のどちらかが必要で、木同士では受粉しません。%n%n木には次の特性があります:%n§2苗木ドロップ率／繁殖力§r: 葉を壊したときに苗木が出る確率です。バイオマスなどへの加工向きです。バルサ、セイヨウスグリ、モミジバフウが狙い目です。%n%n特性値    §l §rドロップ率%n最低     §l  §r1%%%n低い     §l  §r2.5%%%n少し低い   3.5%%%n平均     §l  §r5%%%n少し高い   10%%%n%n[warn]成長速度[/warn]: 苗木が木になるまでの速さです。すぐ原木用に伐るなら重要です。クロミキイチゴが最速です。%n%n特性値    §l §r時間%n最遅     §l  §r10%n遅い     §l  §r7%n少し遅い   5%n平均     §l  §r4%n少し速い   3%n速い     §l  §r2%n最速     §l  §r?%n%n§d高さ§r: 木の高さを決めます。セコイアオスギが最良ですが、少し§o大きすぎる§rかもしれません。%n%n特性値     §l  §r値%n最少      §l   §r25%%%n小さい     §l  §r50%%%n少し小さい   75%%%n平均      §l   §r100%%%n少し大きい   125%%%n大きい     §l  §r150%%%n最大      §l   §r175%%%n巨大      §l   §rBIG%n%n§b太さ§r: 木の幅です。太いほど葉と原木は増えますが、成長開始に必要な苗木も増えます。苗木はすべて同じ種・同じ太さである必要があります。北西角の苗木が新しい木のステータスを決め、骨粉を与えて成熟させる場所でもあります。ここでもセコイアオスギが最良です。%n%n特性値／サイズ%n1x1%n2x2%n3x3%n4x4%n%n果実収穫量: 葉を壊したときに果実が出る確率です。セイヨウリンゴとトウガラシが最良です。%n%n特性値    §l §rドロップ率%n最低     §l  §r2.5%%%n低い     §l  §r5%%%n少し低い   10%%%n平均     §l  §r20%%%n少し高い   30%%%n高い     §l  §r?%%%n%n§6樹液量§r: 次の2つを制御します。(1) 葉上の果実が熟す速さ、(2) Forestryの発酵槽で苗木から得られるバイオマス量。果実付きの葉は毎ゲームtick、1段階熟す確率を持ち、樹液量が高いほど熟しやすくなります。発酵槽の出力はハチミツや果汁で増やせます。ブルーマホーとアメリカハナノキが最良です。分析済みの苗木は、おそらく雑種も含めて、発酵槽のレシピがNEIに出ません。%n%n特性値    §l §r樹液量   熟成速度%n最低     §l  §r0.10    §l  §r1x%n低い     §l  §r0.20     §l §r2x%n少し低い   0.30     §l §r3x%n平均     §l  §r0.40     §l §r4x%n少し高い   0.60     §l §r6x%n高い     §l  §r0.80     §l §r8x%n最高     §l  §r1.00    §l  §r10x%n%n特性値    §l §r発酵槽のバイオマス(水)%n最低     §l  §r50mB%n低い     §l  §r100mB%n少し低い   150mB%n平均     §l  §r200mB%n少し高い   300mB%n%n[warn]耐火性[/warn]: 木材に付きます。セコイアとセコイアオスギだけが持ちます。%n%n§7効果§r: 木では使われないため、どれもなしです。%n%nその他のパラメータについて:%n%n§2必要環境§r: グリーンハートは光ではなく熱帯で、温度90%%〜190%%・湿度90%%〜200%%のバイオームでのみ交配でき、成長には温度120%%〜190%%・湿度90%%〜200%%が必要です。他の木は光があれば育ちます。%n%n[note]活動範囲／最適環境[/note]: すべての木が平均です。それが何を意味するかは不明です。おそらく後述の特性と関係する未使用の項目でしょう。%n%n§3育成可能環境§r: 砂に植えられるかどうかです。キャメルソーンとアフリカバオバブだけが持ちます。特性は平原、または平原・砂漠です。%n%n§5果樹タイプ§r: 理論上どの系統の果実を付けられるかです。種で決まります。果物特性に何と出ていても、この特性に載った系統の果実しか付きません。Extra Treesには4系統すべてに対応する木がいくつかありますが、Forestry本体にはありません。%n%n§a果物§r: 付ける果実やナッツを決めます。種類ごとの利点は次のとおりです:%nスモモとベニバスモモは果汁が100Lしか出ませんが、液体抽出機や圧搾機で60%%の確率でマルチが出ます。%nパパイヤは果汁600Lですが、マルチが出る確率は10%%だけです。%nココナッツは種油300Lですが、マルチが出る確率は25%%だけです。%n葉を壊さずに果実やナッツを取るなら、Forestryのマルチファームを使い、果樹園に設定してからすべてを置いてください。%n%n§b果物タイプ§r: 果物特性に載っている果実が、リンゴ・スモモ・ナッツ・カカオ豆のどの系統かを示します。
 
 # Quest: Kinetic Power HV
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEcQ.name=§5§n動力の利用 §lHV
@@ -14834,7 +14834,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAHbg.desc=炉心溶融(メルトダウン
 
 # Quest: A Quicker Way to Get Around
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhg.name=§a§nより迅速な移動手段
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhg.desc=長旅の準備はできていますか？%n%n新しいお弁当箱、鞍、リード、そしてもちろんウマと一緒なら、小さな冒険を始めることができます。%n%nウマは深い水の中を通ることを好みません。もし川の横断中に鞍に座れなくなったら、何度もウマに乗り直し、その都度少しずつ移動してみましょう。小さな川ならこの方が早いかもしれません。小川や水たまりは、深い部分を飛び越えて越えることもできます。%n%nシングルプレイヤーやローカルサーバーでプレイしている場合、ウマは最適な移動手段です。%n%n非ローカルサーバーでは、インターネット環境が悪かったり、サーバーのTPSが良くなかったりすると、問題を起こしたり同期が取れなくなる場合があります。%n%nウマとフェンスをリードを結んでおけば、何かを調査している間留めておくことが可能です。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAHhg.desc=長旅の準備はできていますか？%n%n新しいお弁当箱、鞍、リード、そしてもちろんウマと一緒なら、小さな冒険を始めることができます。%n%nシングルプレイヤーやローカルサーバーでプレイしている場合、ウマは最適な移動手段です。%n%n非ローカルサーバーでは、インターネット環境が悪かったり、サーバーのTPSが良くなかったりすると、問題を起こしたり同期が取れなくなる場合があります。%n%nウマとフェンスをリードを結んでおけば、何かを調査している間留めておくことが可能です。
 
 # Quest: Your Mom Says to Upgrade Your Drawers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAHxA.name=§c§n引き出しを整理しなさいと、ママが言っている
@@ -14854,7 +14854,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYA.desc=If you want to pass multiple am
 
 # Quest: E_TOO_MANY_KEYS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.name=§9§nエラー_キーが多すぎます
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=エラー: キー操作が多すぎて104キーボードには収まりません。%n%nこのModpackには多くのキー操作があります。キー操作が重複して割り当てられるのを防ぐため、デフォルトではほとんどが設定されていません。また、NEIのキーバインドはインベントリ左下の NEI Config から設定する必要があることに注意してください。%n%n以下はデフォルトで利用できるキー操作の一部です:%n%n%n§2§lBetterQuesting§r%nGRAVE - §7クエストブックを開きます%n%n§5§lDraconic Evolution§r%nV - §7持っているアイテムを視点先のブロックに配置します%n%n§3§lJourneyMap§r%nB - §7ウェイポイントを作成します§r%nCtrl+B - §7ウェイポイントマネージャーを開きます§r%nJ - §7フルスクリーンマップを開きます§r%n= - §7ズームイン(ミニマップでも機能します)§r%n- - §7ズームアウト§r%n%n§d§lShare Where I am§r%nInsert - §7他プレイヤーにも見える一時的なビームを視点先に設置します§r%nShift+Insert - §7他プレイヤーにも見える一時的なビームを§n現在位置§r§7に設置します§r%nCtrl+Insert - §7視点先の位置をチャットで共有します§r%nCtrl+Shift+Insert - §7現在位置をチャットで共有します§r%n%n§9§lWaila§r - 視点先のブロックやMobの情報を表示するModです%nNUMPAD1 - §7HUDの表示/非表示を切り替えます§r%nNUMPAD3 - §7視点先のブロックのレシピを表示します§r%nNUMPAD4 - §7視点先のブロックのクラフト用途を表示します§r%n%n%n[note]非標準のキー配列を利用している場合、GTNHのJava17-25バージョンを使用することで、キーバインドに特定のキーを割り当てられるようになるかもしれません。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=エラー: キー操作が多すぎて104キーボードには収まりません。%n%nこのModpackには多くのキー操作があります。キー操作が重複して割り当てられるのを防ぐため、デフォルトではほとんどが設定されていません。%n%n以下はデフォルトで利用できるキー操作の一部です:%n%n%n§2§lBetterQuesting§r%nGRAVE - §7クエストブックを開きます%n%n§5§lDraconic Evolution§r%nV - §7持っているアイテムを視点先のブロックに配置します%n%n§3§lJourneyMap§r%nB - §7ウェイポイントを作成します§r%nCtrl+B - §7ウェイポイントマネージャーを開きます§r%nJ - §7フルスクリーンマップを開きます§r%n= - §7ズームイン(ミニマップでも機能します)§r%n- - §7ズームアウト§r%n%n§d§lShare Where I am§r%nInsert - §7他プレイヤーにも見える一時的なビームを視点先に設置します§r%nShift+Insert - §7他プレイヤーにも見える一時的なビームを§n現在位置§r§7に設置します§r%nCtrl+Insert - §7視点先の位置をチャットで共有します§r%nCtrl+Shift+Insert - §7現在位置をチャットで共有します§r%n%n§9§lWaila§r - 視点先のブロックやMobの情報を表示するModです%nNUMPAD1 - §7HUDの表示/非表示を切り替えます§r%nNUMPAD3 - §7視点先のブロックのレシピを表示します§r%nNUMPAD4 - §7視点先のブロックのクラフト用途を表示します§r%n%n%n[note]非標準のキー配列を利用している場合、GTNHのJava17-25バージョンを使用することで、キーバインドに特定のキーを割り当てられるようになるかもしれません。[/note]
 
 # Quest: Safety First
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.name=§c§n安全第一
@@ -14906,7 +14906,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKEQ.desc=Stores up to 243 different item
 
 # Quest: UV Solar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKGw.name=§4§l§nUV Solar
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKGw.desc=Produces 1A of UV voltage during the day. Useful if you live in a dimension with permanent day (Eg garden).
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKGw.desc=Produces 1A of UV voltage during the day. Useful if you live in a dimension with permanent day (e.g. garden).
 
 # Quest: Does Anyone Even Still Use These?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKng.name=§4§l§nDoes Anyone Even Still Use These?
@@ -15114,7 +15114,7 @@ betterquesting.quest.XKKP2E5ORG-ju42dSDd3sw.desc=In order to compress singularit
 
 # Quest: Matter Manipulator MKI
 betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.name=§9§lMatter Manipulator MKI
-betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=The MKI is where you really start unlocking the potential of the Matter Manipulator. It has a §264 Block§r range and a §264 Block/Second§r speed limit.%n%nUnlike it's prototype predecessor, you now have §5§l3 modes§r available:%n%n- §5§lGeometry§r: Places standard blocks in a selected and configurable shape.%n%n- §5§lCable§r: Allows you to place AE and GT cables & pipes in lines (and connect them automatically).%n%n- §5§lExchange§r: Allows you to swap large swaths of blocks like the TC Equal Trade Focus.%n%nAdditionally, the MKI can connect to your AE network to automatically transfer items and liquids. You can link the tool in your security terminal and use it while within wireless range.%n%nWhen something is placed in the world, the tool will §lpull§r from inventories in this order:%n1 - ME system%n2 - Player's inventory%n3 - Uplink§r%n%nWhen something is removed from the world, the tool will §lpush§r into inventories in this order:%n1 - ME system%n2 - Uplink%n3 - Player's inventory%n4 - The Ground (Items Only)%n%n[note]The MKI also comes with the ability to remove blocks, so there is no need for another excavation upgrade.[/note]
+betterquesting.quest.Y4bRCOWFTgyxdTJXWXjFfA.desc=The MKI is where you really start unlocking the potential of the Matter Manipulator. It has a §264 Block§r range and a §264 Block/Second§r speed limit.%n%nUnlike its prototype predecessor, you now have §5§l3 modes§r available:%n%n- §5§lGeometry§r: Places standard blocks in a selected and configurable shape.%n%n- §5§lCable§r: Allows you to place AE and GT cables & pipes in lines (and connect them automatically).%n%n- §5§lExchange§r: Allows you to swap large swaths of blocks like the TC Equal Trade Focus.%n%nAdditionally, the MKI can connect to your AE network to automatically transfer items and liquids. You can link the tool in your security terminal and use it while within wireless range.%n%nWhen something is placed in the world, the tool will §lpull§r from inventories in this order:%n1 - ME system%n2 - Player's inventory%n3 - Uplink§r%n%nWhen something is removed from the world, the tool will §lpush§r into inventories in this order:%n1 - ME system%n2 - Uplink%n3 - Player's inventory%n4 - The Ground (Items Only)%n%n[note]The MKI also comes with the ability to remove blocks, so there is no need for another excavation upgrade.[/note]
 
 # Quest: Universal Collapser
 betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.name=§4§l§nUniversal Collapser
@@ -15122,7 +15122,7 @@ betterquesting.quest.ZUdnzN4GSxmaxY7xZIgNTg.desc=The §5Universal Collapser§r (
 
 # Quest: Matter Manipulator MKIII
 betterquesting.quest._zwtTNh-SG6B4wp221XPcQ.name=§b§lマターマニピュレーター MKIII
-betterquesting.quest._zwtTNh-SG6B4wp221XPcQ.desc=The MKIII is the final upgrade in the Matter Manipulator series, and grants you access to it's most heightened capabilities. With §210x§r the EU storage as the MKII, it also boasts an §5§lunlimited§r block range and can handle placing §21024 Blocks / Second§r.%n%nThe MKIII comes with all of the features of the MKII, except now with the ability to also use the §5§lQuantum Uplink§r, though you won't be able to build that multiblock until UV.%n%n §3§lAdvanced Copy Options:§r%n%nThe MKIII unlocks an additional toggle in the §5§lAdvanced Options§r sub-menu:%n%n- §5§lAuto-Proxy CRIBs§r: Replaces Crafting Input Buses in the copied region with Crafting Input Proxies linked back to the original CRIB.
+betterquesting.quest._zwtTNh-SG6B4wp221XPcQ.desc=The MKIII is the final upgrade in the Matter Manipulator series, and grants you access to its most heightened capabilities. With §210x§r the EU storage as the MKII, it also boasts an §5§lunlimited§r block range and can handle placing §21024 Blocks / Second§r.%n%nThe MKIII comes with all of the features of the MKII, except now with the ability to also use the §5§lQuantum Uplink§r, though you won't be able to build that multiblock until UV.%n%n §3§lAdvanced Copy Options:§r%n%nThe MKIII unlocks an additional toggle in the §5§lAdvanced Options§r sub-menu:%n%n- §5§lAuto-Proxy CRIBs§r: Replaces Crafting Input Buses in the copied region with Crafting Input Proxies linked back to the original CRIB.
 
 # Quest: Creative Flight With MagLev
 betterquesting.quest.a-g__0y_SGyed_E6IkIrsg.name=§6§n磁気の力で空を飛ぶ
@@ -15242,6 +15242,10 @@ betterquesting.quest.5pXaevjTR-atLo3tdEZMEw.desc=No Description
 # Quest: Trigger: Rocket Shuttle Skip
 betterquesting.quest.87VYEeyaTWGSnRhRwAhrLw.name=Trigger: Rocket Shuttle Skip
 betterquesting.quest.87VYEeyaTWGSnRhRwAhrLw.desc=No Description
+
+# Quest: Trigger: The Roots of Magic
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.name=Trigger: The Roots of Magic
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.desc=No Description
 
 # Quest: Trigger: Naquadria Skip
 betterquesting.quest.8EErMy6nSaORxRLGLEKZMQ.name=Trigger: Naquadria Skip
@@ -15490,6 +15494,10 @@ betterquesting.quest.xcpJ6bs3R-i9KuADhiHOXw.desc=No Description
 # Quest: Trigger: Stonelily Tutorial Skip
 betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.name=Trigger: ストーン・リリー - チュートリアルスキップ
 betterquesting.quest.xirTmg1QQo6Ix9Z2Ezl4EQ.desc=
+
+# Quest: Trigger: Twilight Portal Skip
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.name=Trigger: Twilight Portal Skip
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.desc=
 
 # Quest: Trigger: Rocket Tier 8 Skip
 betterquesting.quest.zDoZ8PcTSFWF8Jh5diM0_Q.name=Trigger: Rocket Tier 8 Skip
