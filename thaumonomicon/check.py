@@ -18,9 +18,10 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pat = sys.argv[1] if len(sys.argv) > 1 else ""
     bad = 0
-    for f in sorted(WIN.glob(f"*{pat}*.lang")):
+    # mod 名に [] が入るので glob ではなく文字列で絞る
+    for f in sorted(x for x in WIN.glob("*.lang") if pat in x.name):
         src = parse(f)
-        outs = sorted(WOUT.glob(f.stem + "_p*.lang")) or ([WOUT / f.name] if (WOUT / f.name).exists() else [])
+        outs = sorted(x for x in WOUT.glob("*.lang") if x.name.startswith(f.stem + "_p"))
         out = {}
         for o in outs:
             out.update(parse(o))
@@ -34,7 +35,7 @@ def main():
             if a != b or (sa and not sb):
                 errs.append((k, dict(a - b), dict(b - a)))
             # 固有名 (mod 名・学名など) はそのままでよいので、3 語以上の文だけ未訳扱い
-            if out[k] == v and len(re.findall(r"[A-Za-z]{2,}", v)) >= 3:
+            if out[k] == v and len(v.split()) >= 3:
                 errs.append((k, "未訳のまま", ""))
         for k in miss[:5]:
             print("  MISSING", k)

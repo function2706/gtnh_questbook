@@ -13,6 +13,26 @@ FORCE_REL = Path("config", "txloader", "forceload")
 # Thaumonomicon の研究 (題名・副題・本文・タブ名) のキー
 KEY = re.compile(r"research[._](name|text|page|desc|category|prefix)", re.I)
 JA_CHARS = re.compile(r"[ぁ-んァ-ヶ一-龠]")
+# 研究ページを独自のキーで持つ mod (フォルダ名の [modid] → キーの形)
+EXTRA = {
+    "thaumichorizons": re.compile(r"^[A-Za-z]+\d+$"),
+    "taintedmagic": re.compile(r"^tm\.text\."),
+    "thaumicbases": re.compile(r"^tb\.rec\."),
+    "emt": re.compile(r"^emt\.(rsname|tag|text)\."),
+    "thaumicboots": re.compile(r"^[A-Z][A-Za-z]+\.\d+$"),
+    "thaumicinsurgence": re.compile(r"^([A-Z][A-Za-z]+\.\d+|PreviousIntercepterLore|unintelligbleLaughter)$"),
+    "thaumicexploration": re.compile(r"^te\.(name|tag|text)\."),
+    "botanichorizons": re.compile(r"^botanichorizons\.BH_.*\.body$"),
+}
+
+
+def is_research(mod, key):
+    """Thaumonomicon に出る文のキーか。"""
+    if KEY.search(key):
+        return True
+    m = re.search(r"\[(.+)\]$", mod)
+    x = EXTRA.get(m[1] if m else "")
+    return bool(x and x.search(key))
 
 
 def parse(path):
@@ -30,11 +50,11 @@ def mods():
     return sorted(p.name[:-8] for p in SRC.glob("*.en.lang"))
 
 
-def untranslated(en, ja):
+def untranslated(en, ja, mod):
     """公式訳が無い、または英語のままの研究キー。"""
     out = {}
     for k, v in en.items():
-        if not KEY.search(k) or not v.strip():
+        if not is_research(mod, k) or not v.strip():
             continue
         j = ja.get(k)
         if j is None or (j == v and not JA_CHARS.search(v) and re.search(r"[A-Za-z]{2}", v)):

@@ -30,11 +30,11 @@ def main():
     WIN.mkdir(parents=True, exist_ok=True)
     for m in mods():
         en = parse(SRC / f"{m}.en.lang")
-        todo = {k: v for k, v in untranslated(en, parse(SRC / f"{m}.ja.lang")).items()
+        todo = {k: v for k, v in untranslated(en, parse(SRC / f"{m}.ja.lang"), m).items()
                 if done.get(m, {}).get(k) != v}
         if not todo:
             continue
-        n = len(list(WIN.glob(f"{m}__*.lang")))  # 追加分は続きの番号から
+        n = sum(1 for f in WIN.glob("*.lang") if f.name.rsplit("__", 1)[0] == m)  # 追加分は続きの番号から (mod 名の [] は glob に使えない)
         chunk, cur = [], 0
         items = list(todo.items())
         for i, (k, v) in enumerate(items):

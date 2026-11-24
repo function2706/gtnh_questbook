@@ -11,18 +11,20 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     src_in, ai = load_dir(WIN), {}
     for f in sorted(WOUT.glob("*.lang")):
-        ai.setdefault(f.name.rsplit("__", 1)[0], {}).update(parse(f))
+        ai.setdefault(f.name.rsplit("__", 1)[0], {}).update(parse(f))  # <mod>__NN_pMM.lang
     if (DIST / FORCE_REL).exists():
         shutil.rmtree(DIST / FORCE_REL)
     total = stale = left = 0
     for m in mods():
         en = parse(SRC / f"{m}.en.lang")
-        todo = untranslated(en, parse(SRC / f"{m}.ja.lang"))
+        todo = untranslated(en, parse(SRC / f"{m}.ja.lang"), m)
         lines = []
         for k, v in todo.items():
             t = ai.get(m, {}).get(k)
             if t is None:
                 left += 1
+            elif t == v:
+                pass  # 固有名などで英語のまま (上書き不要)
             elif src_in.get(m, {}).get(k) != v:
                 stale += 1
             else:
