@@ -16,6 +16,8 @@ FIX = [
     ("束縛の鎧", "結合した防具"), ("浸透スレート", "染み込んだスレート"),
     # 2026-11-24: EMT の公式名 (item.EMT.focus.shield.name) と Thaumcraft の紅の教団のリーダー
     ("シールドの杖星", "盾の杖星"), ("紅の教団の指導者", "紅の教団のリーダー"),
+    # Mage は魔術師 (Thaumaturge＝魔導師 と分ける)。Tainted Magic 01・dreamcraft に合わせる
+    ("魔導師の鎚矛", "魔術師の鎚矛"),
 ]
 pat, apply = sys.argv[1], "--apply" in sys.argv
 for f in sorted(x for x in WOUT.glob("*.lang") if pat in x.name):
