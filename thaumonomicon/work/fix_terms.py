@@ -18,6 +18,8 @@ FIX = [
     ("シールドの杖星", "盾の杖星"), ("紅の教団の指導者", "紅の教団のリーダー"),
     # Mage は魔術師 (Thaumaturge＝魔導師 と分ける)。Tainted Magic 01・dreamcraft に合わせる
     ("魔導師の鎚矛", "魔術師の鎚矛"),
+    # ThaumicHorizons: 公式の selfInfusions.awakeBlood「自己注入: 醒めた血液」
+    ("目覚めた血", "醒めた血液"),
 ]
 pat, apply = sys.argv[1], "--apply" in sys.argv
 for f in sorted(x for x in WOUT.glob("*.lang") if pat in x.name):
