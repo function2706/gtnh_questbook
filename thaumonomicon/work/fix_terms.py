@@ -20,6 +20,8 @@ FIX = [
     ("魔導師の鎚矛", "魔術師の鎚矛"),
     # ThaumicHorizons: 公式の selfInfusions.awakeBlood「自己注入: 醒めた血液」
     ("目覚めた血", "醒めた血液"),
+    # Cloth of Spacious Folds: dreamcraft 側の訳に合わせる
+    ("広き襞の布", "広やかな襞の布"),
 ]
 pat, apply = sys.argv[1], "--apply" in sys.argv
 for f in sorted(x for x in WOUT.glob("*.lang") if pat in x.name):
