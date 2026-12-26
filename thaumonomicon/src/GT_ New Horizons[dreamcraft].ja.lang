@@ -130,7 +130,6 @@ item.ShapeRotor.name=鋳造用模型  (ローターの押出型)
 item.ShapeSmallGear.name=鋳造用模型  (小さな歯車の押出型)
 item.ShapeTurbineBlade.name=鋳造用模型  (タービンブレードの押出型)
 item.ShapeDrillHead.name=鋳造用模型  (ドリルチップの押出型)
-item.ExtruderShapeBoat.name=押出型 (ボート)
 item.ElectricBoatHull.name=電動ボート外装
 item.Nothing.name=何もない
 item.HeavyDutyAlloyIngotT4.name=T4重装甲インゴット
@@ -1841,6 +1840,9 @@ dreamcraft.pausemenu.wiki=Wikiを開く
 dreamcraft.pausemenu.sharetolan.tooltip=§c"LANに公開"はGTNHではバグの原因となります。§r\n代わりにマルチプレイ専用サーバーを用意してください。\n手順はWikiで確認できます。\n1台のPCでサーバーとクライアントを\n同時に稼働させることができます。
 
 dreamcraft.gui.sharetolan.message=§c"LANに公開"はクエストブックのデータ破損の原因になります。§r まずはマルチプレイ専用サーバーの立ち上げを検討してください。
+
+dreamcraft.tooltip.deprecated=§c廃止済み - 次のメジャーアップデートで削除予定です
+dreamcraft.tooltip.deprecated.mechanical_armor=§c廃止済み - 次のメジャーアップデートで削除予定です。代わりにGTのメカニカルアーマーを使用してください。
 
 tile.sacredoakFence.name=神聖なるオークのフェンス
 tile.cherryFence.name=サクラのフェンス

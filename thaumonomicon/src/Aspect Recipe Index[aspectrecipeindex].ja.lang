@@ -4,11 +4,13 @@ aspectrecipeindex.items_containing_aspect.aspect_list=相
 aspectrecipeindex.aspect_combination.title=相の組み合わせ
 aspectrecipeindex.alchemy.title=錬金術
 aspectrecipeindex.infusion.title=神秘の祭壇
+aspectrecipeindex.infusion.aspect_cost_range=コストの範囲: %d-%d
 aspectrecipeindex.shaped_arcane_crafting.title=神秘の作業台 (定形レシピ)
 aspectrecipeindex.wand_crafting.title=杖のクラフト
 aspectrecipeindex.shapeless_arcane_crafting.title=神秘の作業台 (不定形レシピ)
 
 aspectrecipeindex.research.missing=このアイテムのクラフトに必要な研究を完了していません
+aspectrecipeindex.research.noResearch=このアイテムには関連する研究がなく、クラフト不可能です。Mod作者に連絡して前提研究を追加してもらうかレシピを削除してもらってください。
 aspectrecipeindex.research.researchName=研究
 aspectrecipeindex.research.researchName_rod=杖身の研究
 aspectrecipeindex.research.researchName_cap=石突の研究
