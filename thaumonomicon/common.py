@@ -25,14 +25,21 @@ EXTRA = {
     "thaumicexploration": re.compile(r"^te\.(name|tag|text)\."),
     "botanichorizons": re.compile(r"^botanichorizons\.BH_.*\.body$"),
 }
+# Thaumonomicon とは別に、全項目 (アイテム名・実績など) を AI 訳する mod。閲覧ページには出さない
+FULL_MODS = {"hardcoreenderexpansion"}
+
+
+def modid(mod):
+    """フォルダ名 'Hardcore Ender Expansion[hardcoreenderexpansion]' → 'hardcoreenderexpansion'。"""
+    m = re.search(r"\[(.+)\]$", mod)
+    return m[1] if m else ""
 
 
 def is_research(mod, key):
     """Thaumonomicon に出る文のキーか。"""
-    if KEY.search(key):
+    if KEY.search(key) or modid(mod) in FULL_MODS:
         return True
-    m = re.search(r"\[(.+)\]$", mod)
-    x = EXTRA.get(m[1] if m else "")
+    x = EXTRA.get(modid(mod))
     return bool(x and x.search(key))
 
 

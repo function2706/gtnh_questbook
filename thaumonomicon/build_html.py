@@ -7,7 +7,7 @@
 使い方: python build.py (AI 訳の採否を決めてから呼ばれる)"""
 import csv, json, re, sys
 from datetime import date
-from common import HERE, SRC, JA_CHARS, parse, mods
+from common import HERE, SRC, JA_CHARS, FULL_MODS, parse, mods, modid
 from research import group_all, _core, _norm
 
 ROOT = HERE.parent
@@ -32,8 +32,9 @@ def load_dump():
 
 def main(ai):
     sys.stdout.reconfigure(encoding="utf-8")
-    ens = {m: parse(SRC / f"{m}.en.lang") for m in mods()}
-    jas = {m: parse(SRC / f"{m}.ja.lang") for m in mods()}
+    ms = [m for m in mods() if modid(m) not in FULL_MODS]  # 研究書の無い mod は閲覧ページに出さない
+    ens = {m: parse(SRC / f"{m}.en.lang") for m in ms}
+    jas = {m: parse(SRC / f"{m}.ja.lang") for m in ms}
 
     def val(m, k):
         """(日本語, 英語, 状態 0=未訳 1=公式 2=AI)。"""
@@ -47,7 +48,7 @@ def main(ai):
             return [ja, en, 1]
         return [en, en, 0]
 
-    cats, entries = group_all([(m, list(ens[m])) for m in mods()])
+    cats, entries = group_all([(m, list(ens[m])) for m in ms])
     # タブ名: research_category.<KEY>
     catname = {}
     for m, keys in cats.items():

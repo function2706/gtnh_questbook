@@ -6,6 +6,7 @@ GregTech: New Horizons (GTNH) のクエストブックを、日本語で読む�
 - ブラウザで開くだけで使え、インターネット接続は不要です（同期するときだけ必要）。
 - 作ったゲーム用の翻訳ファイルを、自分の GTNH に入れることもできます。
 - Thaumonomicon（Thaumcraft の研究書）の未訳部分の AI 訳も、同じ手順でゲームに入れられます（→「5. ゲームへの反映」）。
+- Hardcore Ender Expansion の未訳部分（アイテム名・実績・画面の表示など）の AI 訳も、同じ仕組みで一緒に入ります。エンダー・コンペンディウムの本文は GTNH-Translations に無いため対象外です。
 
 ---
 
@@ -222,7 +223,7 @@ lang ファイルでは `%n`＝改行、`%%`＝「%」、`\\`＝「\」です。
 
 | パス | 内容 |
 |---|---|
-| `common.py` | 対象キーの判定（`research_name/text/page` ほか、mod 独自の形は `EXTRA`）など共通処理 |
+| `common.py` | 対象キーの判定（`research_name/text/page` ほか、mod 独自の形は `EXTRA`、全項目を訳す mod は `FULL_MODS`。今は Hardcore Ender Expansion。閲覧ページには出さない）など共通処理 |
 | `research.py` | キーを研究ごと（題名・副題・ページ）にまとめる。ページの ID が題名と違う mod は接頭辞・枝番・略記で寄せる |
 | `build_html.py` / `thaum_template.html` | 閲覧ページの生成とその元。`src/tc4research.csv`（または `../src/dumps/tc4research.csv`）があれば前提・歪みを付ける |
 | `src/<mod>.en.lang` / `.ja.lang` | 研究ページを持つ mod の英語原文と公式訳 |
