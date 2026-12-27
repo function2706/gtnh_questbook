@@ -3,7 +3,7 @@
 既に work/in にある (AI 訳の元にした) キーで、英語が変わっていないものは対象外。
 使い方: python split.py [1チャンクの目安文字数=12000]   /   python split.py --glossary (用語集だけ作り直す)"""
 import re, sys
-from common import SRC, NAMES, WIN, parse, mods, untranslated, load_dir, JA_CHARS
+from common import SRC, NAMES, WIN, parse, mods, untranslated, load_dir, load_en, JA_CHARS
 
 
 def glossary():
@@ -45,7 +45,7 @@ def main():
     done = load_dir(WIN)
     WIN.mkdir(parents=True, exist_ok=True)
     for m in mods():
-        en = parse(SRC / f"{m}.en.lang")
+        en = load_en(m)
         todo = {k: v for k, v in untranslated(en, parse(SRC / f"{m}.ja.lang"), m).items()
                 if done.get(m, {}).get(k) != v}
         if not todo:

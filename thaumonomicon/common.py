@@ -6,6 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SRC = HERE / "src"          # 公式の英語 (<mod>.en.lang) と日本語 (<mod>.ja.lang)
 NAMES = SRC / "names"       # 用語集だけに使う mod (研究ページなし)
+EXTRA_SRC = SRC / "extra"   # GTNH-Translations に無く、mod の jar から取り出した英語 (<mod>.en.lang)
 WIN = HERE / "work" / "in"  # AI 訳の元にした英語
 WOUT = HERE / "work" / "out"  # AI 訳
 DIST = HERE / "dist"        # ゲーム用 (config/txloader/forceload/<mod>/lang/ja_JP.lang)
@@ -51,6 +52,15 @@ def parse(path):
             k, v = line.split("=", 1)
             d[k.strip()] = v
     return d
+
+
+def load_en(mod):
+    """英語原文。GTNH-Translations の分に、jar から取り出した分 (EXTRA_SRC) を足す。"""
+    en = parse(SRC / f"{mod}.en.lang")
+    extra = EXTRA_SRC / f"{mod}.en.lang"
+    if extra.exists():
+        en.update(parse(extra))
+    return en
 
 
 def mods():

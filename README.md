@@ -6,7 +6,7 @@ GregTech: New Horizons (GTNH) のクエストブックを、日本語で読む�
 - ブラウザで開くだけで使え、インターネット接続は不要です（同期するときだけ必要）。
 - 作ったゲーム用の翻訳ファイルを、自分の GTNH に入れることもできます。
 - Thaumonomicon（Thaumcraft の研究書）の未訳部分の AI 訳も、同じ手順でゲームに入れられます（→「5. ゲームへの反映」）。
-- Hardcore Ender Expansion の未訳部分（アイテム名・実績・画面の表示など）の AI 訳も、同じ仕組みで一緒に入ります。エンダー・コンペンディウムの本文は GTNH-Translations に無いため対象外です。
+- Hardcore Ender Expansion の未訳部分（アイテム名・実績・画面の表示と、P キーで開くエンダー・コンペンディウムの本文）の AI 訳も、同じ仕組みで一緒に入ります。
 
 ---
 
@@ -227,6 +227,7 @@ lang ファイルでは `%n`＝改行、`%%`＝「%」、`\\`＝「\」です。
 | `research.py` | キーを研究ごと（題名・副題・ページ）にまとめる。ページの ID が題名と違う mod は接頭辞・枝番・略記で寄せる |
 | `build_html.py` / `thaum_template.html` | 閲覧ページの生成とその元。`src/tc4research.csv`（または `../src/dumps/tc4research.csv`）があれば前提・歪みを付ける |
 | `src/<mod>.en.lang` / `.ja.lang` | 研究ページを持つ mod の英語原文と公式訳 |
+| `src/extra/` | GTNH-Translations に無く、ゲームの mod の jar から取り出した英語（`fetch.py` の `JAR_EXTRA`。今は Hardcore Ender Expansion の大全の本文 `lang/compendium/en_US.lang`）。同期ツールで選んだインスタンスの `mods` から取り出す |
 | `src/names/` | 用語集だけに使う mod（Blood Magic・Witchery・Botania など）のアイテム名 |
 | `work/fix_terms.py` | 訳語を公式名にそろえた置き換えの記録（`--apply` で適用） |
 | `work/make_randomboubles.py` | Random Boubles の定型文を組み立てたスクリプト |

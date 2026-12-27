@@ -5,7 +5,7 @@
 - AI 訳の元にした英語 (work/in) と今の英語が違うキーは外す (原文更新で古くなった訳)
 使い方: python build.py"""
 import shutil, sys
-from common import SRC, WIN, WOUT, DIST, FORCE_REL, parse, mods, untranslated, load_dir
+from common import SRC, WIN, WOUT, DIST, FORCE_REL, parse, mods, untranslated, load_dir, load_en
 
 
 def ai_map():
@@ -15,7 +15,7 @@ def ai_map():
         ai.setdefault(f.name.rsplit("__", 1)[0], {}).update(parse(f))  # <mod>__NN_pMM.lang
     used, left, stale = {}, 0, 0
     for m in mods():
-        en = parse(SRC / f"{m}.en.lang")
+        en = load_en(m)
         for k, v in untranslated(en, parse(SRC / f"{m}.ja.lang"), m).items():
             t = ai.get(m, {}).get(k)
             if t is None:
